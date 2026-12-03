@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-03T23:46:12.213+09:00",
-  "updatedBy": "daily_market_refresh 2026-12-03: cards42枚(OK 42/stale 0) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 3). rate10は前回cert値継承.",
+  "updatedAt": "2026-12-03T23:49:14.829+09:00",
+  "updatedBy": "daily_market_refresh 2026-12-03: cards42枚(OK 42/stale 0) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
   "games": [
     {
       "id": "onepiece",
@@ -599,6 +599,24 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n44/proxy率75.9%・rate10は前回cert継承",
           "stale": false,
           "alert": "急騰 +28%",
+          "p10n": 44,
+          "rawAn": 2,
+          "askA": 18000,
+          "askAn": 3
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 46000,
+          "p9": 14500,
+          "rawA": 17900,
+          "rawB": 23000,
+          "pop10": 1300,
+          "popTotal": 1606,
+          "rate10": 80.95,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n44/proxy率75.9%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
           "p10n": 44,
           "rawAn": 2,
           "askA": 18000,
@@ -1293,6 +1311,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 11200,
+          "p9": null,
+          "rawA": 5000,
+          "rawB": 14500,
+          "pop10": 1775,
+          "popTotal": 1844,
+          "rate10": 96.26,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n80/proxy率98.8%・rate10は前回cert継承・p10±>50%保留(新¥17500/旧¥11200)",
+          "stale": false,
+          "alert": null,
+          "p10n": 80,
+          "rawAn": 1,
+          "askA": null,
+          "askAn": 0
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 11200,
           "p9": null,
           "rawA": 5000,
@@ -2029,6 +2065,24 @@ const TRECA_DATA = {
           "rawAn": 25,
           "askA": 3980,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 8800,
+          "p9": 1500,
+          "rawA": 4000,
+          "rawB": 2500,
+          "pop10": 703,
+          "popTotal": 854,
+          "rate10": 82.32,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n38/proxy率92.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 38,
+          "rawAn": 25,
+          "askA": 3980,
+          "askAn": 7
         }
       ],
       "signals": {
@@ -2750,6 +2804,24 @@ const TRECA_DATA = {
           "rawAn": 23,
           "askA": 2780,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 7000,
+          "p9": null,
+          "rawA": 1750,
+          "rawB": 1000,
+          "pop10": 990,
+          "popTotal": 1019,
+          "rate10": 97.15,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n35/proxy率97.2%・rate10は前回cert継承・p10<p9逆転・PSA9薄商い(約定n1/最終2026-07-22)→p9=null(p10¥7000/p9¥11000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 35,
+          "rawAn": 23,
+          "askA": 2780,
+          "askAn": 7
         }
       ],
       "signals": {
@@ -3440,6 +3512,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 167900,
+          "p9": 66000,
+          "rawA": 78000,
+          "rawB": 58000,
+          "pop10": 2055,
+          "popTotal": 2943,
+          "rate10": 69.83,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n76/proxy率93.8%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 76,
+          "rawAn": 0,
+          "askA": 110000,
+          "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 167900,
           "p9": 66000,
           "rawA": 78000,
@@ -4175,6 +4265,24 @@ const TRECA_DATA = {
           "rawAn": 2,
           "askA": null,
           "askAn": 0
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 21000,
+          "p9": 7999,
+          "rawA": 9750,
+          "rawB": 5800,
+          "pop10": 28126,
+          "popTotal": 45922,
+          "rate10": 61.25,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n40/proxy率88.9%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 40,
+          "rawAn": 2,
+          "askA": null,
+          "askAn": 0
         }
       ],
       "signals": {
@@ -4880,6 +4988,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 42000,
+          "p9": 11000,
+          "rawA": 12500,
+          "rawB": 9777,
+          "pop10": 21362,
+          "popTotal": 42324,
+          "rate10": 50.47,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n28/proxy率73.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 28,
+          "rawAn": 14,
+          "askA": 14500,
+          "askAn": 7
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 42000,
           "p9": 11000,
           "rawA": 12500,
@@ -5615,6 +5741,24 @@ const TRECA_DATA = {
           "rawAn": 9,
           "askA": 16000,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 25500,
+          "p9": 16500,
+          "rawA": 15000,
+          "rawB": 12900,
+          "pop10": 29773,
+          "popTotal": 32749,
+          "rate10": 90.91,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n42/proxy率97.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 42,
+          "rawAn": 9,
+          "askA": 16000,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -6320,6 +6464,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 19799,
+          "p9": 11999,
+          "rawA": 11999,
+          "rawB": 8500,
+          "pop10": 49755,
+          "popTotal": 55695,
+          "rate10": 89.33,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n59/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 59,
+          "rawAn": 4,
+          "askA": 11200,
+          "askAn": 4
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 19799,
           "p9": 11999,
           "rawA": 11999,
@@ -7055,6 +7217,24 @@ const TRECA_DATA = {
           "rawAn": 2,
           "askA": 4400,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 8500,
+          "p9": 5500,
+          "rawA": 4700,
+          "rawB": 4500,
+          "pop10": 11478,
+          "popTotal": 12739,
+          "rate10": 90.1,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n45/proxy率97.8%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 45,
+          "rawAn": 2,
+          "askA": 4400,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -7760,6 +7940,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 13500,
+          "p9": 6300,
+          "rawA": 6500,
+          "rawB": 4500,
+          "pop10": 41151,
+          "popTotal": 47067,
+          "rate10": 87.43,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n61/proxy率96.8%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 61,
+          "rawAn": 5,
+          "askA": 6100,
+          "askAn": 10
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 13500,
           "p9": 6300,
           "rawA": 6500,
@@ -8495,6 +8693,24 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 2490,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 6200,
+          "p9": 2200,
+          "rawA": 2500,
+          "rawB": 1500,
+          "pop10": 5554,
+          "popTotal": 8885,
+          "rate10": 62.51,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n40/proxy率85.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 40,
+          "rawAn": 7,
+          "askA": 2490,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -9200,6 +9416,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 51800,
+          "p9": 27000,
+          "rawA": 36000,
+          "rawB": 23000,
+          "pop10": 18023,
+          "popTotal": 21520,
+          "rate10": 83.75,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n49/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 49,
+          "rawAn": 5,
+          "askA": 29500,
+          "askAn": 5
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 51800,
           "p9": 27000,
           "rawA": 36000,
@@ -9935,6 +10169,24 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 73000,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 109999,
+          "p9": 60000,
+          "rawA": 63000,
+          "rawB": 54000,
+          "pop10": 26786,
+          "popTotal": 31843,
+          "rate10": 84.12,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n55/proxy率91.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 55,
+          "rawAn": 5,
+          "askA": 73000,
+          "askAn": 5
         }
       ],
       "signals": {
@@ -10640,6 +10892,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 4200,
+          "p9": 2880,
+          "rawA": 1000,
+          "rawB": 1000,
+          "pop10": 17529,
+          "popTotal": 18896,
+          "rate10": 92.77,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n66/proxy率98.5%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 66,
+          "rawAn": 0,
+          "askA": null,
+          "askAn": 0
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 4200,
           "p9": 2880,
           "rawA": 1000,
@@ -11375,6 +11645,24 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": 2200,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 4300,
+          "p9": 2450,
+          "rawA": 1000,
+          "rawB": 1000,
+          "pop10": 15311,
+          "popTotal": 16574,
+          "rate10": 92.38,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n95/proxy率99%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 95,
+          "rawAn": 0,
+          "askA": 2200,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -12080,6 +12368,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 4550,
+          "p9": 2650,
+          "rawA": 1000,
+          "rawB": 2000,
+          "pop10": 12416,
+          "popTotal": 13453,
+          "rate10": 92.29,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n74/proxy率97.4%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 74,
+          "rawAn": 1,
+          "askA": 1000,
+          "askAn": 7
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 4550,
           "p9": 2650,
           "rawA": 1000,
@@ -12815,6 +13121,24 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 3999,
           "askAn": 9
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 11500,
+          "p9": 5500,
+          "rawA": 4000,
+          "rawB": 1200,
+          "pop10": 14240,
+          "popTotal": 17751,
+          "rate10": 80.22,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n41/proxy率87.2%・rate10は前回cert継承・rawB±>50%保留(新¥1900/旧¥1200)",
+          "stale": false,
+          "alert": null,
+          "p10n": 41,
+          "rawAn": 3,
+          "askA": 3999,
+          "askAn": 9
         }
       ],
       "signals": {
@@ -13520,6 +13844,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 8777,
+          "p9": 3500,
+          "rawA": 2850,
+          "rawB": 2000,
+          "pop10": 279187,
+          "popTotal": 318867,
+          "rate10": 87.55,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n20/proxy率83.3%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 20,
+          "rawAn": 0,
+          "askA": 6150,
+          "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 8777,
           "p9": 3500,
           "rawA": 2850,
@@ -14255,6 +14597,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 1200,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 3999,
+          "p9": 2750,
+          "rawA": 1000,
+          "rawB": null,
+          "pop10": 8764,
+          "popTotal": 10118,
+          "rate10": 86.62,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n70/proxy率98.6%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 70,
+          "rawAn": 1,
+          "askA": 1200,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -14960,6 +15320,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 47800,
+          "p9": 13000,
+          "rawA": 17499,
+          "rawB": 9000,
+          "pop10": 515,
+          "popTotal": 1084,
+          "rate10": 47.51,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n54/proxy率75%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 54,
+          "rawAn": 10,
+          "askA": 20500,
+          "askAn": 2
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 47800,
           "p9": 13000,
           "rawA": 17499,
@@ -15711,6 +16089,24 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 4000,
           "askAn": 2
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 6800,
+          "p9": 4500,
+          "rawA": 2999,
+          "rawB": 3000,
+          "pop10": 604,
+          "popTotal": 673,
+          "rate10": 89.75,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n63/proxy率98.4%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 63,
+          "rawAn": 5,
+          "askA": 4000,
+          "askAn": 2
         }
       ],
       "signals": {
@@ -16412,6 +16808,24 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n74/proxy率100%・rate10は前回cert継承",
           "stale": false,
           "alert": "急騰 +36%",
+          "p10n": 74,
+          "rawAn": 3,
+          "askA": 13500,
+          "askAn": 2
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 14999,
+          "p9": 4950,
+          "rawA": 5500,
+          "rawB": 3600,
+          "pop10": 16184,
+          "popTotal": 19063,
+          "rate10": 84.9,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n74/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
           "p10n": 74,
           "rawAn": 3,
           "askA": 13500,
@@ -17137,6 +17551,24 @@ const TRECA_DATA = {
           "rawAn": 12,
           "askA": 3400,
           "askAn": 9
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 8500,
+          "p9": 4000,
+          "rawA": 3999,
+          "rawB": 3900,
+          "pop10": 185,
+          "popTotal": 198,
+          "rate10": 93.43,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n54/proxy率93.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 54,
+          "rawAn": 12,
+          "askA": 3400,
+          "askAn": 9
         }
       ],
       "signals": {
@@ -17827,6 +18259,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 11480,
+          "p9": 3500,
+          "rawA": 8800,
+          "rawB": 4500,
+          "pop10": 2699,
+          "popTotal": 3087,
+          "rate10": 87.43,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n62/proxy率88.6%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 62,
+          "rawAn": 0,
+          "askA": 6980,
+          "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 11480,
           "p9": 3500,
           "rawA": 8800,
@@ -18562,6 +19012,24 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 2800,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 6400,
+          "p9": 2500,
+          "rawA": 1000,
+          "rawB": null,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n2/proxy率66.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 2,
+          "rawAn": 3,
+          "askA": 2800,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -19142,6 +19610,24 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n75/proxy率100%・rate10は前回cert継承",
           "stale": false,
           "alert": "急落 -28%",
+          "p10n": 75,
+          "rawAn": 0,
+          "askA": 9000,
+          "askAn": 3
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 10200,
+          "p9": null,
+          "rawA": 15000,
+          "rawB": 17000,
+          "pop10": 1384,
+          "popTotal": 1411,
+          "rate10": 98.09,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n75/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
           "p10n": 75,
           "rawAn": 0,
           "askA": 9000,
@@ -19838,6 +20324,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 405000,
+          "p9": 115000,
+          "rawA": 160000,
+          "rawB": 130000,
+          "pop10": 50067,
+          "popTotal": 117438,
+          "rate10": 42.63,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n22/proxy率64.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 22,
+          "rawAn": 7,
+          "askA": 148000,
+          "askAn": 15
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 405000,
           "p9": 115000,
           "rawA": 160000,
@@ -20575,6 +21079,24 @@ const TRECA_DATA = {
           "rawAn": 16,
           "askA": 34500,
           "askAn": 17
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 108000,
+          "p9": 27000,
+          "rawA": 40000,
+          "rawB": 24000,
+          "pop10": 3735,
+          "popTotal": 7171,
+          "rate10": 52.08,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n24/proxy率80%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 24,
+          "rawAn": 16,
+          "askA": 34500,
+          "askAn": 17
         }
       ],
       "signals": {
@@ -21265,6 +21787,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 155000,
+          "p9": 43400,
+          "rawA": 74900,
+          "rawB": 28000,
+          "pop10": 7459,
+          "popTotal": 12825,
+          "rate10": 58.15,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n31/proxy率57.4%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 31,
+          "rawAn": 6,
+          "askA": 72000,
+          "askAn": 2
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 155000,
           "p9": 43400,
           "rawA": 74900,
@@ -21985,6 +22525,24 @@ const TRECA_DATA = {
           "rawAn": 17,
           "askA": 32000,
           "askAn": 9
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 125000,
+          "p9": 27990,
+          "rawA": 41800,
+          "rawB": 27777,
+          "pop10": 2571,
+          "popTotal": 5676,
+          "rate10": 45.3,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n22/proxy率71%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 22,
+          "rawAn": 17,
+          "askA": 32000,
+          "askAn": 9
         }
       ],
       "signals": {
@@ -22675,6 +23233,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 139980,
+          "p9": 44000,
+          "rawA": 38000,
+          "rawB": 24900,
+          "pop10": 1354,
+          "popTotal": 3400,
+          "rate10": 39.82,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n24/proxy率60%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 24,
+          "rawAn": 7,
+          "askA": 26980,
+          "askAn": 16
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 139980,
           "p9": 44000,
           "rawA": 38000,
@@ -23395,6 +23971,24 @@ const TRECA_DATA = {
           "rawAn": 10,
           "askA": 60000,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 103300,
+          "p9": 44800,
+          "rawA": 67000,
+          "rawB": 35000,
+          "pop10": 13526,
+          "popTotal": 16927,
+          "rate10": 79.9,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n45/proxy率90%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 45,
+          "rawAn": 10,
+          "askA": 60000,
+          "askAn": 7
         }
       ],
       "signals": {
@@ -24085,6 +24679,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 101000,
+          "p9": 50000,
+          "rawA": 67000,
+          "rawB": 50750,
+          "pop10": 13447,
+          "popTotal": 16367,
+          "rate10": 82.15,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n37/proxy率94.9%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 37,
+          "rawAn": 11,
+          "askA": 66000,
+          "askAn": 5
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 101000,
           "p9": 50000,
           "rawA": 67000,
@@ -24952,6 +25564,24 @@ const TRECA_DATA = {
           "rawAn": 23,
           "askA": 4450,
           "askAn": 37
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 20000,
+          "p9": 10000,
+          "rawA": 5222,
+          "rawB": 3999,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n11/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥36000/旧¥20000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 11,
+          "rawAn": 23,
+          "askA": 4450,
+          "askAn": 37
         }
       ]
     },
@@ -25641,6 +26271,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 83000,
+          "p9": null,
+          "rawA": 4200,
+          "rawB": 2888,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n6/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥38000/旧¥83000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 6,
+          "rawAn": 40,
+          "askA": 3400,
+          "askAn": 39
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 83000,
           "p9": null,
           "rawA": 4200,
@@ -26361,6 +27009,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 21000,
+          "p9": null,
+          "rawA": 16900,
+          "rawB": 14100,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n12/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥50500/旧¥21000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 12,
+          "rawAn": 16,
+          "askA": 17500,
+          "askAn": 32
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 21000,
           "p9": null,
           "rawA": 16900,
@@ -27112,6 +27778,24 @@ const TRECA_DATA = {
           "rawAn": 20,
           "askA": 14000,
           "askAn": 46
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 17500,
+          "p9": null,
+          "rawA": 19000,
+          "rawB": 11500,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n4/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥60000/旧¥17500)",
+          "stale": false,
+          "alert": null,
+          "p10n": 4,
+          "rawAn": 20,
+          "askA": 14000,
+          "askAn": 46
         }
       ]
     },
@@ -27801,6 +28485,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 7555,
+          "p9": 6000,
+          "rawA": 5499,
+          "rawB": 4500,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n3/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥40000/旧¥7555)",
+          "stale": false,
+          "alert": null,
+          "p10n": 3,
+          "rawAn": 42,
+          "askA": 5100,
+          "askAn": 35
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 7555,
           "p9": 6000,
           "rawA": 5499,
@@ -28520,6 +29222,24 @@ const TRECA_DATA = {
           "rawAn": 50,
           "askA": 4356,
           "askAn": 20
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 5700,
+          "p9": null,
+          "rawA": 4500,
+          "rawB": 3555,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n3/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥41000/旧¥5700)",
+          "stale": false,
+          "alert": null,
+          "p10n": 3,
+          "rawAn": 50,
+          "askA": 4356,
+          "askAn": 20
         }
       ]
     },
@@ -29209,6 +29929,24 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "p10": 5999,
+          "p9": null,
+          "rawA": 4200,
+          "rawB": 3600,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n4/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥44000/旧¥5999)",
+          "stale": false,
+          "alert": null,
+          "p10n": 4,
+          "rawAn": 50,
+          "askA": 4400,
+          "askAn": 22
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "p10": 5999,
           "p9": null,
           "rawA": 4200,
@@ -29928,6 +30666,24 @@ const TRECA_DATA = {
           "rawAn": 22,
           "askA": 8900,
           "askAn": 35
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "p10": 114999,
+          "p9": null,
+          "rawA": 11500,
+          "rawB": 7800,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-03・PSA10約定n4/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥46000/旧¥114999)",
+          "stale": false,
+          "alert": null,
+          "p10n": 4,
+          "rawAn": 22,
+          "askA": 8900,
+          "askAn": 35
         }
       ]
     }
@@ -30186,6 +30942,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 10899,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 10899,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
@@ -30469,6 +31233,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単価(price/個数)代用・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 920,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単価(price/個数)代用・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -30747,6 +31519,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 1100,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ]
     },
@@ -31003,6 +31783,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 16499,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 16499,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
@@ -31281,6 +32069,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 7050,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 7050,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
@@ -31565,6 +32361,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 6890,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -31839,6 +32643,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 10499,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 10499,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
@@ -32123,6 +32935,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 11396,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -32402,6 +33222,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 57800,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ]
     },
@@ -32664,6 +33492,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 55980,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ]
     },
@@ -32921,6 +33757,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 7800,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 7800,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
@@ -33205,6 +34049,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
+          "box": 54000,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
         }
       ]
     },
@@ -33462,6 +34314,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 6500,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 6500,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
@@ -33780,6 +34640,14 @@ const TRECA_DATA = {
         },
         {
           "at": "2026-12-03T23:46:12.213+09:00",
+          "box": 17050,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-03T23:49:14.829+09:00",
           "box": 17050,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-03・約定20行",

@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-06T14:14:20.981+09:00",
-  "updatedBy": "daily_market_refresh 2026-12-06: cards42枚(OK 42/stale 0) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
+  "updatedAt": "2026-12-06T14:18:37.892+09:00",
+  "updatedBy": "treca-scout 2026-12-06: 10/25実測の様子見3枚を記帳(invest:false・rate10=PSA公式2026-10-25実測・価格=12/6スニダン約定) / daily_market_refresh 2026-12-06: cards42枚(OK 42/stale 0) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
   "games": [
     {
       "id": "onepiece",
@@ -33710,6 +33710,153 @@ const TRECA_DATA = {
           "askAn": 34
         }
       ]
+    },
+    {
+      "id": "pk-smp-297-eevee-snorlax-gx-107497",
+      "game": "pokemon",
+      "name": "イーブイ&カビゴンGX [SM-P 297] (タッグボルト ブースト BOXキャンペーン)",
+      "number": "297/SM-P",
+      "variant": "FA/EEVEE & SNRLX.GX・TAG BOLT BOOST.BOX CAMP.（PSAラベル）",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/35b9e3c9-ee3d-486a-abb5-3720106c606e.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/107497",
+        "psaPop": "https://www.psacard.com/spec/psa/2690582"
+      },
+      "watch": true,
+      "invest": false,
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-06T14:17:19.457+09:00",
+          "p10": 97800,
+          "p9": 28800,
+          "rawA": 44000,
+          "rawB": 24500,
+          "pop10": 5198,
+          "popTotal": 7986,
+          "rate10": 65.09,
+          "currency": "JPY",
+          "src": "treca-scout 2026-12-06 様子見で記帳(Shin指示「記帳して」)・p10/p9/rawA=スニダン約定(apparels/107497)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate 2026-10-25実測(spec2690582・cert158626224から特定・pop10=5198/popTotal=7986・PSA9=2295)",
+          "stale": false,
+          "alert": null,
+          "p10n": 143,
+          "rawAn": 8,
+          "askA": 43000,
+          "askAn": 5
+        }
+      ],
+      "signals": {
+        "ebay": {
+          "asOf": "2026-10-25",
+          "grade": 10,
+          "currency": "USD",
+          "n": null,
+          "soldMedianUSD": 472,
+          "medianBasis": "eBay全込み(n4・先頭5件)",
+          "newest": "2026-10-23",
+          "src": "PSA getSalesBySpecId(spec2690582) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
+        }
+      }
+    },
+    {
+      "id": "pk-sp-002-shibuya-pikachu-91127",
+      "game": "pokemon",
+      "name": "シブヤのピカチュウ [S-P 002] (ポケモンセンターシブヤ オープン記念)",
+      "number": "002/S-P",
+      "variant": "SHIBUYA'S PIKACHU・PM CENTER SHIBUYA OPENING（PSAラベル）",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/2388638e-2972-469c-9f0c-7894b0cfb84f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91127",
+        "psaPop": "https://www.psacard.com/spec/psa/2894941"
+      },
+      "watch": true,
+      "invest": false,
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-06T14:17:19.457+09:00",
+          "p10": 143900,
+          "p9": 35800,
+          "rawA": null,
+          "rawB": 14900,
+          "pop10": 8063,
+          "popTotal": 15548,
+          "rate10": 51.86,
+          "currency": "JPY",
+          "src": "treca-scout 2026-12-06 様子見で記帳(Shin指示「記帳して」)・p10/p9/rawA=スニダン約定(apparels/91127)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate 2026-10-25実測(spec2894941・cert161515835から特定・pop10=8063/popTotal=15548・PSA9=4342)",
+          "stale": false,
+          "alert": null,
+          "p10n": 82,
+          "rawAn": 0,
+          "askA": null,
+          "askAn": 0
+        }
+      ],
+      "signals": {
+        "ebay": {
+          "asOf": "2026-10-25",
+          "grade": 10,
+          "currency": "USD",
+          "n": null,
+          "soldMedianUSD": 741.1,
+          "medianBasis": "eBay全込み(n5・先頭5件)",
+          "newest": "2026-10-23",
+          "src": "PSA getSalesBySpecId(spec2894941) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
+        }
+      }
+    },
+    {
+      "id": "pk-xyp-030-charizard-ex-182581",
+      "game": "pokemon",
+      "name": "リザードンEX [030/XY-P] (2014年コロコロコミック3月号付録)",
+      "number": "030/XY-P",
+      "variant": "CHARIZARD EX・PROMO-COROCORO MAGAZINE（PSAラベル）",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/082a8e65-a603-4eca-911b-bf6997d5829f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/182581",
+        "psaPop": "https://www.psacard.com/spec/psa/2027880"
+      },
+      "watch": true,
+      "invest": false,
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-06T14:17:19.457+09:00",
+          "p10": 118800,
+          "p9": 32000,
+          "rawA": 41900,
+          "rawB": 20000,
+          "pop10": 1360,
+          "popTotal": 3047,
+          "rate10": 44.63,
+          "currency": "JPY",
+          "src": "treca-scout 2026-12-06 様子見で記帳(Shin指示「記帳して」)・p10/p9/rawA=スニダン約定(apparels/182581)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate 2026-10-25実測(spec2027880・cert166657018から特定・pop10=1360/popTotal=3047・PSA9=639)",
+          "stale": false,
+          "alert": null,
+          "p10n": 81,
+          "rawAn": 15,
+          "askA": 90000,
+          "askAn": 3
+        }
+      ],
+      "signals": {
+        "ebay": {
+          "asOf": "2026-10-25",
+          "grade": 10,
+          "currency": "USD",
+          "n": null,
+          "soldMedianUSD": 768.59,
+          "medianBasis": "eBay全込み(n4・先頭5件)",
+          "newest": "2026-10-19",
+          "src": "PSA getSalesBySpecId(spec2027880) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
+        }
+      }
     }
   ],
   "boxes": [

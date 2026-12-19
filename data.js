@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T01:15:10.989+09:00",
-  "updatedBy": "daily_market_refresh 2026-12-20: cards45枚(OK 44/stale 1) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
+  "updatedAt": "2026-12-20T01:19:59.424+09:00",
+  "updatedBy": "prune_negative_ev 2026-12-20: 非保有EVマイナス1枚削除(pk-sp-002-shibuya-pikachu-91127). 45→44枚.",
   "games": [
     {
       "id": "onepiece",
@@ -34429,91 +34429,6 @@ const TRECA_DATA = {
           "medianBasis": "eBay全込み(n4・先頭5件)",
           "newest": "2026-10-23",
           "src": "PSA getSalesBySpecId(spec2690582) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
-        }
-      }
-    },
-    {
-      "id": "pk-sp-002-shibuya-pikachu-91127",
-      "game": "pokemon",
-      "name": "シブヤのピカチュウ [S-P 002] (ポケモンセンターシブヤ オープン記念)",
-      "number": "002/S-P",
-      "variant": "SHIBUYA'S PIKACHU・PM CENTER SHIBUYA OPENING（PSAラベル）",
-      "lang": "ja",
-      "image": "https://cdn.snkrdunk.com/upload_bg_removed/2388638e-2972-469c-9f0c-7894b0cfb84f.webp",
-      "imageNote": "",
-      "links": {
-        "snkrdunk": "https://snkrdunk.com/apparels/91127",
-        "psaPop": "https://www.psacard.com/spec/psa/2894941"
-      },
-      "watch": true,
-      "invest": false,
-      "gradingCostDefault": 12770,
-      "snapshots": [
-        {
-          "at": "2026-12-06T14:17:19.457+09:00",
-          "p10": 143900,
-          "p9": 35800,
-          "rawA": null,
-          "rawB": 14900,
-          "pop10": 8063,
-          "popTotal": 15548,
-          "rate10": 51.86,
-          "currency": "JPY",
-          "src": "treca-scout 2026-12-06 様子見で記帳(Shin指示「記帳して」)・p10/p9/rawA=スニダン約定(apparels/91127)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate 2026-10-25実測(spec2894941・cert161515835から特定・pop10=8063/popTotal=15548・PSA9=4342)",
-          "stale": false,
-          "alert": null,
-          "p10n": 82,
-          "rawAn": 0,
-          "askA": null,
-          "askAn": 0
-        },
-        {
-          "at": "2026-12-19T23:12:08.893+09:00",
-          "p10": 130000,
-          "p9": 38888,
-          "rawA": null,
-          "rawB": 14900,
-          "pop10": 8063,
-          "popTotal": 15548,
-          "rate10": 51.86,
-          "currency": "JPY",
-          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-19・PSA10約定n36/proxy率64.3%・rate10は前回cert継承・rawB±>50%保留(新¥25000/旧¥14900)",
-          "stale": false,
-          "alert": null,
-          "p10n": 36,
-          "rawAn": 0,
-          "askA": 75000,
-          "askAn": 2
-        },
-        {
-          "at": "2026-12-20T01:15:10.989+09:00",
-          "p10": 130000,
-          "p9": 38888,
-          "rawA": 75000,
-          "rawB": 14900,
-          "pop10": 8063,
-          "popTotal": 15548,
-          "rate10": 51.86,
-          "currency": "JPY",
-          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-20・PSA10約定n36/proxy率64.3%・rate10は前回cert継承・rawB±>50%保留(新¥25000/旧¥14900)",
-          "stale": false,
-          "alert": null,
-          "p10n": 36,
-          "rawAn": 1,
-          "askA": 80000,
-          "askAn": 1
-        }
-      ],
-      "signals": {
-        "ebay": {
-          "asOf": "2026-10-25",
-          "grade": 10,
-          "currency": "USD",
-          "n": null,
-          "soldMedianUSD": 741.1,
-          "medianBasis": "eBay全込み(n5・先頭5件)",
-          "newest": "2026-10-23",
-          "src": "PSA getSalesBySpecId(spec2894941) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
         }
       }
     },

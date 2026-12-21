@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-20T10:40:51.745+09:00",
-  "updatedBy": "daily_market_refresh 2026-12-20: cards44枚(OK 43/stale 1) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
+  "updatedAt": "2026-12-21T14:25:27.614+09:00",
+  "updatedBy": "daily_market_refresh 2026-12-21: cards44枚(OK 44/stale 0) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
   "games": [
     {
       "id": "onepiece",
@@ -741,6 +741,24 @@ const TRECA_DATA = {
           "rate10": 80.95,
           "currency": "JPY",
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-20・PSA10約定n52/proxy率86.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 52,
+          "rawAn": 2,
+          "askA": null,
+          "askAn": 0
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 45500,
+          "p9": 12000,
+          "rawA": 17900,
+          "rawB": 23000,
+          "pop10": 1300,
+          "popTotal": 1606,
+          "rate10": 80.95,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n52/proxy率86.7%・rate10は前回cert継承",
           "stale": false,
           "alert": null,
           "p10n": 52,
@@ -1590,6 +1608,24 @@ const TRECA_DATA = {
           "rate10": 96.26,
           "currency": "JPY",
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-20・PSA10約定n68/proxy率97.1%・rate10は前回cert継承・rawA±>50%保留(新¥7980/旧¥5000)・rawB±>50%保留(新¥3200/旧¥14500)",
+          "stale": false,
+          "alert": null,
+          "p10n": 68,
+          "rawAn": 1,
+          "askA": 6500,
+          "askAn": 4
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 15000,
+          "p9": 9000,
+          "rawA": 5000,
+          "rawB": 14500,
+          "pop10": 1775,
+          "popTotal": 1844,
+          "rate10": 96.26,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n68/proxy率97.1%・rate10は前回cert継承・rawA±>50%保留(新¥7980/旧¥5000)・rawB±>50%保留(新¥3200/旧¥14500)",
           "stale": false,
           "alert": null,
           "p10n": 68,
@@ -2461,6 +2497,24 @@ const TRECA_DATA = {
           "rawAn": 20,
           "askA": 3980,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 7000,
+          "p9": 1500,
+          "rawA": 4000,
+          "rawB": 2500,
+          "pop10": 703,
+          "popTotal": 854,
+          "rate10": 82.32,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n41/proxy率89.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 41,
+          "rawAn": 20,
+          "askA": 3980,
+          "askAn": 5
         }
       ],
       "signals": {
@@ -3326,6 +3380,24 @@ const TRECA_DATA = {
           "rawAn": 25,
           "askA": 2800,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 4900,
+          "p9": null,
+          "rawA": 1750,
+          "rawB": 1000,
+          "pop10": 990,
+          "popTotal": 1019,
+          "rate10": 97.15,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n41/proxy率97.6%・rate10は前回cert継承・p10<p9逆転・PSA9薄商い(約定n1/最終2026-07-22)→p9=null(p10¥4900/p9¥11000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 41,
+          "rawAn": 25,
+          "askA": 2800,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -4175,6 +4247,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": null,
           "askAn": 0
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 158000,
+          "p9": 70000,
+          "rawA": 75000,
+          "rawB": 60000,
+          "pop10": 2055,
+          "popTotal": 2943,
+          "rate10": 69.83,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n74/proxy率92.5%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 74,
+          "rawAn": 1,
+          "askA": null,
+          "askAn": 0
         }
       ],
       "signals": {
@@ -4322,7 +4412,7 @@ const TRECA_DATA = {
             "verdict": "上昇"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -5039,6 +5129,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 8500,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 22480,
+          "p9": 6790,
+          "rawA": 8500,
+          "rawB": 6000,
+          "pop10": 28126,
+          "popTotal": 45922,
+          "rate10": 61.25,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n63/proxy率96.9%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 63,
+          "rawAn": 3,
+          "askA": 9300,
+          "askAn": 4
         }
       ],
       "signals": {
@@ -5186,7 +5294,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -5903,6 +6011,24 @@ const TRECA_DATA = {
           "rawAn": 8,
           "askA": 14200,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 42000,
+          "p9": 10000,
+          "rawA": 15500,
+          "rawB": 10000,
+          "pop10": 21362,
+          "popTotal": 42324,
+          "rate10": 50.47,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n43/proxy率74.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 43,
+          "rawAn": 11,
+          "askA": 19999,
+          "askAn": 2
         }
       ],
       "signals": {
@@ -6050,7 +6176,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -6767,6 +6893,24 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 14500,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 30000,
+          "p9": 16500,
+          "rawA": 15500,
+          "rawB": 12222,
+          "pop10": 29773,
+          "popTotal": 32749,
+          "rate10": 90.91,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n57/proxy率96.6%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 57,
+          "rawAn": 4,
+          "askA": 14000,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -6914,7 +7058,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -7631,6 +7775,24 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 13900,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 23999,
+          "p9": 11000,
+          "rawA": 13500,
+          "rawB": 10000,
+          "pop10": 49755,
+          "popTotal": 55695,
+          "rate10": 89.33,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n49/proxy率96.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 49,
+          "rawAn": 7,
+          "askA": 13900,
+          "askAn": 4
         }
       ],
       "signals": {
@@ -7778,7 +7940,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -8495,6 +8657,24 @@ const TRECA_DATA = {
           "rawAn": 6,
           "askA": 5600,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 10100,
+          "p9": 5498,
+          "rawA": 5700,
+          "rawB": 3990,
+          "pop10": 11478,
+          "popTotal": 12739,
+          "rate10": 90.1,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n65/proxy率97%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 65,
+          "rawAn": 6,
+          "askA": 5600,
+          "askAn": 4
         }
       ],
       "signals": {
@@ -8642,7 +8822,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -9359,6 +9539,24 @@ const TRECA_DATA = {
           "rawAn": 4,
           "askA": 6499,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 18490,
+          "p9": 5999,
+          "rawA": 6500,
+          "rawB": 4400,
+          "pop10": 41151,
+          "popTotal": 47067,
+          "rate10": 87.43,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n61/proxy率88.4%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 61,
+          "rawAn": 4,
+          "askA": 6499,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -9506,7 +9704,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -10223,6 +10421,24 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 2600,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 7200,
+          "p9": 2400,
+          "rawA": 2500,
+          "rawB": 1600,
+          "pop10": 5554,
+          "popTotal": 8885,
+          "rate10": 62.51,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n50/proxy率86.2%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 50,
+          "rawAn": 7,
+          "askA": 2600,
+          "askAn": 4
         }
       ],
       "signals": {
@@ -10370,7 +10586,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -11087,6 +11303,24 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 34000,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 65000,
+          "p9": 27000,
+          "rawA": 29000,
+          "rawB": 23000,
+          "pop10": 18023,
+          "popTotal": 21520,
+          "rate10": 83.75,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n72/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 72,
+          "rawAn": 3,
+          "askA": 34000,
+          "askAn": 5
         }
       ],
       "signals": {
@@ -11223,18 +11457,18 @@ const TRECA_DATA = {
         },
         "buyback": {
           "shop": "トレカバンク",
-          "p10JPY": 56000,
-          "at": "2026-12-17",
+          "p10JPY": 63000,
+          "at": "2026-12-21",
           "trend": {
-            "m1Med": 57000,
+            "m1Med": 56000,
             "m3Med": 63000,
             "hi": 137000,
             "lo": 50000,
-            "n": 237,
+            "n": 238,
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -11951,6 +12185,24 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 70000,
           "askAn": 2
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 129800,
+          "p9": 55000,
+          "rawA": 73000,
+          "rawB": 54000,
+          "pop10": 26786,
+          "popTotal": 31843,
+          "rate10": 84.12,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n66/proxy率91.7%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 66,
+          "rawAn": 3,
+          "askA": 70000,
+          "askAn": 2
         }
       ],
       "signals": {
@@ -12098,7 +12350,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -12815,6 +13067,24 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": null,
           "askAn": 0
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 4250,
+          "p9": 2880,
+          "rawA": 1000,
+          "rawB": 1000,
+          "pop10": 17529,
+          "popTotal": 18896,
+          "rate10": 92.77,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n63/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 63,
+          "rawAn": 0,
+          "askA": 1000,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -12962,7 +13232,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -13679,6 +13949,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 1000,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 4390,
+          "p9": 2540,
+          "rawA": 1000,
+          "rawB": 1000,
+          "pop10": 15311,
+          "popTotal": 16574,
+          "rate10": 92.38,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n76/proxy率97.4%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 76,
+          "rawAn": 1,
+          "askA": 1000,
+          "askAn": 4
         }
       ],
       "signals": {
@@ -13826,7 +14114,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -14543,6 +14831,24 @@ const TRECA_DATA = {
           "rawAn": 2,
           "askA": 1100,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 4490,
+          "p9": 2800,
+          "rawA": 1000,
+          "rawB": 2000,
+          "pop10": 12416,
+          "popTotal": 13453,
+          "rate10": 92.29,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n79/proxy率97.5%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 79,
+          "rawAn": 1,
+          "askA": 1100,
+          "askAn": 3
         }
       ],
       "signals": {
@@ -14679,18 +14985,18 @@ const TRECA_DATA = {
         },
         "buyback": {
           "shop": "トレカバンク",
-          "p10JPY": 4000,
-          "at": "2026-11-26",
+          "p10JPY": 4500,
+          "at": "2026-12-21",
           "trend": {
-            "m1Med": 4550,
-            "m3Med": 4000,
+            "m1Med": 4250,
+            "m3Med": 4250,
             "hi": 9000,
             "lo": 3000,
-            "n": 32,
-            "verdict": "上昇"
+            "n": 33,
+            "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -15407,6 +15713,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 3999,
           "askAn": 8
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 12200,
+          "p9": 5980,
+          "rawA": 3200,
+          "rawB": 1200,
+          "pop10": 14240,
+          "popTotal": 17751,
+          "rate10": 80.22,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n62/proxy率89.9%・rate10は前回cert継承・rawB±>50%保留(新¥1900/旧¥1200)",
+          "stale": false,
+          "alert": null,
+          "p10n": 62,
+          "rawAn": 1,
+          "askA": 3999,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -15554,7 +15878,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -16271,6 +16595,24 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": 2670,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 10499,
+          "p9": 2800,
+          "rawA": 2670,
+          "rawB": 2000,
+          "pop10": 279187,
+          "popTotal": 318867,
+          "rate10": 87.55,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n18/proxy率46.2%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 18,
+          "rawAn": 1,
+          "askA": null,
+          "askAn": 0
         }
       ],
       "signals": {
@@ -16418,7 +16760,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -17135,6 +17477,24 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": 1000,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 4099,
+          "p9": 1499,
+          "rawA": 1000,
+          "rawB": null,
+          "pop10": 8764,
+          "popTotal": 10118,
+          "rate10": 86.62,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n87/proxy率95.6%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 87,
+          "rawAn": 0,
+          "askA": 1000,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -17282,7 +17642,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -17999,6 +18359,24 @@ const TRECA_DATA = {
           "rawAn": 10,
           "askA": 22000,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 47900,
+          "p9": 13000,
+          "rawA": 17499,
+          "rawB": 9500,
+          "pop10": 515,
+          "popTotal": 1084,
+          "rate10": 47.51,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n55/proxy率76.4%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 55,
+          "rawAn": 10,
+          "askA": 22000,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -18146,7 +18524,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -18879,6 +19257,24 @@ const TRECA_DATA = {
           "rawAn": 4,
           "askA": 4000,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 6000,
+          "p9": 4000,
+          "rawA": 3500,
+          "rawB": 3000,
+          "pop10": 604,
+          "popTotal": 673,
+          "rate10": 89.75,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n67/proxy率97.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 67,
+          "rawAn": 3,
+          "askA": 3800,
+          "askAn": 4
         }
       ],
       "signals": {
@@ -19728,6 +20124,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 6500,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 14500,
+          "p9": 4950,
+          "rawA": 6300,
+          "rawB": 3890,
+          "pop10": 16184,
+          "popTotal": 19063,
+          "rate10": 84.9,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n39/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 39,
+          "rawAn": 1,
+          "askA": 6500,
+          "askAn": 2
         }
       ],
       "signals": {
@@ -20593,6 +21007,24 @@ const TRECA_DATA = {
           "rawAn": 12,
           "askA": 3400,
           "askAn": 8
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 8500,
+          "p9": 4000,
+          "rawA": 3999,
+          "rawB": 3900,
+          "pop10": 185,
+          "popTotal": 198,
+          "rate10": 93.43,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n60/proxy率93.8%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 60,
+          "rawAn": 12,
+          "askA": 3400,
+          "askAn": 8
         }
       ],
       "signals": {
@@ -21442,6 +21874,24 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 6980,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 10900,
+          "p9": 3500,
+          "rawA": 5500,
+          "rawB": 4500,
+          "pop10": 2699,
+          "popTotal": 3087,
+          "rate10": 87.43,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n49/proxy率92.5%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 49,
+          "rawAn": 1,
+          "askA": 6980,
+          "askAn": 1
         }
       ],
       "signals": {
@@ -21589,7 +22039,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -22300,6 +22750,24 @@ const TRECA_DATA = {
           "rate10": null,
           "currency": "JPY",
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-20・PSA10約定n2/proxy率50%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 2,
+          "rawAn": 3,
+          "askA": 2800,
+          "askAn": 1
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 6400,
+          "p9": 2500,
+          "rawA": 1000,
+          "rawB": null,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n2/proxy率50%・rate10は前回cert継承",
           "stale": false,
           "alert": null,
           "p10n": 2,
@@ -23031,6 +23499,24 @@ const TRECA_DATA = {
           "stale": false,
           "alert": null,
           "p10n": 77,
+          "rawAn": 0,
+          "askA": 9000,
+          "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 9000,
+          "p9": null,
+          "rawA": 15000,
+          "rawB": 17000,
+          "pop10": 1384,
+          "popTotal": 1411,
+          "rate10": 98.09,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n80/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 80,
           "rawAn": 0,
           "askA": 9000,
           "askAn": 3
@@ -23885,6 +24371,24 @@ const TRECA_DATA = {
           "rawAn": 9,
           "askA": 149999,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 385000,
+          "p9": 130000,
+          "rawA": 139999,
+          "rawB": 130000,
+          "pop10": 50067,
+          "popTotal": 117438,
+          "rate10": 42.63,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n40/proxy率74.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 40,
+          "rawAn": 8,
+          "askA": 149999,
+          "askAn": 6
         }
       ],
       "signals": {
@@ -24032,7 +24536,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -24751,6 +25255,24 @@ const TRECA_DATA = {
           "rawAn": 18,
           "askA": 32000,
           "askAn": 12
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 113000,
+          "p9": 24100,
+          "rawA": 37000,
+          "rawB": 25000,
+          "pop10": 3735,
+          "popTotal": 7171,
+          "rate10": 52.08,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n40/proxy率83.3%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 40,
+          "rawAn": 16,
+          "askA": 29500,
+          "askAn": 14
         }
       ],
       "signals": {
@@ -24898,7 +25420,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -25600,6 +26122,24 @@ const TRECA_DATA = {
           "rawAn": 6,
           "askA": 72000,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 145000,
+          "p9": 45800,
+          "rawA": 70000,
+          "rawB": 30000,
+          "pop10": 7459,
+          "popTotal": 12825,
+          "rate10": 58.15,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n33/proxy率56.9%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 33,
+          "rawAn": 5,
+          "askA": 72000,
+          "askAn": 3
         }
       ],
       "signals": {
@@ -25747,7 +26287,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -26449,6 +26989,24 @@ const TRECA_DATA = {
           "rawAn": 13,
           "askA": 30000,
           "askAn": 8
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 140000,
+          "p9": 24500,
+          "rawA": 39999,
+          "rawB": 19999,
+          "pop10": 2571,
+          "popTotal": 5676,
+          "rate10": 45.3,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n36/proxy率75%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 36,
+          "rawAn": 12,
+          "askA": 30000,
+          "askAn": 8
         }
       ],
       "signals": {
@@ -26596,7 +27154,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -27298,6 +27856,24 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 32000,
           "askAn": 16
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 125000,
+          "p9": 42000,
+          "rawA": 38000,
+          "rawB": 23500,
+          "pop10": 1354,
+          "popTotal": 3400,
+          "rate10": 39.82,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n26/proxy率60.5%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 26,
+          "rawAn": 7,
+          "askA": 32000,
+          "askAn": 15
         }
       ],
       "signals": {
@@ -27445,7 +28021,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -28147,6 +28723,24 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 65000,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 123900,
+          "p9": 45000,
+          "rawA": 62000,
+          "rawB": 50000,
+          "pop10": 13526,
+          "popTotal": 16927,
+          "rate10": 79.9,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n69/proxy率94.5%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 69,
+          "rawAn": 5,
+          "askA": 65000,
+          "askAn": 3
         }
       ],
       "signals": {
@@ -28294,7 +28888,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -28996,6 +29590,24 @@ const TRECA_DATA = {
           "rawAn": 12,
           "askA": 58000,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 119999,
+          "p9": 50000,
+          "rawA": 67000,
+          "rawB": 38000,
+          "pop10": 13447,
+          "popTotal": 16367,
+          "rate10": 82.15,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n58/proxy率95.1%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 58,
+          "rawAn": 14,
+          "askA": 65000,
+          "askAn": 3
         }
       ],
       "signals": {
@@ -29143,7 +29755,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -29560,6 +30172,24 @@ const TRECA_DATA = {
           "rawAn": 20,
           "askA": 4980,
           "askAn": 39
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 25000,
+          "p9": 7000,
+          "rawA": 5200,
+          "rawB": 3900,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n9/proxy率100%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 9,
+          "rawAn": 27,
+          "askA": 5300,
+          "askAn": 30
         }
       ]
     },
@@ -29974,6 +30604,24 @@ const TRECA_DATA = {
           "alert": null,
           "p10n": 13,
           "rawAn": 17,
+          "askA": 3500,
+          "askAn": 31
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 83000,
+          "p9": 4500,
+          "rawA": 3800,
+          "rawB": 2350,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n12/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥20500/旧¥83000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 12,
+          "rawAn": 19,
           "askA": 3500,
           "askAn": 31
         }
@@ -30410,6 +31058,24 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 15300,
           "askAn": 27
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 21000,
+          "p9": null,
+          "rawA": 15700,
+          "rawB": 13000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n38/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥33500/旧¥21000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 38,
+          "rawAn": 21,
+          "askA": 15000,
+          "askAn": 22
         }
       ]
     },
@@ -30844,6 +31510,24 @@ const TRECA_DATA = {
           "rawAn": 16,
           "askA": 14500,
           "askAn": 33
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 17500,
+          "p9": 13500,
+          "rawA": 14500,
+          "rawB": 11500,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n20/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥38500/旧¥17500)・rawA±>50%保留(新¥25000/旧¥14500)",
+          "stale": false,
+          "alert": null,
+          "p10n": 20,
+          "rawAn": 24,
+          "askA": 13000,
+          "askAn": 32
         }
       ]
     },
@@ -31260,6 +31944,24 @@ const TRECA_DATA = {
           "rawAn": 21,
           "askA": 5298,
           "askAn": 20
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 7555,
+          "p9": 6000,
+          "rawA": 5180,
+          "rawB": 3975,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n15/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥21500/旧¥7555)",
+          "stale": false,
+          "alert": null,
+          "p10n": 15,
+          "rawAn": 16,
+          "askA": 4950,
+          "askAn": 43
         }
       ]
     },
@@ -31676,6 +32378,24 @@ const TRECA_DATA = {
           "rawAn": 16,
           "askA": 4250,
           "askAn": 33
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 5700,
+          "p9": null,
+          "rawA": 4500,
+          "rawB": 3300,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n23/proxy率95.8%・rate10は前回cert継承・p10±>50%保留(新¥22000/旧¥5700)・p10<p9逆転・PSA9薄商い(約定n1/最終2026-12-20)→p9=null(p10¥5700/p9¥6000)",
+          "stale": false,
+          "alert": null,
+          "p10n": 23,
+          "rawAn": 19,
+          "askA": 4400,
+          "askAn": 40
         }
       ]
     },
@@ -32092,6 +32812,24 @@ const TRECA_DATA = {
           "rawAn": 23,
           "askA": 4650,
           "askAn": 32
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 5999,
+          "p9": null,
+          "rawA": 4580,
+          "rawB": 3700,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n17/proxy率100%・rate10は前回cert継承・p10±>50%保留(新¥23400/旧¥5999)",
+          "stale": false,
+          "alert": null,
+          "p10n": 17,
+          "rawAn": 24,
+          "askA": 4500,
+          "askAn": 36
         }
       ]
     },
@@ -32508,6 +33246,24 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 8500,
           "askAn": 16
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 114999,
+          "p9": 9990,
+          "rawA": 10500,
+          "rawB": 8100,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n26/proxy率89.7%・rate10は前回cert継承・p10±>50%保留(新¥29000/旧¥114999)",
+          "stale": false,
+          "alert": null,
+          "p10n": 26,
+          "rawAn": 8,
+          "askA": 8500,
+          "askAn": 19
         }
       ]
     },
@@ -32596,6 +33352,24 @@ const TRECA_DATA = {
           "stale": false,
           "alert": null,
           "p10n": 60,
+          "rawAn": 7,
+          "askA": 32000,
+          "askAn": 5
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 88900,
+          "p9": 30000,
+          "rawA": 42999,
+          "rawB": 24999,
+          "pop10": 5198,
+          "popTotal": 7986,
+          "rate10": 65.09,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n63/proxy率91.3%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 63,
           "rawAn": 7,
           "askA": 32000,
           "askAn": 5
@@ -32696,6 +33470,24 @@ const TRECA_DATA = {
           "rate10": 44.63,
           "currency": "JPY",
           "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-20・PSA10約定n33/proxy率70.2%・rate10は前回cert継承",
+          "stale": false,
+          "alert": null,
+          "p10n": 33,
+          "rawAn": 6,
+          "askA": 50000,
+          "askAn": 2
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "p10": 119000,
+          "p9": 30000,
+          "rawA": 41900,
+          "rawB": 20000,
+          "pop10": 1360,
+          "popTotal": 3047,
+          "rate10": 44.63,
+          "currency": "JPY",
+          "src": "daily auto価格更新(スニダン直近3約定中央値・実売/ask不使用) 2026-12-21・PSA10約定n33/proxy率70.2%・rate10は前回cert継承",
           "stale": false,
           "alert": null,
           "p10n": 33,
@@ -33041,6 +33833,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 11100,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -33057,7 +33857,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -33383,6 +34183,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単価(price/個数)代用・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 1000,
+          "n": 1,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・n1中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -33399,7 +34207,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": true,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -33723,6 +34531,14 @@ const TRECA_DATA = {
           "box": 1000,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 1000,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
           "stale": false,
           "alert": null
         }
@@ -34050,6 +34866,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 14299,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -34066,7 +34890,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -34392,6 +35216,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 7379,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -34408,7 +35240,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -34735,23 +35567,31 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 7000,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
         "buyback": {
           "shop": "トレカバンク",
-          "boxJPY": 7600,
-          "at": "2026-12-20",
+          "boxJPY": 7300,
+          "at": "2026-12-21",
           "trend": {
-            "m1Med": 7500,
-            "m3Med": 9050,
+            "m1Med": 7400,
+            "m3Med": 9000,
             "hi": 16500,
-            "lo": 7400,
-            "n": 79,
+            "lo": 7300,
+            "n": 80,
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -35078,6 +35918,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 10150,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -35094,7 +35942,7 @@ const TRECA_DATA = {
             "verdict": "横ばい"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -35421,6 +36269,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 9900,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -35437,7 +36293,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -35762,6 +36618,14 @@ const TRECA_DATA = {
           "box": 55000,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 55000,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
           "stale": false,
           "alert": null
         }
@@ -36090,6 +36954,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 58000,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ]
     },
@@ -36416,6 +37288,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 7120,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ],
       "signals": {
@@ -36432,7 +37312,7 @@ const TRECA_DATA = {
             "verdict": "下落"
           },
           "verify": false,
-          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-20取得"
+          "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-21取得"
         }
       }
     },
@@ -36757,6 +37637,14 @@ const TRECA_DATA = {
           "box": 54500,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 54500,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
           "stale": false,
           "alert": null
         }
@@ -37085,6 +37973,14 @@ const TRECA_DATA = {
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
           "stale": false,
           "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 6000,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
+          "stale": false,
+          "alert": null
         }
       ]
     },
@@ -37273,6 +38169,14 @@ const TRECA_DATA = {
           "box": 18000,
           "n": 3,
           "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-20・約定20行",
+          "stale": false,
+          "alert": null
+        },
+        {
+          "at": "2026-12-21T14:25:27.614+09:00",
+          "box": 18099,
+          "n": 3,
+          "src": "daily auto価格更新(スニダンsales-history・単箱1個・直近3中央値・実売/ask不使用) 2026-12-21・約定20行",
           "stale": false,
           "alert": null
         }

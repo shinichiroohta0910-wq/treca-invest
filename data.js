@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T07:35:53.546+09:00",
-  "updatedBy": "daily_market_refresh 2026-12-25: cards44枚(OK 44/stale 0) + boxes14件(OK 14/stale 0) 価格実約定更新(alert 0). rate10は前回cert値継承.",
+  "updatedAt": "2026-12-25T11:04:36.455+09:00",
+  "updatedBy": "psa_refresh 2026-12-25: rate10 34枚更新・eBay実売 0枚(USD/期間別/Auction主).",
   "games": [
     {
       "id": "onepiece",
@@ -855,6 +855,22 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 15000,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 39999,
+          "p9": 12000,
+          "rawA": 15000,
+          "rawB": 23000,
+          "pop10": 2287,
+          "popTotal": 3198,
+          "rate10": 71.51,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 71.51% (g10=2287/total=3198・spec9929757) / 価格は直近値を据え置き(再取得せず) / 旧80.95% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 55,
+          "rawAn": 5
         }
       ],
       "signals": {
@@ -1812,6 +1828,22 @@ const TRECA_DATA = {
           "rawAn": 2,
           "askA": 5800,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 13000,
+          "p9": 9000,
+          "rawA": 7240,
+          "rawB": 14500,
+          "pop10": 2986,
+          "popTotal": 3111,
+          "rate10": 95.98,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 95.98% (g10=2986/total=3111・spec9929764) / 価格は直近値を据え置き(再取得せず) / 旧96.26% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 65,
+          "rawAn": 2
         }
       ],
       "signals": {
@@ -2463,6 +2495,22 @@ const TRECA_DATA = {
           "rawAn": 20,
           "askA": 3000,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 7000,
+          "p9": 1500,
+          "rawA": 4000,
+          "rawB": 2500,
+          "pop10": 1249,
+          "popTotal": 1551,
+          "rate10": 80.53,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 80.53% (g10=1249/total=1551・spec9929778) / 価格は直近値を据え置き(再取得せず) / 旧82.32% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 40,
+          "rawAn": 20
         }
       ],
       "signals": {
@@ -3114,6 +3162,22 @@ const TRECA_DATA = {
           "rawAn": 23,
           "askA": 2800,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 4700,
+          "p9": null,
+          "rawA": 1750,
+          "rawB": 1000,
+          "pop10": 1525,
+          "popTotal": 1574,
+          "rate10": 96.89,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 96.89% (g10=1525/total=1574・spec9929769) / 価格は直近値を据え置き(再取得せず) / 旧97.15% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 42,
+          "rawAn": 23
         }
       ],
       "signals": {
@@ -4071,6 +4135,22 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": null,
           "askAn": 0
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 159500,
+          "p9": 70000,
+          "rawA": 75000,
+          "rawB": 60000,
+          "pop10": 2209,
+          "popTotal": 3193,
+          "rate10": 69.18,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 69.18% (g10=2209/total=3193・spec2676664) / 価格は直近値を据え置き(再取得せず) / 旧69.83% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 76,
+          "rawAn": 1
         }
       ],
       "signals": {
@@ -5043,6 +5123,22 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": null,
           "askAn": 0
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 24000,
+          "p9": 7200,
+          "rawA": 9500,
+          "rawB": 5980,
+          "pop10": 39200,
+          "popTotal": 62281,
+          "rate10": 62.94,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 62.94% (g10=39200/total=62281・spec14269733) / 価格は直近値を据え置き(再取得せず) / 旧61.25% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 60,
+          "rawAn": 5
         }
       ],
       "signals": {
@@ -6015,6 +6111,22 @@ const TRECA_DATA = {
           "rawAn": 8,
           "askA": 14999,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 41500,
+          "p9": 11700,
+          "rawA": 14000,
+          "rawB": 9750,
+          "pop10": 24714,
+          "popTotal": 48727,
+          "rate10": 50.72,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 50.72% (g10=24714/total=48727・spec14158330) / 価格は直近値を据え置き(再取得せず) / 旧50.47% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 46,
+          "rawAn": 8
         }
       ],
       "signals": {
@@ -6987,6 +7099,22 @@ const TRECA_DATA = {
           "rawAn": 4,
           "askA": 15800,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 31990,
+          "p9": 16500,
+          "rawA": 14500,
+          "rawB": 12000,
+          "pop10": 39579,
+          "popTotal": 43688,
+          "rate10": 90.59,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 90.59% (g10=39579/total=43688・spec14955493) / 価格は直近値を据え置き(再取得せず) / 旧90.91% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 61,
+          "rawAn": 4
         }
       ],
       "signals": {
@@ -7959,6 +8087,22 @@ const TRECA_DATA = {
           "rawAn": 6,
           "askA": 13888,
           "askAn": 5
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 24499,
+          "p9": 11999,
+          "rawA": 13850,
+          "rawB": 10000,
+          "pop10": 56371,
+          "popTotal": 63227,
+          "rate10": 89.16,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 89.16% (g10=56371/total=63227・spec12376820) / 価格は直近値を据え置き(再取得せず) / 旧89.33% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 62,
+          "rawAn": 6
         }
       ],
       "signals": {
@@ -8931,6 +9075,22 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 5500,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 13000,
+          "p9": 5499,
+          "rawA": 5700,
+          "rawB": 3990,
+          "pop10": 16966,
+          "popTotal": 18755,
+          "rate10": 90.46,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 90.46% (g10=16966/total=18755・spec14955489) / 価格は直近値を据え置き(再取得せず) / 旧90.1% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 72,
+          "rawAn": 5
         }
       ],
       "signals": {
@@ -10875,6 +11035,22 @@ const TRECA_DATA = {
           "rawAn": 6,
           "askA": 2600,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 8400,
+          "p9": 2400,
+          "rawA": 2550,
+          "rawB": 1600,
+          "pop10": 7841,
+          "popTotal": 12450,
+          "rate10": 62.98,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 62.98% (g10=7841/total=12450・spec14955495) / 価格は直近値を据え置き(再取得せず) / 旧62.51% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 56,
+          "rawAn": 6
         }
       ],
       "signals": {
@@ -11847,6 +12023,22 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 34000,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 70000,
+          "p9": 27000,
+          "rawA": 34980,
+          "rawB": 23000,
+          "pop10": 19179,
+          "popTotal": 22957,
+          "rate10": 83.54,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 83.54% (g10=19179/total=22957・spec7917436) / 価格は直近値を据え置き(再取得せず) / 旧83.75% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 73,
+          "rawAn": 3
         }
       ],
       "signals": {
@@ -12819,6 +13011,22 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": null,
           "askAn": 0
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 143000,
+          "p9": 55000,
+          "rawA": 70000,
+          "rawB": 54000,
+          "pop10": 28759,
+          "popTotal": 34368,
+          "rate10": 83.68,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 83.68% (g10=28759/total=34368・spec10041062) / 価格は直近値を据え置き(再取得せず) / 旧84.12% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 58,
+          "rawAn": 5
         }
       ],
       "signals": {
@@ -13791,6 +13999,22 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": 1000,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 4390,
+          "p9": 2880,
+          "rawA": 1000,
+          "rawB": 1000,
+          "pop10": 28492,
+          "popTotal": 30542,
+          "rate10": 93.29,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 93.29% (g10=28492/total=30542・spec14955405) / 価格は直近値を据え置き(再取得せず) / 旧92.77% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 71,
+          "rawAn": 0
         }
       ],
       "signals": {
@@ -14763,6 +14987,22 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 1000,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 4299,
+          "p9": 2540,
+          "rawA": 1000,
+          "rawB": 1000,
+          "pop10": 21546,
+          "popTotal": 23257,
+          "rate10": 92.64,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 92.64% (g10=21546/total=23257・spec14955403) / 価格は直近値を据え置き(再取得せず) / 旧92.38% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 73,
+          "rawAn": 1
         }
       ],
       "signals": {
@@ -15735,6 +15975,22 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 1100,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 4400,
+          "p9": 2800,
+          "rawA": 1000,
+          "rawB": 2000,
+          "pop10": 17415,
+          "popTotal": 18822,
+          "rate10": 92.52,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 92.52% (g10=17415/total=18822・spec14955401) / 価格は直近値を据え置き(再取得せず) / 旧92.29% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 82,
+          "rawAn": 1
         }
       ],
       "signals": {
@@ -16707,6 +16963,22 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 3500,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 12999,
+          "p9": 5240,
+          "rawA": 3200,
+          "rawB": 1200,
+          "pop10": 15589,
+          "popTotal": 19571,
+          "rate10": 79.65,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 79.65% (g10=15589/total=19571・spec6984646) / 価格は直近値を据え置き(再取得せず) / 旧80.22% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 66,
+          "rawAn": 1
         }
       ],
       "signals": {
@@ -17679,6 +17951,22 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 16900,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 9380,
+          "p9": 2800,
+          "rawA": 2900,
+          "rawB": 2000,
+          "pop10": 319059,
+          "popTotal": 364796,
+          "rate10": 87.46,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 87.46% (g10=319059/total=364796・spec14234253) / 価格は直近値を据え置き(再取得せず) / 旧87.55% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 45,
+          "rawAn": 3
         }
       ],
       "signals": {
@@ -18651,6 +18939,22 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": 1000,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 4499,
+          "p9": 1499,
+          "rawA": 1000,
+          "rawB": null,
+          "pop10": 9787,
+          "popTotal": 11314,
+          "rate10": 86.5,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 86.5% (g10=9787/total=11314・spec14234346) / 価格は直近値を据え置き(再取得せず) / 旧86.62% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 86,
+          "rawAn": 0
         }
       ],
       "signals": {
@@ -19623,6 +19927,22 @@ const TRECA_DATA = {
           "rawAn": 10,
           "askA": 22000,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 47900,
+          "p9": 13000,
+          "rawA": 17499,
+          "rawB": 10250,
+          "pop10": 580,
+          "popTotal": 1230,
+          "rate10": 47.15,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 47.15% (g10=580/total=1230・spec2768280) / 価格は直近値を据え置き(再取得せず) / 旧47.51% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 55,
+          "rawAn": 10
         }
       ],
       "signals": {
@@ -20289,6 +20609,22 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 3700,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 5800,
+          "p9": 4000,
+          "rawA": 3500,
+          "rawB": 3000,
+          "pop10": 1364,
+          "popTotal": 1574,
+          "rate10": 86.66,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 86.66% (g10=1364/total=1574・spec14115559) / 価格は直近値を据え置き(再取得せず) / 旧89.75% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 68,
+          "rawAn": 3
         }
       ],
       "signals": {
@@ -21246,6 +21582,22 @@ const TRECA_DATA = {
           "rawAn": 2,
           "askA": 6300,
           "askAn": 2
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 12700,
+          "p9": 4950,
+          "rawA": 6300,
+          "rawB": 3890,
+          "pop10": 20719,
+          "popTotal": 24606,
+          "rate10": 84.2,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 84.2% (g10=20719/total=24606・spec9319871) / 価格は直近値を据え置き(再取得せず) / 旧84.9% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 43,
+          "rawAn": 2
         }
       ],
       "signals": {
@@ -21897,6 +22249,22 @@ const TRECA_DATA = {
           "rawAn": 13,
           "askA": 3400,
           "askAn": 8
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 8500,
+          "p9": 4000,
+          "rawA": 3500,
+          "rawB": 3900,
+          "pop10": 767,
+          "popTotal": 878,
+          "rate10": 87.36,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 87.36% (g10=767/total=878・spec16308700) / 価格は直近値を据え置き(再取得せず) / 旧93.43% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 59,
+          "rawAn": 13
         }
       ],
       "signals": {
@@ -22854,6 +23222,22 @@ const TRECA_DATA = {
           "rawAn": 1,
           "askA": 5500,
           "askAn": 2
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 10000,
+          "p9": 3500,
+          "rawA": 5500,
+          "rawB": 4500,
+          "pop10": 3509,
+          "popTotal": 4084,
+          "rate10": 85.92,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 85.92% (g10=3509/total=4084・spec9454301) / 価格は直近値を据え置き(再取得せず) / 旧87.43% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 48,
+          "rawAn": 1
         }
       ],
       "signals": {
@@ -24662,6 +25046,22 @@ const TRECA_DATA = {
           "rawAn": 0,
           "askA": 8100,
           "askAn": 2
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 9999,
+          "p9": null,
+          "rawA": 15000,
+          "rawB": 17000,
+          "pop10": 2237,
+          "popTotal": 2300,
+          "rate10": 97.26,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 97.26% (g10=2237/total=2300・spec10006976) / 価格は直近値を据え置き(再取得せず) / 旧98.09% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 77,
+          "rawAn": 0
         }
       ],
       "signals": {
@@ -25621,6 +26021,22 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 145000,
           "askAn": 7
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 438000,
+          "p9": 130000,
+          "rawA": 175000,
+          "rawB": 130000,
+          "pop10": 51531,
+          "popTotal": 124073,
+          "rate10": 41.53,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 41.53% (g10=51531/total=124073・spec9656727) / 価格は直近値を据え置き(再取得せず) / 旧42.63% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 39,
+          "rawAn": 5
         }
       ],
       "signals": {
@@ -26595,6 +27011,22 @@ const TRECA_DATA = {
           "rawAn": 14,
           "askA": 35000,
           "askAn": 6
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 119000,
+          "p9": 24100,
+          "rawA": 30000,
+          "rawB": 22000,
+          "pop10": 4346,
+          "popTotal": 8768,
+          "rate10": 49.57,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 49.57% (g10=4346/total=8768・spec14158347) / 価格は直近値を据え置き(再取得せず) / 旧52.08% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 45,
+          "rawAn": 14
         }
       ],
       "signals": {
@@ -27552,6 +27984,22 @@ const TRECA_DATA = {
           "rawAn": 5,
           "askA": 69000,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 151000,
+          "p9": 46999,
+          "rawA": 70000,
+          "rawB": 30000,
+          "pop10": 8205,
+          "popTotal": 14533,
+          "rate10": 56.45,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 56.45% (g10=8205/total=14533・spec2854344) / 価格は直近値を据え置き(再取得せず) / 旧58.15% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 37,
+          "rawAn": 5
         }
       ],
       "signals": {
@@ -28509,6 +28957,22 @@ const TRECA_DATA = {
           "rawAn": 11,
           "askA": 31000,
           "askAn": 9
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 148000,
+          "p9": 24900,
+          "rawA": 38000,
+          "rawB": 19999,
+          "pop10": 3090,
+          "popTotal": 6950,
+          "rate10": 44.45,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 44.45% (g10=3090/total=6950・spec14158477) / 価格は直近値を据え置き(再取得せず) / 旧45.3% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 36,
+          "rawAn": 11
         }
       ],
       "signals": {
@@ -29466,6 +29930,22 @@ const TRECA_DATA = {
           "rawAn": 7,
           "askA": 30000,
           "askAn": 15
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 120000,
+          "p9": 42000,
+          "rawA": 38000,
+          "rawB": 23500,
+          "pop10": 1522,
+          "popTotal": 4037,
+          "rate10": 37.7,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 37.7% (g10=1522/total=4037・spec2056132) / 価格は直近値を据え置き(再取得せず) / 旧39.82% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 25,
+          "rawAn": 7
         }
       ],
       "signals": {
@@ -30423,6 +30903,22 @@ const TRECA_DATA = {
           "rawAn": 3,
           "askA": 65000,
           "askAn": 1
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 136990,
+          "p9": 47000,
+          "rawA": 62000,
+          "rawB": 52500,
+          "pop10": 14953,
+          "popTotal": 18844,
+          "rate10": 79.35,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 79.35% (g10=14953/total=18844・spec13676714) / 価格は直近値を据え置き(再取得せず) / 旧79.9% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 73,
+          "rawAn": 3
         }
       ],
       "signals": {
@@ -31380,6 +31876,22 @@ const TRECA_DATA = {
           "rawAn": 11,
           "askA": 65000,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 125000,
+          "p9": 50000,
+          "rawA": 70000,
+          "rawB": 50000,
+          "pop10": 15008,
+          "popTotal": 18380,
+          "rate10": 81.65,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 81.65% (g10=15008/total=18380・spec13676896) / 価格は直近値を据え置き(再取得せず) / 旧82.15% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 66,
+          "rawAn": 11
         }
       ],
       "signals": {
@@ -35955,6 +36467,22 @@ const TRECA_DATA = {
           "rawAn": 9,
           "askA": 42000,
           "askAn": 4
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 93999,
+          "p9": 30000,
+          "rawA": 42999,
+          "rawB": 22500,
+          "pop10": 5460,
+          "popTotal": 8448,
+          "rate10": 64.63,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 64.63% (g10=5460/total=8448・spec2690582) / 価格は直近値を据え置き(再取得せず) / 旧65.09% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 60,
+          "rawAn": 9
         }
       ],
       "signals": {
@@ -36166,6 +36694,22 @@ const TRECA_DATA = {
           "rawAn": 6,
           "askA": 43800,
           "askAn": 3
+        },
+        {
+          "at": "2026-12-25T11:04:36.455+09:00",
+          "p10": 112000,
+          "p9": 30000,
+          "rawA": 41900,
+          "rawB": 21000,
+          "pop10": 1409,
+          "popTotal": 3272,
+          "rate10": 43.06,
+          "currency": "JPY",
+          "src": "rate10=PSA公式GEM RATE 43.06% (g10=1409/total=3272・spec2027880) / 価格は直近値を据え置き(再取得せず) / 旧44.63% (psa_refresh 2026-12-25)",
+          "stale": false,
+          "alert": null,
+          "p10n": 34,
+          "rawAn": 6
         }
       ],
       "signals": {

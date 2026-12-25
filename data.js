@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:04:36.455+09:00",
-  "updatedBy": "psa_refresh 2026-12-25: rate10 34枚更新・eBay実売 0枚(USD/期間別/Auction主).",
+  "updatedAt": "2026-12-25T11:44:23.374+09:00",
+  "updatedBy": "psa_refresh 2026-12-25: rate10 0枚更新・eBay実売 35枚(USD/期間別件数と平均/中央値).",
   "games": [
     {
       "id": "onepiece",
@@ -875,135 +875,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 36,
-          "soldMedianUSD": 407.5,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 28,
+          "soldMedianUSD": 235.07,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月28件中)",
+          "avgUSD3M": 228.94,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 400,
+              "n": 4,
+              "avg": 157.5,
+              "med": 150,
+              "sampled": 4,
               "truncated": false
             },
             "m3": {
-              "n": 20,
-              "med": 407.5,
-              "truncated": false
+              "n": 28,
+              "avg": 228.94,
+              "med": 235.07,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 400,
-              "truncated": false
+              "n": 68,
+              "avg": 324.31,
+              "med": 235.07,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 400,
-              "truncated": false
+              "n": 94,
+              "avg": 363.77,
+              "med": 235.07,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.43,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 400,
-              "lo": 370,
-              "hi": 412.41,
+              "n": 4,
+              "med": 150,
+              "avg": 157.5,
+              "lo": 150,
+              "hi": 180,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 36,
-              "nEbay": 20,
-              "sampled": 20,
-              "medAll": 407.5,
+              "months": 1,
+              "n": 4,
+              "avg": 157.5,
+              "min": 150,
+              "max": 180,
+              "nEbay": 4,
+              "sampled": 4,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 150,
               "auction": {
-                "n": 20,
-                "med": 407.5
+                "n": 2,
+                "med": 150
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 180
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 150
               },
-              "lo": 345,
-              "hi": 480,
-              "newest": "2026-08-23"
+              "lo": 150,
+              "hi": 180,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 6,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 400,
+              "months": 3,
+              "n": 28,
+              "avg": 228.94,
+              "min": 150,
+              "max": 316,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 235.07,
               "auction": {
-                "n": 5,
-                "med": 400
+                "n": 14,
+                "med": 235.07
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 299.99
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 185
               },
-              "lo": 370,
-              "hi": 412.41,
-              "newest": "2026-08-23"
+              "lo": 150,
+              "hi": 316,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 53,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 400,
+              "n": 68,
+              "avg": 324.31,
+              "min": 150,
+              "max": 983.11,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 235.07,
               "auction": {
-                "n": 5,
-                "med": 400
+                "n": 14,
+                "med": 235.07
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 299.99
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 185
               },
-              "lo": 370,
-              "hi": 412.41,
-              "newest": "2026-08-23"
+              "lo": 150,
+              "hi": 316,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 59,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 400,
+              "n": 94,
+              "avg": 363.77,
+              "min": 39.99,
+              "max": 2013,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 235.07,
               "auction": {
-                "n": 5,
-                "med": 400
+                "n": 14,
+                "med": 235.07
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 299.99
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 185
               },
-              "lo": 370,
-              "hi": 412.41,
-              "newest": "2026-08-23"
+              "lo": 150,
+              "hi": 316,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9929757) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9929757) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -1848,54 +1879,70 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 8,
-          "soldMedianUSD": 242,
-          "medianBasis": "eBay全込み(n8)",
+          "n": 17,
+          "soldMedianUSD": 91,
+          "medianBasis": "eBay全込み・3ヶ月の全17件の中央値",
+          "avgUSD3M": 93.13,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 162.5,
+              "n": 2,
+              "avg": 106.4,
+              "med": 106.4,
+              "sampled": 2,
               "truncated": false
             },
             "m3": {
-              "n": 8,
-              "med": 242,
+              "n": 17,
+              "avg": 93.13,
+              "med": 91,
+              "sampled": 17,
               "truncated": false
             },
             "m6": {
-              "n": 5,
-              "med": 172.5,
-              "truncated": false
+              "n": 27,
+              "avg": 114.82,
+              "med": 93.75,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 172.5,
-              "truncated": false
+              "n": 60,
+              "avg": 190.57,
+              "med": 93.75,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 0.94,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.49,
+            "basis": "3M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 3,
-              "med": 162.5,
-              "lo": 118.24,
-              "hi": 172.5,
-              "reliable": true
+              "n": 2,
+              "med": 106.4,
+              "avg": 106.4,
+              "lo": 72.8,
+              "hi": 139.99,
+              "reliable": false
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 8,
-              "nEbay": 8,
-              "sampled": 8,
-              "medAll": 242,
+              "months": 1,
+              "n": 2,
+              "avg": 106.4,
+              "min": 72.8,
+              "max": 139.99,
+              "nEbay": 2,
+              "sampled": 2,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 106.4,
               "auction": {
-                "n": 7,
-                "med": 237.5
+                "n": 1,
+                "med": 72.8
               },
               "fixed": {
                 "n": 0,
@@ -1903,80 +1950,95 @@ const TRECA_DATA = {
               },
               "bestOffer": {
                 "n": 1,
-                "med": 700
+                "med": 139.99
               },
-              "lo": 118.24,
-              "hi": 700,
-              "newest": "2026-09-05"
+              "lo": 72.8,
+              "hi": 139.99,
+              "newest": "2026-12-07"
             },
             {
-              "months": 1,
-              "n": 3,
-              "nEbay": 3,
-              "sampled": 3,
-              "medAll": 162.5,
+              "months": 3,
+              "n": 17,
+              "avg": 93.13,
+              "min": 54,
+              "max": 139.99,
+              "nEbay": 17,
+              "sampled": 17,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 91,
               "auction": {
-                "n": 3,
-                "med": 162.5
+                "n": 15,
+                "med": 91
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 100
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 139.99
               },
-              "lo": 118.24,
-              "hi": 172.5,
-              "newest": "2026-09-05"
+              "lo": 54,
+              "hi": 139.99,
+              "newest": "2026-12-07"
             },
             {
               "months": 6,
-              "n": 35,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 172.5,
+              "n": 27,
+              "avg": 114.82,
+              "min": 54,
+              "max": 246.5,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 93.75,
               "auction": {
-                "n": 5,
-                "med": 172.5
+                "n": 18,
+                "med": 91.75
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 100
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 139.99
               },
-              "lo": 118.24,
-              "hi": 246.5,
-              "newest": "2026-09-05"
+              "lo": 54,
+              "hi": 139.99,
+              "newest": "2026-12-07"
             },
             {
               "months": 12,
-              "n": 46,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 172.5,
+              "n": 60,
+              "avg": 190.57,
+              "min": 51.36,
+              "max": 799.99,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 93.75,
               "auction": {
-                "n": 5,
-                "med": 172.5
+                "n": 18,
+                "med": 91.75
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 100
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 139.99
               },
-              "lo": 118.24,
-              "hi": 246.5,
-              "newest": "2026-09-05"
+              "lo": 54,
+              "hi": 139.99,
+              "newest": "2026-12-07"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9929764) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9929764) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -2515,135 +2577,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 13,
-          "soldMedianUSD": 132.5,
-          "medianBasis": "eBay全込み(n13)",
+          "n": 12,
+          "soldMedianUSD": 53.5,
+          "medianBasis": "eBay全込み・3ヶ月の全12件の中央値",
+          "avgUSD3M": 58.68,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 103,
+              "n": 2,
+              "avg": 91.5,
+              "med": 91.5,
+              "sampled": 2,
               "truncated": false
             },
             "m3": {
-              "n": 13,
-              "med": 132.5,
+              "n": 12,
+              "avg": 58.68,
+              "med": 53.5,
+              "sampled": 12,
               "truncated": false
             },
             "m6": {
-              "n": 5,
-              "med": 109.99,
-              "truncated": false
+              "n": 26,
+              "avg": 82.99,
+              "med": 60.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 109.99,
-              "truncated": false
+              "n": 42,
+              "avg": 101.98,
+              "med": 60.5,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 0.94,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.58,
+            "basis": "3M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 4,
-              "med": 103,
-              "lo": 73,
-              "hi": 140,
-              "reliable": true
+              "n": 2,
+              "med": 91.5,
+              "avg": 91.5,
+              "lo": 33,
+              "hi": 150,
+              "reliable": false
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 13,
-              "nEbay": 13,
-              "sampled": 13,
-              "medAll": 132.5,
-              "auction": {
-                "n": 7,
-                "med": 133.5
-              },
-              "fixed": {
-                "n": 4,
-                "med": 99
-              },
-              "bestOffer": {
-                "n": 2,
-                "med": 130
-              },
-              "lo": 24.99,
-              "hi": 299.99,
-              "newest": "2026-08-30"
-            },
-            {
               "months": 1,
-              "n": 4,
-              "nEbay": 4,
-              "sampled": 4,
-              "medAll": 103,
+              "n": 2,
+              "avg": 91.5,
+              "min": 33,
+              "max": 150,
+              "nEbay": 2,
+              "sampled": 2,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 91.5,
               "auction": {
-                "n": 2,
-                "med": 79.5
+                "n": 1,
+                "med": 33
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 2,
-                "med": 130
+                "n": 1,
+                "med": 150
               },
-              "lo": 73,
-              "hi": 140,
-              "newest": "2026-08-30"
+              "lo": 33,
+              "hi": 150,
+              "newest": "2026-12-08"
+            },
+            {
+              "months": 3,
+              "n": 12,
+              "avg": 58.68,
+              "min": 29.88,
+              "max": 150,
+              "nEbay": 12,
+              "sampled": 12,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 53.5,
+              "auction": {
+                "n": 9,
+                "med": 45.2
+              },
+              "fixed": {
+                "n": 0,
+                "med": null
+              },
+              "bestOffer": {
+                "n": 3,
+                "med": 75
+              },
+              "lo": 29.88,
+              "hi": 150,
+              "newest": "2026-12-08"
             },
             {
               "months": 6,
-              "n": 24,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 109.99,
+              "n": 26,
+              "avg": 82.99,
+              "min": 24.99,
+              "max": 152,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 60.5,
               "auction": {
-                "n": 2,
-                "med": 79.5
+                "n": 14,
+                "med": 51.5
               },
               "fixed": {
                 "n": 1,
                 "med": 109.99
               },
               "bestOffer": {
-                "n": 2,
-                "med": 130
+                "n": 5,
+                "med": 120
               },
-              "lo": 73,
-              "hi": 140,
-              "newest": "2026-08-30"
+              "lo": 29.88,
+              "hi": 150,
+              "newest": "2026-12-08"
             },
             {
               "months": 12,
-              "n": 28,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 109.99,
+              "n": 42,
+              "avg": 101.98,
+              "min": 24.99,
+              "max": 299.99,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 60.5,
               "auction": {
-                "n": 2,
-                "med": 79.5
+                "n": 14,
+                "med": 51.5
               },
               "fixed": {
                 "n": 1,
                 "med": 109.99
               },
               "bestOffer": {
-                "n": 2,
-                "med": 130
+                "n": 5,
+                "med": 120
               },
-              "lo": 73,
-              "hi": 140,
-              "newest": "2026-08-30"
+              "lo": 29.88,
+              "hi": 150,
+              "newest": "2026-12-08"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9929778) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9929778) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -3182,76 +3275,70 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 2,
-          "soldMedianUSD": 96.98,
-          "medianBasis": "eBay全込み(n2)・薄商い",
+          "n": 10,
+          "soldMedianUSD": 50.5,
+          "medianBasis": "eBay全込み・3ヶ月の全10件の中央値",
+          "avgUSD3M": 50.95,
           "trend": {
             "m1": {
               "n": 1,
-              "med": 64,
+              "avg": 32,
+              "med": 32,
+              "sampled": 1,
               "truncated": false
             },
             "m3": {
-              "n": 2,
-              "med": 96.98,
+              "n": 10,
+              "avg": 50.95,
+              "med": 50.5,
+              "sampled": 10,
               "truncated": false
             },
             "m6": {
-              "n": 5,
-              "med": 129.95,
-              "truncated": false
+              "n": 42,
+              "avg": 48.5,
+              "med": 41.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 129.95,
-              "truncated": false
+              "n": 51,
+              "avg": 59.7,
+              "med": 41.5,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": null,
-            "basis": null,
-            "verdict": "判定不能(実売が薄い)",
+            "stat": "avg",
+            "ratio": 0.85,
+            "basis": "3M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
               "n": 1,
-              "med": 64,
-              "lo": 64,
-              "hi": 64,
+              "med": 32,
+              "avg": 32,
+              "lo": 32,
+              "hi": 32,
               "reliable": false
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 2,
-              "nEbay": 2,
-              "sampled": 2,
-              "medAll": 96.98,
-              "auction": {
-                "n": 1,
-                "med": 64
-              },
-              "fixed": {
-                "n": 0,
-                "med": null
-              },
-              "bestOffer": {
-                "n": 1,
-                "med": 129.95
-              },
-              "lo": 64,
-              "hi": 129.95,
-              "newest": "2026-08-30"
-            },
-            {
               "months": 1,
               "n": 1,
+              "avg": 32,
+              "min": 32,
+              "max": 32,
               "nEbay": 1,
               "sampled": 1,
-              "medAll": 64,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 32,
               "auction": {
                 "n": 1,
-                "med": 64
+                "med": 32
               },
               "fixed": {
                 "n": 0,
@@ -3261,56 +3348,93 @@ const TRECA_DATA = {
                 "n": 0,
                 "med": null
               },
-              "lo": 64,
-              "hi": 64,
-              "newest": "2026-08-30"
+              "lo": 32,
+              "hi": 32,
+              "newest": "2026-12-06"
+            },
+            {
+              "months": 3,
+              "n": 10,
+              "avg": 50.95,
+              "min": 32,
+              "max": 102.52,
+              "nEbay": 10,
+              "sampled": 10,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 50.5,
+              "auction": {
+                "n": 8,
+                "med": 49.5
+              },
+              "fixed": {
+                "n": 0,
+                "med": null
+              },
+              "bestOffer": {
+                "n": 2,
+                "med": 76.26
+              },
+              "lo": 32,
+              "hi": 102.52,
+              "newest": "2026-12-06"
             },
             {
               "months": 6,
-              "n": 11,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 129.95,
+              "n": 42,
+              "avg": 48.5,
+              "min": 29,
+              "max": 129.95,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 41.5,
               "auction": {
-                "n": 1,
-                "med": 64
+                "n": 18,
+                "med": 40
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 4,
-                "med": 140.11
+                "n": 2,
+                "med": 76.26
               },
-              "lo": 64,
-              "hi": 228,
-              "newest": "2026-08-30"
+              "lo": 32,
+              "hi": 102.52,
+              "newest": "2026-12-06"
             },
             {
               "months": 12,
-              "n": 15,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 129.95,
+              "n": 51,
+              "avg": 59.7,
+              "min": 29,
+              "max": 228,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 41.5,
               "auction": {
-                "n": 1,
-                "med": 64
+                "n": 18,
+                "med": 40
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 4,
-                "med": 140.11
+                "n": 2,
+                "med": 76.26
               },
-              "lo": 64,
-              "hi": 228,
-              "newest": "2026-08-30"
+              "lo": 32,
+              "hi": 102.52,
+              "newest": "2026-12-06"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9929769) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9929769) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -4155,135 +4279,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 14,
-          "soldMedianUSD": 893,
-          "medianBasis": "eBay全込み(n12)",
+          "n": 18,
+          "soldMedianUSD": 805,
+          "medianBasis": "eBay全込み・3ヶ月の全18件の中央値",
+          "avgUSD3M": 735.32,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 1111,
+              "n": 2,
+              "avg": 710,
+              "med": 810,
+              "sampled": 2,
               "truncated": false
             },
             "m3": {
-              "n": 12,
-              "med": 893,
+              "n": 18,
+              "avg": 735.32,
+              "med": 805,
+              "sampled": 18,
               "truncated": false
             },
             "m6": {
-              "n": 4,
-              "med": 1050,
-              "truncated": false
+              "n": 31,
+              "avg": 806.5,
+              "med": 810,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 1050,
-              "truncated": false
+              "n": 52,
+              "avg": 873.88,
+              "med": 810,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1.06,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.84,
+            "basis": "3M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 3,
-              "med": 1111,
-              "lo": 880.48,
-              "hi": 1127,
-              "reliable": true
+              "n": 2,
+              "med": 810,
+              "avg": 710,
+              "lo": 610,
+              "hi": 810,
+              "reliable": false
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 14,
-              "nEbay": 12,
-              "sampled": 14,
-              "medAll": 893,
+              "months": 1,
+              "n": 2,
+              "avg": 710,
+              "min": 610,
+              "max": 810,
+              "nEbay": 1,
+              "sampled": 2,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 810,
               "auction": {
-                "n": 8,
-                "med": 883.74
+                "n": 1,
+                "med": 810
               },
               "fixed": {
-                "n": 1,
-                "med": 970
+                "n": 0,
+                "med": null
               },
               "bestOffer": {
-                "n": 3,
-                "med": 899
+                "n": 0,
+                "med": null
               },
-              "lo": 710,
-              "hi": 1184,
-              "newest": "2026-08-17"
+              "lo": 810,
+              "hi": 810,
+              "newest": "2026-11-30"
             },
             {
-              "months": 1,
-              "n": 4,
-              "nEbay": 3,
-              "sampled": 4,
-              "medAll": 1111,
+              "months": 3,
+              "n": 18,
+              "avg": 735.32,
+              "min": 15.19,
+              "max": 1100,
+              "nEbay": 16,
+              "sampled": 18,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 805,
               "auction": {
-                "n": 3,
-                "med": 1111
+                "n": 8,
+                "med": 770
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 382.6
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 6,
+                "med": 830.98
               },
-              "lo": 880.48,
-              "hi": 1127,
-              "newest": "2026-08-17"
+              "lo": 15.19,
+              "hi": 1100,
+              "newest": "2026-11-30"
             },
             {
               "months": 6,
-              "n": 26,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 1050,
+              "n": 31,
+              "avg": 806.5,
+              "min": 15.19,
+              "max": 1127,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 810,
               "auction": {
-                "n": 3,
-                "med": 1111
+                "n": 9,
+                "med": 810
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 382.6
               },
               "bestOffer": {
-                "n": 1,
-                "med": 989
+                "n": 6,
+                "med": 830.98
               },
-              "lo": 880.48,
-              "hi": 1127,
-              "newest": "2026-08-17"
+              "lo": 15.19,
+              "hi": 1100,
+              "newest": "2026-11-30"
             },
             {
               "months": 12,
-              "n": 48,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 1050,
+              "n": 52,
+              "avg": 873.88,
+              "min": 15.19,
+              "max": 1804.95,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 810,
               "auction": {
-                "n": 3,
-                "med": 1111
+                "n": 9,
+                "med": 810
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 382.6
               },
               "bestOffer": {
-                "n": 1,
-                "med": 989
+                "n": 6,
+                "med": 830.98
               },
-              "lo": 880.48,
-              "hi": 1127,
-              "newest": "2026-08-17"
+              "lo": 15.19,
+              "hi": 1100,
+              "newest": "2026-11-30"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec2676664) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec2676664) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -5143,135 +5298,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 563,
-          "soldMedianUSD": 204.25,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 391,
+          "soldMedianUSD": 149.99,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月391件中)",
+          "avgUSD3M": 192.11,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 212.5,
-              "truncated": false
+              "n": 84,
+              "avg": 157.85,
+              "med": 149.99,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 18,
-              "med": 204.25,
-              "truncated": false
+              "n": 391,
+              "avg": 192.11,
+              "med": 149.99,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 3,
-              "med": 212.5,
-              "truncated": false
+              "n": 1031,
+              "avg": 227.69,
+              "med": 149.99,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 3,
-              "med": 212.5,
-              "truncated": false
+              "n": 1591,
+              "avg": 293.65,
+              "med": 149.99,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.54,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 3,
-              "med": 212.5,
-              "lo": 202.5,
-              "hi": 248.69,
+              "n": 84,
+              "med": 149.99,
+              "avg": 157.85,
+              "lo": 122.5,
+              "hi": 200,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 563,
-              "nEbay": 18,
+              "months": 1,
+              "n": 84,
+              "avg": 157.85,
+              "min": 122.5,
+              "max": 200,
+              "nEbay": 17,
               "sampled": 20,
-              "medAll": 204.25,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 149.99,
               "auction": {
-                "n": 16,
-                "med": 199.5
+                "n": 10,
+                "med": 145.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 145
               },
               "bestOffer": {
-                "n": 2,
-                "med": 250
+                "n": 4,
+                "med": 160
               },
-              "lo": 177.5,
-              "hi": 250,
-              "newest": "2026-09-07"
+              "lo": 125,
+              "hi": 196.8,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 224,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 212.5,
+              "months": 3,
+              "n": 391,
+              "avg": 192.11,
+              "min": 122.5,
+              "max": 301,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 149.99,
               "auction": {
-                "n": 3,
-                "med": 212.5
+                "n": 10,
+                "med": 145.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 145
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 160
               },
-              "lo": 202.5,
-              "hi": 248.69,
-              "newest": "2026-09-07"
+              "lo": 125,
+              "hi": 196.8,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 874,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 212.5,
+              "n": 1031,
+              "avg": 227.69,
+              "min": 122.5,
+              "max": 481.12,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 149.99,
               "auction": {
-                "n": 3,
-                "med": 212.5
+                "n": 10,
+                "med": 145.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 145
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 160
               },
-              "lo": 202.5,
-              "hi": 248.69,
-              "newest": "2026-09-07"
+              "lo": 125,
+              "hi": 196.8,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 1568,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 212.5,
+              "n": 1591,
+              "avg": 293.65,
+              "min": 122.5,
+              "max": 820,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 149.99,
               "auction": {
-                "n": 3,
-                "med": 212.5
+                "n": 10,
+                "med": 145.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 145
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 160
               },
-              "lo": 202.5,
-              "hi": 248.69,
-              "newest": "2026-09-07"
+              "lo": 125,
+              "hi": 196.8,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14269733) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14269733) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -6131,135 +6317,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 96,
-          "soldMedianUSD": 310,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 79,
+          "soldMedianUSD": 197.5,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月79件中)",
+          "avgUSD3M": 231.73,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 286.94,
+              "n": 18,
+              "avg": 198.69,
+              "med": 196.46,
+              "sampled": 18,
               "truncated": false
             },
             "m3": {
-              "n": 18,
-              "med": 310,
-              "truncated": false
+              "n": 79,
+              "avg": 231.73,
+              "med": 197.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 286.94,
-              "truncated": false
+              "n": 179,
+              "avg": 295.93,
+              "med": 197.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 286.94,
-              "truncated": false
+              "n": 502,
+              "avg": 421.8,
+              "med": 197.5,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.47,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 4,
-              "med": 286.94,
-              "lo": 256,
-              "hi": 295,
+              "n": 18,
+              "med": 196.46,
+              "avg": 198.69,
+              "lo": 153,
+              "hi": 230,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 96,
-              "nEbay": 18,
-              "sampled": 20,
-              "medAll": 310,
+              "months": 1,
+              "n": 18,
+              "avg": 198.69,
+              "min": 153,
+              "max": 230,
+              "nEbay": 17,
+              "sampled": 18,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 196.46,
               "auction": {
-                "n": 13,
-                "med": 305
+                "n": 9,
+                "med": 196.46
               },
               "fixed": {
-                "n": 2,
-                "med": 329.5
+                "n": 0,
+                "med": null
               },
               "bestOffer": {
-                "n": 3,
-                "med": 325
+                "n": 8,
+                "med": 200.5
               },
-              "lo": 256,
-              "hi": 360.2,
-              "newest": "2026-09-07"
+              "lo": 180,
+              "hi": 230,
+              "newest": "2026-12-15"
             },
             {
-              "months": 1,
-              "n": 28,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 286.94,
+              "months": 3,
+              "n": 79,
+              "avg": 231.73,
+              "min": 144,
+              "max": 380,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 197.5,
               "auction": {
-                "n": 4,
-                "med": 286.94
+                "n": 11,
+                "med": 197.5
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 8,
+                "med": 200.5
               },
-              "lo": 256,
-              "hi": 295,
-              "newest": "2026-09-07"
+              "lo": 180,
+              "hi": 237.5,
+              "newest": "2026-12-15"
             },
             {
               "months": 6,
-              "n": 270,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 286.94,
+              "n": 179,
+              "avg": 295.93,
+              "min": 144,
+              "max": 551.44,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 197.5,
               "auction": {
-                "n": 4,
-                "med": 286.94
+                "n": 11,
+                "med": 197.5
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 8,
+                "med": 200.5
               },
-              "lo": 256,
-              "hi": 295,
-              "newest": "2026-09-07"
+              "lo": 180,
+              "hi": 237.5,
+              "newest": "2026-12-15"
             },
             {
               "months": 12,
-              "n": 609,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 286.94,
+              "n": 502,
+              "avg": 421.8,
+              "min": 100,
+              "max": 980,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 197.5,
               "auction": {
-                "n": 4,
-                "med": 286.94
+                "n": 11,
+                "med": 197.5
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 8,
+                "med": 200.5
               },
-              "lo": 256,
-              "hi": 295,
-              "newest": "2026-09-07"
+              "lo": 180,
+              "hi": 237.5,
+              "newest": "2026-12-15"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14158330) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14158330) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -7119,135 +7336,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 862,
-          "soldMedianUSD": 300,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 616,
+          "soldMedianUSD": 172,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月616件中)",
+          "avgUSD3M": 216.76,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 299.99,
-              "truncated": false
+              "n": 140,
+              "avg": 190.81,
+              "med": 172,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 20,
-              "med": 300,
-              "truncated": false
+              "n": 616,
+              "avg": 216.76,
+              "med": 172,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 299.99,
-              "truncated": false
+              "n": 1531,
+              "avg": 285.72,
+              "med": 172,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 299.99,
-              "truncated": false
+              "n": 2198,
+              "avg": 348.48,
+              "med": 172,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.55,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 299.99,
-              "lo": 280,
-              "hi": 366.01,
+              "n": 140,
+              "med": 172,
+              "avg": 190.81,
+              "lo": 123.5,
+              "hi": 270.69,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 862,
-              "nEbay": 20,
+              "months": 1,
+              "n": 140,
+              "avg": 190.81,
+              "min": 123.5,
+              "max": 270.69,
+              "nEbay": 19,
               "sampled": 20,
-              "medAll": 300,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 172,
               "auction": {
-                "n": 12,
-                "med": 301
+                "n": 13,
+                "med": 171
               },
               "fixed": {
                 "n": 2,
-                "med": 299.99
+                "med": 220
               },
               "bestOffer": {
-                "n": 6,
-                "med": 287.5
+                "n": 4,
+                "med": 168.5
               },
-              "lo": 255,
-              "hi": 810,
-              "newest": "2026-09-07"
+              "lo": 150,
+              "hi": 260,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 286,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 299.99,
+              "months": 3,
+              "n": 616,
+              "avg": 216.76,
+              "min": 123.5,
+              "max": 505.44,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 172,
               "auction": {
-                "n": 1,
-                "med": 348.66
+                "n": 13,
+                "med": 171
               },
               "fixed": {
-                "n": 1,
-                "med": 299.99
+                "n": 2,
+                "med": 220
               },
               "bestOffer": {
-                "n": 3,
-                "med": 280
+                "n": 4,
+                "med": 168.5
               },
-              "lo": 280,
-              "hi": 366.01,
-              "newest": "2026-09-07"
+              "lo": 150,
+              "hi": 260,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 1169,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 299.99,
+              "n": 1531,
+              "avg": 285.72,
+              "min": 69.99,
+              "max": 810,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 172,
               "auction": {
-                "n": 1,
-                "med": 348.66
+                "n": 13,
+                "med": 171
               },
               "fixed": {
-                "n": 1,
-                "med": 299.99
+                "n": 2,
+                "med": 220
               },
               "bestOffer": {
-                "n": 3,
-                "med": 280
+                "n": 4,
+                "med": 168.5
               },
-              "lo": 280,
-              "hi": 366.01,
-              "newest": "2026-09-07"
+              "lo": 150,
+              "hi": 260,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 1427,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 299.99,
+              "n": 2198,
+              "avg": 348.48,
+              "min": 69.99,
+              "max": 810,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 172,
               "auction": {
-                "n": 1,
-                "med": 348.66
+                "n": 13,
+                "med": 171
               },
               "fixed": {
-                "n": 1,
-                "med": 299.99
+                "n": 2,
+                "med": 220
               },
               "bestOffer": {
-                "n": 3,
-                "med": 280
+                "n": 4,
+                "med": 168.5
               },
-              "lo": 280,
-              "hi": 366.01,
-              "newest": "2026-09-07"
+              "lo": 150,
+              "hi": 260,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14955493) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14955493) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -8107,135 +8355,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 315,
-          "soldMedianUSD": 207.5,
-          "medianBasis": "eBay全込み(n19)",
+          "n": 365,
+          "soldMedianUSD": 142.52,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月365件中)",
+          "avgUSD3M": 154.57,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 188.26,
-              "truncated": false
+              "n": 79,
+              "avg": 151.54,
+              "med": 142.52,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 19,
-              "med": 207.5,
-              "truncated": false
+              "n": 365,
+              "avg": 154.57,
+              "med": 142.52,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 188.26,
-              "truncated": false
+              "n": 702,
+              "avg": 184.68,
+              "med": 142.52,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 188.26,
-              "truncated": false
+              "n": 1495,
+              "avg": 203.35,
+              "med": 142.52,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.75,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 4,
-              "med": 188.26,
-              "lo": 182.45,
-              "hi": 252,
+              "n": 79,
+              "med": 142.52,
+              "avg": 151.54,
+              "lo": 105.5,
+              "hi": 299.99,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 315,
-              "nEbay": 19,
+              "months": 1,
+              "n": 79,
+              "avg": 151.54,
+              "min": 105.5,
+              "max": 299.99,
+              "nEbay": 20,
               "sampled": 20,
-              "medAll": 207.5,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 142.52,
               "auction": {
-                "n": 14,
-                "med": 205
+                "n": 15,
+                "med": 147.5
               },
               "fixed": {
-                "n": 1,
-                "med": 141
+                "n": 2,
+                "med": 135
               },
               "bestOffer": {
-                "n": 4,
-                "med": 222.5
+                "n": 3,
+                "med": 141.54
               },
-              "lo": 141,
-              "hi": 252,
-              "newest": "2026-09-07"
+              "lo": 112.5,
+              "hi": 188.71,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 113,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 188.26,
+              "months": 3,
+              "n": 365,
+              "avg": 154.57,
+              "min": 11.5,
+              "max": 300,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 142.52,
               "auction": {
-                "n": 4,
-                "med": 188.26
+                "n": 15,
+                "med": 147.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 135
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 141.54
               },
-              "lo": 182.45,
-              "hi": 252,
-              "newest": "2026-09-07"
+              "lo": 112.5,
+              "hi": 188.71,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 763,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 188.26,
+              "n": 702,
+              "avg": 184.68,
+              "min": 11.5,
+              "max": 496.69,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 142.52,
               "auction": {
-                "n": 4,
-                "med": 188.26
+                "n": 15,
+                "med": 147.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 135
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 141.54
               },
-              "lo": 182.45,
-              "hi": 252,
-              "newest": "2026-09-07"
+              "lo": 112.5,
+              "hi": 188.71,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 1576,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 188.26,
+              "n": 1495,
+              "avg": 203.35,
+              "min": 11.5,
+              "max": 3250,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 142.52,
               "auction": {
-                "n": 4,
-                "med": 188.26
+                "n": 15,
+                "med": 147.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 135
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 141.54
               },
-              "lo": 182.45,
-              "hi": 252,
-              "newest": "2026-09-07"
+              "lo": 112.5,
+              "hi": 188.71,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec12376820) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec12376820) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -9095,135 +9374,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 160,
-          "soldMedianUSD": 111.75,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 170,
+          "soldMedianUSD": 68.44,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月170件中)",
+          "avgUSD3M": 81.1,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 111,
-              "truncated": false
+              "n": 49,
+              "avg": 75.24,
+              "med": 68.44,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 20,
-              "med": 111.75,
-              "truncated": false
+              "n": 170,
+              "avg": 81.1,
+              "med": 68.44,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 111,
-              "truncated": false
+              "n": 333,
+              "avg": 102.85,
+              "med": 68.44,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 111,
-              "truncated": false
+              "n": 469,
+              "avg": 125.24,
+              "med": 68.44,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.6,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 111,
-              "lo": 100,
-              "hi": 138.5,
+              "n": 49,
+              "med": 68.44,
+              "avg": 75.24,
+              "lo": 26,
+              "hi": 155,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 160,
+              "months": 1,
+              "n": 49,
+              "avg": 75.24,
+              "min": 26,
+              "max": 155,
               "nEbay": 20,
               "sampled": 20,
-              "medAll": 111.75,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 68.44,
               "auction": {
                 "n": 12,
-                "med": 110.05
+                "med": 63.5
               },
               "fixed": {
-                "n": 5,
-                "med": 115.24
+                "n": 4,
+                "med": 81
               },
               "bestOffer": {
-                "n": 3,
-                "med": 115
+                "n": 4,
+                "med": 79.41
               },
-              "lo": 85,
-              "hi": 274.32,
-              "newest": "2026-09-07"
+              "lo": 41,
+              "hi": 107.45,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 62,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 111,
+              "months": 3,
+              "n": 170,
+              "avg": 81.1,
+              "min": 26,
+              "max": 186.22,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 68.44,
               "auction": {
-                "n": 4,
-                "med": 123.75
+                "n": 12,
+                "med": 63.5
               },
               "fixed": {
-                "n": 1,
-                "med": 103.99
+                "n": 4,
+                "med": 81
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 79.41
               },
-              "lo": 100,
-              "hi": 138.5,
-              "newest": "2026-09-07"
+              "lo": 41,
+              "hi": 107.45,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 235,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 111,
+              "n": 333,
+              "avg": 102.85,
+              "min": 26,
+              "max": 274.32,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 68.44,
               "auction": {
-                "n": 4,
-                "med": 123.75
+                "n": 12,
+                "med": 63.5
               },
               "fixed": {
-                "n": 1,
-                "med": 103.99
+                "n": 4,
+                "med": 81
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 79.41
               },
-              "lo": 100,
-              "hi": 138.5,
-              "newest": "2026-09-07"
+              "lo": 41,
+              "hi": 107.45,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 274,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 111,
+              "n": 469,
+              "avg": 125.24,
+              "min": 26,
+              "max": 500,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 68.44,
               "auction": {
-                "n": 4,
-                "med": 123.75
+                "n": 12,
+                "med": 63.5
               },
               "fixed": {
-                "n": 1,
-                "med": 103.99
+                "n": 4,
+                "med": 81
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 79.41
               },
-              "lo": 100,
-              "hi": 138.5,
-              "newest": "2026-09-07"
+              "lo": 41,
+              "hi": 107.45,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14955489) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14955489) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -10067,135 +10377,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 283,
-          "soldMedianUSD": 138.29,
-          "medianBasis": "eBay全込み(n19)",
+          "n": 314,
+          "soldMedianUSD": 103.5,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月314件中)",
+          "avgUSD3M": 110.05,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 135.5,
-              "truncated": false
+              "n": 82,
+              "avg": 99.95,
+              "med": 103.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 19,
-              "med": 138.29,
-              "truncated": false
+              "n": 314,
+              "avg": 110.05,
+              "med": 103.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 135.5,
-              "truncated": false
+              "n": 592,
+              "avg": 128.61,
+              "med": 103.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 135.5,
-              "truncated": false
+              "n": 1336,
+              "avg": 130.93,
+              "med": 103.5,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.76,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 5,
-              "med": 135.5,
-              "lo": 130,
-              "hi": 138.29,
+              "n": 82,
+              "med": 103.5,
+              "avg": 99.95,
+              "lo": 50,
+              "hi": 215,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 283,
-              "nEbay": 19,
+              "months": 1,
+              "n": 82,
+              "avg": 99.95,
+              "min": 50,
+              "max": 215,
+              "nEbay": 17,
               "sampled": 20,
-              "medAll": 138.29,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 103.5,
               "auction": {
                 "n": 7,
-                "med": 138.29
+                "med": 95
               },
               "fixed": {
-                "n": 6,
-                "med": 138
+                "n": 3,
+                "med": 104.36
               },
               "bestOffer": {
-                "n": 6,
-                "med": 140.27
+                "n": 7,
+                "med": 104.72
               },
-              "lo": 129.99,
-              "hi": 231.84,
-              "newest": "2026-09-07"
+              "lo": 80,
+              "hi": 138.03,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 80,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 135.5,
+              "months": 3,
+              "n": 314,
+              "avg": 110.05,
+              "min": 50,
+              "max": 215.85,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 103.5,
               "auction": {
-                "n": 2,
-                "med": 136.89
+                "n": 7,
+                "med": 95
               },
               "fixed": {
-                "n": 1,
-                "med": 130
+                "n": 3,
+                "med": 104.36
               },
               "bestOffer": {
-                "n": 2,
-                "med": 132.77
+                "n": 7,
+                "med": 104.72
               },
-              "lo": 130,
-              "hi": 138.29,
-              "newest": "2026-09-07"
+              "lo": 80,
+              "hi": 138.03,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 706,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 135.5,
+              "n": 592,
+              "avg": 128.61,
+              "min": 50,
+              "max": 399.97,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 103.5,
               "auction": {
-                "n": 2,
-                "med": 136.89
+                "n": 7,
+                "med": 95
               },
               "fixed": {
-                "n": 1,
-                "med": 130
+                "n": 3,
+                "med": 104.36
               },
               "bestOffer": {
-                "n": 2,
-                "med": 132.77
+                "n": 7,
+                "med": 104.72
               },
-              "lo": 130,
-              "hi": 138.29,
-              "newest": "2026-09-07"
+              "lo": 80,
+              "hi": 138.03,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 1401,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 135.5,
+              "n": 1336,
+              "avg": 130.93,
+              "min": 30,
+              "max": 1500,
+              "nEbay": 17,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 103.5,
               "auction": {
-                "n": 2,
-                "med": 136.89
+                "n": 7,
+                "med": 95
               },
               "fixed": {
-                "n": 1,
-                "med": 130
+                "n": 3,
+                "med": 104.36
               },
               "bestOffer": {
-                "n": 2,
-                "med": 132.77
+                "n": 7,
+                "med": 104.72
               },
-              "lo": 130,
-              "hi": 138.29,
-              "newest": "2026-09-07"
+              "lo": 80,
+              "hi": 138.03,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec12376819) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec12376819) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -11055,135 +11396,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 43,
-          "soldMedianUSD": 60,
-          "medianBasis": "eBay全込み(n17)",
+          "n": 35,
+          "soldMedianUSD": 37.74,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月35件中)",
+          "avgUSD3M": 37.61,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 52,
+              "n": 7,
+              "avg": 39.43,
+              "med": 40,
+              "sampled": 7,
               "truncated": false
             },
             "m3": {
-              "n": 17,
-              "med": 60,
-              "truncated": false
+              "n": 35,
+              "avg": 37.61,
+              "med": 37.74,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 52,
-              "truncated": false
+              "n": 77,
+              "avg": 55.44,
+              "med": 37.74,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 52,
-              "truncated": false
+              "n": 135,
+              "avg": 96.59,
+              "med": 37.74,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.41,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 52,
-              "lo": 36.01,
-              "hi": 80,
+              "n": 7,
+              "med": 40,
+              "avg": 39.43,
+              "lo": 30.8,
+              "hi": 47.52,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 43,
-              "nEbay": 17,
-              "sampled": 20,
-              "medAll": 60,
+              "months": 1,
+              "n": 7,
+              "avg": 39.43,
+              "min": 30.8,
+              "max": 47.52,
+              "nEbay": 7,
+              "sampled": 7,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 40,
               "auction": {
-                "n": 10,
-                "med": 57
+                "n": 2,
+                "med": 30.9
               },
               "fixed": {
                 "n": 1,
-                "med": 61
+                "med": 40
+              },
+              "bestOffer": {
+                "n": 4,
+                "med": 44.11
+              },
+              "lo": 30.8,
+              "hi": 47.52,
+              "newest": "2026-12-15"
+            },
+            {
+              "months": 3,
+              "n": 35,
+              "avg": 37.61,
+              "min": 23.5,
+              "max": 49.99,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 37.74,
+              "auction": {
+                "n": 8,
+                "med": 32.88
+              },
+              "fixed": {
+                "n": 4,
+                "med": 40
               },
               "bestOffer": {
                 "n": 6,
-                "med": 75
+                "med": 43.11
               },
-              "lo": 36.01,
-              "hi": 92.8,
-              "newest": "2026-09-06"
-            },
-            {
-              "months": 1,
-              "n": 14,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 52,
-              "auction": {
-                "n": 2,
-                "med": 44.01
-              },
-              "fixed": {
-                "n": 0,
-                "med": null
-              },
-              "bestOffer": {
-                "n": 3,
-                "med": 75
-              },
-              "lo": 36.01,
-              "hi": 80,
-              "newest": "2026-09-06"
+              "lo": 29.68,
+              "hi": 47.52,
+              "newest": "2026-12-15"
             },
             {
               "months": 6,
-              "n": 82,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 52,
+              "n": 77,
+              "avg": 55.44,
+              "min": 23.5,
+              "max": 120,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 37.74,
               "auction": {
-                "n": 2,
-                "med": 44.01
+                "n": 8,
+                "med": 32.88
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 40
               },
               "bestOffer": {
-                "n": 3,
-                "med": 75
+                "n": 6,
+                "med": 43.11
               },
-              "lo": 36.01,
-              "hi": 80,
-              "newest": "2026-09-06"
+              "lo": 29.68,
+              "hi": 47.52,
+              "newest": "2026-12-15"
             },
             {
               "months": 12,
-              "n": 94,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 52,
+              "n": 135,
+              "avg": 96.59,
+              "min": 23.5,
+              "max": 258,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 37.74,
               "auction": {
-                "n": 2,
-                "med": 44.01
+                "n": 8,
+                "med": 32.88
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 40
               },
               "bestOffer": {
-                "n": 3,
-                "med": 75
+                "n": 6,
+                "med": 43.11
               },
-              "lo": 36.01,
-              "hi": 80,
-              "newest": "2026-09-06"
+              "lo": 29.68,
+              "hi": 47.52,
+              "newest": "2026-12-15"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14955495) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14955495) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -12043,135 +12415,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 46,
-          "soldMedianUSD": 470,
-          "medianBasis": "eBay全込み(n17)",
+          "n": 63,
+          "soldMedianUSD": 291.05,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月63件中)",
+          "avgUSD3M": 338.73,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 470,
+              "n": 16,
+              "avg": 296.74,
+              "med": 290,
+              "sampled": 16,
               "truncated": false
             },
             "m3": {
-              "n": 17,
-              "med": 470,
-              "truncated": false
+              "n": 63,
+              "avg": 338.73,
+              "med": 291.05,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 3,
-              "med": 470,
-              "truncated": false
+              "n": 110,
+              "avg": 389.98,
+              "med": 291.05,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 3,
-              "med": 470,
-              "truncated": false
+              "n": 249,
+              "avg": 441.82,
+              "med": 291.05,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.67,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 3,
-              "med": 470,
-              "lo": 415,
-              "hi": 550.12,
+              "n": 16,
+              "med": 290,
+              "avg": 296.74,
+              "lo": 244.38,
+              "hi": 438.8,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 46,
-              "nEbay": 17,
-              "sampled": 20,
-              "medAll": 470,
+              "months": 1,
+              "n": 16,
+              "avg": 296.74,
+              "min": 244.38,
+              "max": 438.8,
+              "nEbay": 16,
+              "sampled": 16,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 290,
               "auction": {
-                "n": 6,
-                "med": 473.94
+                "n": 9,
+                "med": 280.01
               },
               "fixed": {
-                "n": 6,
-                "med": 472.5
+                "n": 2,
+                "med": 341.98
               },
               "bestOffer": {
                 "n": 5,
-                "med": 470
+                "med": 290
               },
-              "lo": 412,
-              "hi": 550.12,
-              "newest": "2026-09-07"
+              "lo": 244.38,
+              "hi": 438.8,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 12,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 470,
+              "months": 3,
+              "n": 63,
+              "avg": 338.73,
+              "min": 210,
+              "max": 520.95,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 291.05,
               "auction": {
-                "n": 2,
-                "med": 482.56
+                "n": 10,
+                "med": 276.51
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 350
               },
               "bestOffer": {
-                "n": 1,
-                "med": 470
+                "n": 6,
+                "med": 295
               },
-              "lo": 415,
-              "hi": 550.12,
-              "newest": "2026-09-07"
+              "lo": 210,
+              "hi": 438.8,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 120,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 470,
+              "n": 110,
+              "avg": 389.98,
+              "min": 210,
+              "max": 580,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 291.05,
               "auction": {
-                "n": 2,
-                "med": 482.56
+                "n": 10,
+                "med": 276.51
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 350
               },
               "bestOffer": {
-                "n": 1,
-                "med": 470
+                "n": 6,
+                "med": 295
               },
-              "lo": 415,
-              "hi": 550.12,
-              "newest": "2026-09-07"
+              "lo": 210,
+              "hi": 438.8,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 238,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 470,
+              "n": 249,
+              "avg": 441.82,
+              "min": 79.99,
+              "max": 910.42,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 291.05,
               "auction": {
-                "n": 2,
-                "med": 482.56
+                "n": 10,
+                "med": 276.51
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 350
               },
               "bestOffer": {
-                "n": 1,
-                "med": 470
+                "n": 6,
+                "med": 295
               },
-              "lo": 415,
-              "hi": 550.12,
-              "newest": "2026-09-07"
+              "lo": 210,
+              "hi": 438.8,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec7917436) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec7917436) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -13031,135 +13434,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 288,
-          "soldMedianUSD": 849.99,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 297,
+          "soldMedianUSD": 640.52,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月297件中)",
+          "avgUSD3M": 728.01,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 840,
-              "truncated": false
+              "n": 76,
+              "avg": 689.35,
+              "med": 640.52,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 18,
-              "med": 849.99,
-              "truncated": false
+              "n": 297,
+              "avg": 728.01,
+              "med": 640.52,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 840,
-              "truncated": false
+              "n": 584,
+              "avg": 798.1,
+              "med": 640.52,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 840,
-              "truncated": false
+              "n": 1334,
+              "avg": 767.88,
+              "med": 640.52,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.9,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 4,
-              "med": 840,
-              "lo": 830,
-              "hi": 910,
+              "n": 76,
+              "med": 640.52,
+              "avg": 689.35,
+              "lo": 539.18,
+              "hi": 1192.68,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 288,
+              "months": 1,
+              "n": 76,
+              "avg": 689.35,
+              "min": 539.18,
+              "max": 1192.68,
               "nEbay": 18,
               "sampled": 20,
-              "medAll": 849.99,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 640.52,
               "auction": {
-                "n": 9,
-                "med": 840
+                "n": 11,
+                "med": 630
               },
               "fixed": {
-                "n": 4,
-                "med": 899.5
+                "n": 3,
+                "med": 650
               },
               "bestOffer": {
-                "n": 5,
-                "med": 849.99
+                "n": 4,
+                "med": 658.25
               },
-              "lo": 629.99,
-              "hi": 910,
-              "newest": "2026-09-07"
+              "lo": 583.73,
+              "hi": 712.04,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 93,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 840,
+              "months": 3,
+              "n": 297,
+              "avg": 728.01,
+              "min": 145,
+              "max": 1192.68,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 640.52,
               "auction": {
-                "n": 3,
-                "med": 830
+                "n": 11,
+                "med": 630
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 650
               },
               "bestOffer": {
-                "n": 1,
-                "med": 849.99
+                "n": 4,
+                "med": 658.25
               },
-              "lo": 830,
-              "hi": 910,
-              "newest": "2026-09-07"
+              "lo": 583.73,
+              "hi": 712.04,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 640,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 840,
+              "n": 584,
+              "avg": 798.1,
+              "min": 145,
+              "max": 1625,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 640.52,
               "auction": {
-                "n": 3,
-                "med": 830
+                "n": 11,
+                "med": 630
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 650
               },
               "bestOffer": {
-                "n": 1,
-                "med": 849.99
+                "n": 4,
+                "med": 658.25
               },
-              "lo": 830,
-              "hi": 910,
-              "newest": "2026-09-07"
+              "lo": 583.73,
+              "hi": 712.04,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 1428,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 840,
+              "n": 1334,
+              "avg": 767.88,
+              "min": 99.99,
+              "max": 2483.79,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 640.52,
               "auction": {
-                "n": 3,
-                "med": 830
+                "n": 11,
+                "med": 630
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 650
               },
               "bestOffer": {
-                "n": 1,
-                "med": 849.99
+                "n": 4,
+                "med": 658.25
               },
-              "lo": 830,
-              "hi": 910,
-              "newest": "2026-09-07"
+              "lo": 583.73,
+              "hi": 712.04,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec10041062) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec10041062) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -14019,135 +14453,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 331,
-          "soldMedianUSD": 48,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 458,
+          "soldMedianUSD": 34.99,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月458件中)",
+          "avgUSD3M": 41.04,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 45,
-              "truncated": false
+              "n": 73,
+              "avg": 45.34,
+              "med": 34.99,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 18,
-              "med": 48,
-              "truncated": false
+              "n": 458,
+              "avg": 41.04,
+              "med": 34.99,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 3,
-              "med": 45,
-              "truncated": false
+              "n": 823,
+              "avg": 46.6,
+              "med": 34.99,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 3,
-              "med": 45,
-              "truncated": false
+              "n": 1175,
+              "avg": 54.71,
+              "med": 34.99,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.83,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 3,
-              "med": 45,
-              "lo": 21.5,
-              "hi": 55,
+              "n": 73,
+              "med": 34.99,
+              "avg": 45.34,
+              "lo": 20.5,
+              "hi": 450,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 331,
-              "nEbay": 18,
-              "sampled": 20,
-              "medAll": 48,
-              "auction": {
-                "n": 11,
-                "med": 41
-              },
-              "fixed": {
-                "n": 4,
-                "med": 55
-              },
-              "bestOffer": {
-                "n": 3,
-                "med": 65
-              },
-              "lo": 21.5,
-              "hi": 69.56,
-              "newest": "2026-09-07"
-            },
-            {
               "months": 1,
-              "n": 148,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 45,
+              "n": 73,
+              "avg": 45.34,
+              "min": 20.5,
+              "max": 450,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 34.99,
               "auction": {
-                "n": 2,
-                "med": 33.25
+                "n": 14,
+                "med": 34
               },
               "fixed": {
-                "n": 1,
-                "med": 55
-              },
-              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 21.5,
-              "hi": 55,
-              "newest": "2026-09-07"
+              "bestOffer": {
+                "n": 5,
+                "med": 38
+              },
+              "lo": 20.5,
+              "hi": 53.93,
+              "newest": "2026-12-17"
+            },
+            {
+              "months": 3,
+              "n": 458,
+              "avg": 41.04,
+              "min": 14.47,
+              "max": 450,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 34.99,
+              "auction": {
+                "n": 14,
+                "med": 34
+              },
+              "fixed": {
+                "n": 0,
+                "med": null
+              },
+              "bestOffer": {
+                "n": 5,
+                "med": 38
+              },
+              "lo": 20.5,
+              "hi": 53.93,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 547,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 45,
+              "n": 823,
+              "avg": 46.6,
+              "min": 14.47,
+              "max": 450,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 34.99,
               "auction": {
-                "n": 2,
-                "med": 33.25
+                "n": 14,
+                "med": 34
               },
               "fixed": {
-                "n": 1,
-                "med": 55
-              },
-              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 21.5,
-              "hi": 55,
-              "newest": "2026-09-07"
+              "bestOffer": {
+                "n": 5,
+                "med": 38
+              },
+              "lo": 20.5,
+              "hi": 53.93,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 632,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 45,
+              "n": 1175,
+              "avg": 54.71,
+              "min": 14.47,
+              "max": 450,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 34.99,
               "auction": {
-                "n": 2,
-                "med": 33.25
+                "n": 14,
+                "med": 34
               },
               "fixed": {
-                "n": 1,
-                "med": 55
-              },
-              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 21.5,
-              "hi": 55,
-              "newest": "2026-09-07"
+              "bestOffer": {
+                "n": 5,
+                "med": 38
+              },
+              "lo": 20.5,
+              "hi": 53.93,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14955405) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14955405) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -15007,135 +15472,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 217,
-          "soldMedianUSD": 36.5,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 287,
+          "soldMedianUSD": 24.8,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月287件中)",
+          "avgUSD3M": 33.73,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 35.01,
-              "truncated": false
+              "n": 61,
+              "avg": 34.53,
+              "med": 24.8,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 18,
-              "med": 36.5,
-              "truncated": false
+              "n": 287,
+              "avg": 33.73,
+              "med": 24.8,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 3,
-              "med": 35.01,
-              "truncated": false
+              "n": 544,
+              "avg": 37.84,
+              "med": 24.8,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 3,
-              "med": 35.01,
-              "truncated": false
+              "n": 850,
+              "avg": 43.68,
+              "med": 24.8,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.79,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 3,
-              "med": 35.01,
-              "lo": 21.5,
-              "hi": 42,
+              "n": 61,
+              "med": 24.8,
+              "avg": 34.53,
+              "lo": 15.5,
+              "hi": 60,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 217,
-              "nEbay": 18,
+              "months": 1,
+              "n": 61,
+              "avg": 34.53,
+              "min": 15.5,
+              "max": 60,
+              "nEbay": 16,
               "sampled": 20,
-              "medAll": 36.5,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 24.8,
               "auction": {
-                "n": 16,
-                "med": 36.5
+                "n": 10,
+                "med": 24.05
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 31.05
               },
               "bestOffer": {
-                "n": 2,
-                "med": 32.25
+                "n": 5,
+                "med": 25
               },
-              "lo": 18,
-              "hi": 65,
-              "newest": "2026-09-07"
+              "lo": 15.5,
+              "hi": 39.44,
+              "newest": "2026-12-16"
             },
             {
-              "months": 1,
-              "n": 94,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 35.01,
+              "months": 3,
+              "n": 287,
+              "avg": 33.73,
+              "min": 15.5,
+              "max": 72.27,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 24.8,
               "auction": {
-                "n": 2,
-                "med": 28.26
+                "n": 10,
+                "med": 24.05
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 31.05
               },
               "bestOffer": {
-                "n": 1,
-                "med": 42
+                "n": 5,
+                "med": 25
               },
-              "lo": 21.5,
-              "hi": 42,
-              "newest": "2026-09-07"
+              "lo": 15.5,
+              "hi": 39.44,
+              "newest": "2026-12-16"
             },
             {
               "months": 6,
-              "n": 391,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 35.01,
+              "n": 544,
+              "avg": 37.84,
+              "min": 10.5,
+              "max": 161,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 24.8,
               "auction": {
-                "n": 2,
-                "med": 28.26
+                "n": 10,
+                "med": 24.05
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 31.05
               },
               "bestOffer": {
-                "n": 1,
-                "med": 42
+                "n": 5,
+                "med": 25
               },
-              "lo": 21.5,
-              "hi": 42,
-              "newest": "2026-09-07"
+              "lo": 15.5,
+              "hi": 39.44,
+              "newest": "2026-12-16"
             },
             {
               "months": 12,
-              "n": 491,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 35.01,
+              "n": 850,
+              "avg": 43.68,
+              "min": 10.5,
+              "max": 161,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 24.8,
               "auction": {
-                "n": 2,
-                "med": 28.26
+                "n": 10,
+                "med": 24.05
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 31.05
               },
               "bestOffer": {
-                "n": 1,
-                "med": 42
+                "n": 5,
+                "med": 25
               },
-              "lo": 21.5,
-              "hi": 42,
-              "newest": "2026-09-07"
+              "lo": 15.5,
+              "hi": 39.44,
+              "newest": "2026-12-16"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14955403) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14955403) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -15995,135 +16491,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 203,
-          "soldMedianUSD": 38.5,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 245,
+          "soldMedianUSD": 35,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月245件中)",
+          "avgUSD3M": 35.28,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 34.99,
-              "truncated": false
+              "n": 67,
+              "avg": 34.84,
+              "med": 35,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 18,
-              "med": 38.5,
-              "truncated": false
+              "n": 245,
+              "avg": 35.28,
+              "med": 35,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 34.99,
-              "truncated": false
+              "n": 460,
+              "avg": 40.34,
+              "med": 35,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 34.99,
-              "truncated": false
+              "n": 659,
+              "avg": 43.41,
+              "med": 35,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.8,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 5,
-              "med": 34.99,
-              "lo": 27.08,
-              "hi": 50,
+              "n": 67,
+              "med": 35,
+              "avg": 34.84,
+              "lo": 7.99,
+              "hi": 60,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 203,
-              "nEbay": 18,
+              "months": 1,
+              "n": 67,
+              "avg": 34.84,
+              "min": 7.99,
+              "max": 60,
+              "nEbay": 19,
               "sampled": 20,
-              "medAll": 38.5,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 35,
               "auction": {
                 "n": 13,
-                "med": 34.99
+                "med": 30.23
               },
               "fixed": {
-                "n": 1,
-                "med": 55
+                "n": 2,
+                "med": 47
               },
               "bestOffer": {
                 "n": 4,
-                "med": 43.5
+                "med": 50.95
               },
-              "lo": 27.08,
-              "hi": 59,
-              "newest": "2026-09-07"
+              "lo": 7.99,
+              "hi": 59.99,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 80,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 34.99,
+              "months": 3,
+              "n": 245,
+              "avg": 35.28,
+              "min": 7.99,
+              "max": 110.7,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 35,
               "auction": {
-                "n": 3,
-                "med": 29
+                "n": 13,
+                "med": 30.23
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 47
               },
               "bestOffer": {
-                "n": 2,
-                "med": 45
+                "n": 4,
+                "med": 50.95
               },
-              "lo": 27.08,
-              "hi": 50,
-              "newest": "2026-09-07"
+              "lo": 7.99,
+              "hi": 59.99,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 335,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 34.99,
+              "n": 460,
+              "avg": 40.34,
+              "min": 7.99,
+              "max": 110.7,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 35,
               "auction": {
-                "n": 3,
-                "med": 29
+                "n": 13,
+                "med": 30.23
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 47
               },
               "bestOffer": {
-                "n": 2,
-                "med": 45
+                "n": 4,
+                "med": 50.95
               },
-              "lo": 27.08,
-              "hi": 50,
-              "newest": "2026-09-07"
+              "lo": 7.99,
+              "hi": 59.99,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 367,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 34.99,
+              "n": 659,
+              "avg": 43.41,
+              "min": 7.99,
+              "max": 110.7,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 35,
               "auction": {
-                "n": 3,
-                "med": 29
+                "n": 13,
+                "med": 30.23
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 47
               },
               "bestOffer": {
-                "n": 2,
-                "med": 45
+                "n": 4,
+                "med": 50.95
               },
-              "lo": 27.08,
-              "hi": 50,
-              "newest": "2026-09-07"
+              "lo": 7.99,
+              "hi": 59.99,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14955401) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14955401) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -16983,135 +17510,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 106,
-          "soldMedianUSD": 114.99,
-          "medianBasis": "eBay全込み(n17)",
+          "n": 115,
+          "soldMedianUSD": 110,
+          "medianBasis": "eBay全込み・直近10件の中央値(3ヶ月115件中)",
+          "avgUSD3M": 113.15,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 112,
-              "truncated": false
+              "n": 30,
+              "avg": 110.86,
+              "med": 110,
+              "sampled": 10,
+              "truncated": true
             },
             "m3": {
-              "n": 17,
-              "med": 114.99,
-              "truncated": false
+              "n": 115,
+              "avg": 113.15,
+              "med": 110,
+              "sampled": 10,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 112,
-              "truncated": false
+              "n": 248,
+              "avg": 118.32,
+              "med": 110,
+              "sampled": 10,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 112,
-              "truncated": false
+              "n": 664,
+              "avg": 103.87,
+              "med": 110,
+              "sampled": 10,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
+            "stat": "avg",
+            "ratio": 1.07,
+            "basis": "1M/12M・PSA全件平均",
             "verdict": "横ばい",
             "spot1M": {
-              "n": 5,
-              "med": 112,
-              "lo": 80,
-              "hi": 125,
+              "n": 30,
+              "med": 110,
+              "avg": 110.86,
+              "lo": 63.78,
+              "hi": 195,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 106,
-              "nEbay": 17,
-              "sampled": 20,
-              "medAll": 114.99,
+              "months": 1,
+              "n": 30,
+              "avg": 110.86,
+              "min": 63.78,
+              "max": 195,
+              "nEbay": 9,
+              "sampled": 10,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 110,
               "auction": {
                 "n": 5,
-                "med": 112
+                "med": 98.15
               },
               "fixed": {
-                "n": 5,
-                "med": 114.99
-              },
-              "bestOffer": {
-                "n": 7,
+                "n": 1,
                 "med": 110
               },
-              "lo": 80,
-              "hi": 200,
-              "newest": "2026-09-07"
+              "bestOffer": {
+                "n": 3,
+                "med": 120
+              },
+              "lo": 82,
+              "hi": 179.08,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 40,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 112,
+              "months": 3,
+              "n": 115,
+              "avg": 113.15,
+              "min": 50,
+              "max": 195,
+              "nEbay": 9,
+              "sampled": 10,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 110,
               "auction": {
-                "n": 1,
-                "med": 112
+                "n": 5,
+                "med": 98.15
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 110
               },
               "bestOffer": {
-                "n": 4,
-                "med": 102.5
+                "n": 3,
+                "med": 120
               },
-              "lo": 80,
-              "hi": 125,
-              "newest": "2026-09-07"
+              "lo": 82,
+              "hi": 179.08,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 368,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 112,
+              "n": 248,
+              "avg": 118.32,
+              "min": 50,
+              "max": 384.82,
+              "nEbay": 9,
+              "sampled": 10,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 110,
               "auction": {
-                "n": 1,
-                "med": 112
+                "n": 5,
+                "med": 98.15
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 110
               },
               "bestOffer": {
-                "n": 4,
-                "med": 102.5
+                "n": 3,
+                "med": 120
               },
-              "lo": 80,
-              "hi": 125,
-              "newest": "2026-09-07"
+              "lo": 82,
+              "hi": 179.08,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 668,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 112,
+              "n": 664,
+              "avg": 103.87,
+              "min": 49,
+              "max": 384.82,
+              "nEbay": 9,
+              "sampled": 10,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 110,
               "auction": {
-                "n": 1,
-                "med": 112
+                "n": 5,
+                "med": 98.15
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 110
               },
               "bestOffer": {
-                "n": 4,
-                "med": 102.5
+                "n": 3,
+                "med": 120
               },
-              "lo": 80,
-              "hi": 125,
-              "newest": "2026-09-07"
+              "lo": 82,
+              "hi": 179.08,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec6984646) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec6984646) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -17971,135 +18529,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 2392,
-          "soldMedianUSD": 90,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 2462,
+          "soldMedianUSD": 53.51,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月2462件中)",
+          "avgUSD3M": 76.14,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 90,
-              "truncated": false
+              "n": 678,
+              "avg": 68.75,
+              "med": 53.51,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 18,
-              "med": 90,
-              "truncated": false
+              "n": 2462,
+              "avg": 76.14,
+              "med": 53.51,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 90,
-              "truncated": false
+              "n": 4876,
+              "avg": 84.51,
+              "med": 53.51,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 90,
-              "truncated": false
+              "n": 13979,
+              "avg": 80.99,
+              "med": 53.51,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.85,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 5,
-              "med": 90,
-              "lo": 85,
-              "hi": 134.3,
+              "n": 678,
+              "med": 53.51,
+              "avg": 68.75,
+              "lo": 35,
+              "hi": 1052.96,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 2392,
-              "nEbay": 18,
-              "sampled": 20,
-              "medAll": 90,
-              "auction": {
-                "n": 5,
-                "med": 89
-              },
-              "fixed": {
-                "n": 7,
-                "med": 94.99
-              },
-              "bestOffer": {
-                "n": 6,
-                "med": 90
-              },
-              "lo": 70,
-              "hi": 134.3,
-              "newest": "2026-09-07"
-            },
-            {
               "months": 1,
-              "n": 778,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 90,
+              "n": 678,
+              "avg": 68.75,
+              "min": 35,
+              "max": 1052.96,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 53.51,
               "auction": {
-                "n": 0,
-                "med": null
+                "n": 14,
+                "med": 51
               },
               "fixed": {
-                "n": 2,
-                "med": 114.65
+                "n": 3,
+                "med": 66
               },
               "bestOffer": {
                 "n": 3,
-                "med": 90
+                "med": 64.99
               },
-              "lo": 85,
-              "hi": 134.3,
-              "newest": "2026-09-07"
+              "lo": 43,
+              "hi": 70,
+              "newest": "2026-12-17"
+            },
+            {
+              "months": 3,
+              "n": 2462,
+              "avg": 76.14,
+              "min": 20.82,
+              "max": 1453.56,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 53.51,
+              "auction": {
+                "n": 14,
+                "med": 51
+              },
+              "fixed": {
+                "n": 3,
+                "med": 66
+              },
+              "bestOffer": {
+                "n": 3,
+                "med": 64.99
+              },
+              "lo": 43,
+              "hi": 70,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 6646,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 90,
+              "n": 4876,
+              "avg": 84.51,
+              "min": 20.82,
+              "max": 1453.56,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 53.51,
               "auction": {
-                "n": 0,
-                "med": null
+                "n": 14,
+                "med": 51
               },
               "fixed": {
-                "n": 2,
-                "med": 114.65
+                "n": 3,
+                "med": 66
               },
               "bestOffer": {
                 "n": 3,
-                "med": 90
+                "med": 64.99
               },
-              "lo": 85,
-              "hi": 134.3,
-              "newest": "2026-09-07"
+              "lo": 43,
+              "hi": 70,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 26424,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 90,
+              "n": 13979,
+              "avg": 80.99,
+              "min": 9.99,
+              "max": 3850,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 53.51,
               "auction": {
-                "n": 0,
-                "med": null
+                "n": 14,
+                "med": 51
               },
               "fixed": {
-                "n": 2,
-                "med": 114.65
+                "n": 3,
+                "med": 66
               },
               "bestOffer": {
                 "n": 3,
-                "med": 90
+                "med": 64.99
               },
-              "lo": 85,
-              "hi": 134.3,
-              "newest": "2026-09-07"
+              "lo": 43,
+              "hi": 70,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14234253) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14234253) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -18959,135 +19548,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 45,
-          "soldMedianUSD": 45,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 40,
+          "soldMedianUSD": 37.5,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月40件中)",
+          "avgUSD3M": 42.4,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 50,
+              "n": 9,
+              "avg": 34.94,
+              "med": 34.1,
+              "sampled": 9,
               "truncated": false
             },
             "m3": {
-              "n": 20,
-              "med": 45,
-              "truncated": false
+              "n": 40,
+              "avg": 42.4,
+              "med": 37.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 50,
-              "truncated": false
+              "n": 96,
+              "avg": 44.45,
+              "med": 37.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 50,
-              "truncated": false
+              "n": 409,
+              "avg": 34.16,
+              "med": 37.5,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
+            "stat": "avg",
+            "ratio": 1.02,
+            "basis": "1M/12M・PSA全件平均",
             "verdict": "横ばい",
             "spot1M": {
-              "n": 5,
-              "med": 50,
-              "lo": 26,
-              "hi": 55,
+              "n": 9,
+              "med": 34.1,
+              "avg": 34.94,
+              "lo": 11.5,
+              "hi": 68.37,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 45,
-              "nEbay": 20,
-              "sampled": 20,
-              "medAll": 45,
+              "months": 1,
+              "n": 9,
+              "avg": 34.94,
+              "min": 11.5,
+              "max": 68.37,
+              "nEbay": 9,
+              "sampled": 9,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 34.1,
               "auction": {
-                "n": 11,
-                "med": 40
+                "n": 4,
+                "med": 27.8
               },
               "fixed": {
                 "n": 3,
-                "med": 50.3
+                "med": 30
               },
               "bestOffer": {
-                "n": 6,
-                "med": 50
+                "n": 2,
+                "med": 42
               },
-              "lo": 22.5,
-              "hi": 59.69,
-              "newest": "2026-09-01"
+              "lo": 11.5,
+              "hi": 68.37,
+              "newest": "2026-12-14"
             },
             {
-              "months": 1,
-              "n": 12,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 50,
+              "months": 3,
+              "n": 40,
+              "avg": 42.4,
+              "min": 10.5,
+              "max": 197.73,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 37.5,
               "auction": {
-                "n": 2,
-                "med": 33
+                "n": 9,
+                "med": 30
               },
               "fixed": {
-                "n": 1,
-                "med": 50.3
+                "n": 6,
+                "med": 44.99
               },
               "bestOffer": {
-                "n": 2,
-                "med": 52.5
+                "n": 5,
+                "med": 44
               },
-              "lo": 26,
-              "hi": 55,
-              "newest": "2026-09-01"
+              "lo": 11.5,
+              "hi": 197.73,
+              "newest": "2026-12-14"
             },
             {
               "months": 6,
-              "n": 160,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 50,
+              "n": 96,
+              "avg": 44.45,
+              "min": 10.5,
+              "max": 197.73,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 37.5,
               "auction": {
-                "n": 2,
-                "med": 33
+                "n": 9,
+                "med": 30
               },
               "fixed": {
-                "n": 1,
-                "med": 50.3
+                "n": 6,
+                "med": 44.99
               },
               "bestOffer": {
-                "n": 2,
-                "med": 52.5
+                "n": 5,
+                "med": 44
               },
-              "lo": 26,
-              "hi": 55,
-              "newest": "2026-09-01"
+              "lo": 11.5,
+              "hi": 197.73,
+              "newest": "2026-12-14"
             },
             {
               "months": 12,
-              "n": 499,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 50,
+              "n": 409,
+              "avg": 34.16,
+              "min": 10.5,
+              "max": 225,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 37.5,
               "auction": {
-                "n": 2,
-                "med": 33
+                "n": 9,
+                "med": 30
               },
               "fixed": {
-                "n": 1,
-                "med": 50.3
+                "n": 6,
+                "med": 44.99
               },
               "bestOffer": {
-                "n": 2,
-                "med": 52.5
+                "n": 5,
+                "med": 44
               },
-              "lo": 26,
-              "hi": 55,
-              "newest": "2026-09-01"
+              "lo": 11.5,
+              "hi": 197.73,
+              "newest": "2026-12-14"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14234346) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14234346) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -19947,135 +20567,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 3,
-          "soldMedianUSD": 194.5,
-          "medianBasis": "eBay全込み(n3)",
+          "n": 5,
+          "soldMedianUSD": 189,
+          "medianBasis": "eBay全込み・3ヶ月の全5件の中央値",
+          "avgUSD3M": 189.53,
           "trend": {
             "m1": {
-              "n": 0,
-              "med": null,
+              "n": 1,
+              "avg": 170.58,
+              "med": 170.58,
+              "sampled": 1,
               "truncated": false
             },
             "m3": {
-              "n": 3,
-              "med": 194.5,
+              "n": 5,
+              "avg": 189.53,
+              "med": 189,
+              "sampled": 5,
               "truncated": false
             },
             "m6": {
-              "n": 5,
-              "med": 200,
+              "n": 10,
+              "avg": 216.37,
+              "med": 197.25,
+              "sampled": 10,
               "truncated": false
             },
             "m12": {
-              "n": 5,
-              "med": 200,
+              "n": 19,
+              "avg": 202.06,
+              "med": 194.5,
+              "sampled": 19,
               "truncated": false
             },
-            "ratio": 0.97,
-            "basis": "3M/12M",
+            "stat": "avg",
+            "ratio": 0.94,
+            "basis": "3M/12M・PSA全件平均",
             "verdict": "横ばい",
             "spot1M": {
-              "n": 0,
-              "med": null,
-              "lo": null,
-              "hi": null,
+              "n": 1,
+              "med": 170.58,
+              "avg": 170.58,
+              "lo": 170.58,
+              "hi": 170.58,
               "reliable": false
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 3,
-              "nEbay": 3,
-              "sampled": 3,
-              "medAll": 194.5,
+              "months": 1,
+              "n": 1,
+              "avg": 170.58,
+              "min": 170.58,
+              "max": 170.58,
+              "nEbay": 1,
+              "sampled": 1,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 170.58,
               "auction": {
                 "n": 1,
-                "med": 194.5
+                "med": 170.58
               },
               "fixed": {
-                "n": 1,
-                "med": 279.95
+                "n": 0,
+                "med": null
               },
               "bestOffer": {
-                "n": 1,
-                "med": 180
+                "n": 0,
+                "med": null
               },
-              "lo": 180,
-              "hi": 279.95,
-              "newest": "2026-07-21"
+              "lo": 170.58,
+              "hi": 170.58,
+              "newest": "2026-12-15"
             },
             {
-              "months": 1,
-              "n": 0,
-              "nEbay": 0,
-              "sampled": 0,
-              "medAll": null,
+              "months": 3,
+              "n": 5,
+              "avg": 189.53,
+              "min": 170.58,
+              "max": 205.57,
+              "nEbay": 5,
+              "sampled": 5,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 189,
               "auction": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 176.54
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 189
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 202.79
               },
-              "lo": null,
-              "hi": null,
-              "newest": null
+              "lo": 170.58,
+              "hi": 205.57,
+              "newest": "2026-12-15"
             },
             {
               "months": 6,
-              "n": 8,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 200,
+              "n": 10,
+              "avg": 216.37,
+              "min": 170.58,
+              "max": 340,
+              "nEbay": 10,
+              "sampled": 10,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 197.25,
               "auction": {
-                "n": 1,
-                "med": 194.5
+                "n": 3,
+                "med": 182.5
               },
               "fixed": {
-                "n": 1,
-                "med": 279.95
+                "n": 3,
+                "med": 221.55
               },
               "bestOffer": {
-                "n": 3,
-                "med": 200
+                "n": 4,
+                "med": 202.79
               },
-              "lo": 180,
-              "hi": 279.95,
-              "newest": "2026-07-21"
+              "lo": 170.58,
+              "hi": 340,
+              "newest": "2026-12-15"
             },
             {
               "months": 12,
-              "n": 20,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 200,
+              "n": 19,
+              "avg": 202.06,
+              "min": 104.5,
+              "max": 340,
+              "nEbay": 19,
+              "sampled": 19,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 194.5,
               "auction": {
-                "n": 1,
-                "med": 194.5
+                "n": 6,
+                "med": 164.04
               },
               "fixed": {
-                "n": 1,
-                "med": 279.95
+                "n": 4,
+                "med": 235.78
               },
               "bestOffer": {
-                "n": 3,
+                "n": 9,
                 "med": 200
               },
-              "lo": 180,
-              "hi": 279.95,
-              "newest": "2026-07-21"
+              "lo": 104.5,
+              "hi": 340,
+              "newest": "2026-12-15"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec2768280) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec2768280) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -20629,135 +21280,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 38,
-          "soldMedianUSD": 119.25,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 37,
+          "soldMedianUSD": 49,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月37件中)",
+          "avgUSD3M": 59.28,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 110,
+              "n": 6,
+              "avg": 42.67,
+              "med": 39.5,
+              "sampled": 6,
               "truncated": false
             },
             "m3": {
-              "n": 20,
-              "med": 119.25,
-              "truncated": false
+              "n": 37,
+              "avg": 59.28,
+              "med": 49,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 110,
-              "truncated": false
+              "n": 76,
+              "avg": 101.04,
+              "med": 49,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 110,
-              "truncated": false
+              "n": 112,
+              "avg": 133.57,
+              "med": 49,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.32,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 110,
-              "lo": 93,
-              "hi": 122.5,
+              "n": 6,
+              "med": 39.5,
+              "avg": 42.67,
+              "lo": 36,
+              "hi": 61,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 38,
-              "nEbay": 20,
-              "sampled": 20,
-              "medAll": 119.25,
-              "auction": {
-                "n": 19,
-                "med": 118.5
-              },
-              "fixed": {
-                "n": 0,
-                "med": null
-              },
-              "bestOffer": {
-                "n": 1,
-                "med": 120
-              },
-              "lo": 93,
-              "hi": 197.5,
-              "newest": "2026-09-02"
-            },
-            {
               "months": 1,
-              "n": 16,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 110,
+              "n": 6,
+              "avg": 42.67,
+              "min": 36,
+              "max": 61,
+              "nEbay": 6,
+              "sampled": 6,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 39.5,
               "auction": {
                 "n": 4,
-                "med": 103.65
+                "med": 39
               },
               "fixed": {
+                "n": 2,
+                "med": 40.5
+              },
+              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "bestOffer": {
-                "n": 1,
-                "med": 120
+              "lo": 36,
+              "hi": 61,
+              "newest": "2026-12-15"
+            },
+            {
+              "months": 3,
+              "n": 37,
+              "avg": 59.28,
+              "min": 35.76,
+              "max": 109.33,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 49,
+              "auction": {
+                "n": 17,
+                "med": 49
               },
-              "lo": 93,
-              "hi": 122.5,
-              "newest": "2026-09-02"
+              "fixed": {
+                "n": 3,
+                "med": 41.99
+              },
+              "bestOffer": {
+                "n": 0,
+                "med": null
+              },
+              "lo": 35.76,
+              "hi": 80,
+              "newest": "2026-12-15"
             },
             {
               "months": 6,
-              "n": 66,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 110,
+              "n": 76,
+              "avg": 101.04,
+              "min": 35.76,
+              "max": 300,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 49,
               "auction": {
-                "n": 4,
-                "med": 103.65
+                "n": 17,
+                "med": 49
               },
               "fixed": {
+                "n": 3,
+                "med": 41.99
+              },
+              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "bestOffer": {
-                "n": 1,
-                "med": 120
-              },
-              "lo": 93,
-              "hi": 122.5,
-              "newest": "2026-09-02"
+              "lo": 35.76,
+              "hi": 80,
+              "newest": "2026-12-15"
             },
             {
               "months": 12,
-              "n": 73,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 110,
+              "n": 112,
+              "avg": 133.57,
+              "min": 35.76,
+              "max": 340.5,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 49,
               "auction": {
-                "n": 4,
-                "med": 103.65
+                "n": 17,
+                "med": 49
               },
               "fixed": {
+                "n": 3,
+                "med": 41.99
+              },
+              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "bestOffer": {
-                "n": 1,
-                "med": 120
-              },
-              "lo": 93,
-              "hi": 122.5,
-              "newest": "2026-09-02"
+              "lo": 35.76,
+              "hi": 80,
+              "newest": "2026-12-15"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14115559) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14115559) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -21602,135 +22284,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 343,
-          "soldMedianUSD": 145,
-          "medianBasis": "eBay全込み(n19)",
+          "n": 180,
+          "soldMedianUSD": 60.85,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月180件中)",
+          "avgUSD3M": 100.86,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 155.75,
-              "truncated": false
+              "n": 67,
+              "avg": 74.44,
+              "med": 60.85,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 19,
-              "med": 145,
-              "truncated": false
+              "n": 180,
+              "avg": 100.86,
+              "med": 60.85,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 155.75,
-              "truncated": false
+              "n": 536,
+              "avg": 152.94,
+              "med": 60.85,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 155.75,
-              "truncated": false
+              "n": 1078,
+              "avg": 184.22,
+              "med": 60.85,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.4,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 4,
-              "med": 155.75,
-              "lo": 137.6,
-              "hi": 163.5,
+              "n": 67,
+              "med": 60.85,
+              "avg": 74.44,
+              "lo": 42,
+              "hi": 200,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 343,
-              "nEbay": 19,
-              "sampled": 20,
-              "medAll": 145,
-              "auction": {
-                "n": 15,
-                "med": 142
-              },
-              "fixed": {
-                "n": 3,
-                "med": 153
-              },
-              "bestOffer": {
-                "n": 1,
-                "med": 142
-              },
-              "lo": 132.5,
-              "hi": 232.5,
-              "newest": "2026-09-07"
-            },
-            {
               "months": 1,
-              "n": 152,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 155.75,
+              "n": 67,
+              "avg": 74.44,
+              "min": 42,
+              "max": 200,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 60.85,
               "auction": {
-                "n": 3,
-                "med": 158.5
+                "n": 19,
+                "med": 60.69
               },
               "fixed": {
                 "n": 1,
-                "med": 153
+                "med": 83.99
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 137.6,
-              "hi": 163.5,
-              "newest": "2026-09-07"
+              "lo": 42,
+              "hi": 119.75,
+              "newest": "2026-12-17"
+            },
+            {
+              "months": 3,
+              "n": 180,
+              "avg": 100.86,
+              "min": 42,
+              "max": 750,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 60.85,
+              "auction": {
+                "n": 19,
+                "med": 60.69
+              },
+              "fixed": {
+                "n": 1,
+                "med": 83.99
+              },
+              "bestOffer": {
+                "n": 0,
+                "med": null
+              },
+              "lo": 42,
+              "hi": 119.75,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 686,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 155.75,
+              "n": 536,
+              "avg": 152.94,
+              "min": 42,
+              "max": 750,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 60.85,
               "auction": {
-                "n": 3,
-                "med": 158.5
+                "n": 19,
+                "med": 60.69
               },
               "fixed": {
                 "n": 1,
-                "med": 153
+                "med": 83.99
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 137.6,
-              "hi": 163.5,
-              "newest": "2026-09-07"
+              "lo": 42,
+              "hi": 119.75,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 963,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 155.75,
+              "n": 1078,
+              "avg": 184.22,
+              "min": 32,
+              "max": 750,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 60.85,
               "auction": {
-                "n": 3,
-                "med": 158.5
+                "n": 19,
+                "med": 60.69
               },
               "fixed": {
                 "n": 1,
-                "med": 153
+                "med": 83.99
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 137.6,
-              "hi": 163.5,
-              "newest": "2026-09-07"
+              "lo": 42,
+              "hi": 119.75,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9319871) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9319871) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -22269,135 +22982,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 3,
-          "soldMedianUSD": 177.5,
-          "medianBasis": "eBay全込み(n3)",
+          "n": 18,
+          "soldMedianUSD": 93,
+          "medianBasis": "eBay全込み・3ヶ月の全18件の中央値",
+          "avgUSD3M": 89.01,
           "trend": {
             "m1": {
-              "n": 2,
-              "med": 142.5,
+              "n": 7,
+              "avg": 76.81,
+              "med": 67,
+              "sampled": 7,
               "truncated": false
             },
             "m3": {
-              "n": 3,
-              "med": 177.5,
+              "n": 18,
+              "avg": 89.01,
+              "med": 93,
+              "sampled": 18,
               "truncated": false
             },
             "m6": {
-              "n": 3,
-              "med": 177.5,
-              "truncated": false
+              "n": 25,
+              "avg": 103.23,
+              "med": 96.5,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 3,
-              "med": 177.5,
-              "truncated": false
+              "n": 25,
+              "avg": 103.23,
+              "med": 96.5,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "3M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.74,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 2,
-              "med": 142.5,
-              "lo": 107.5,
-              "hi": 177.5,
-              "reliable": false
+              "n": 7,
+              "med": 67,
+              "avg": 76.81,
+              "lo": 57.7,
+              "hi": 149.97,
+              "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 3,
-              "nEbay": 3,
-              "sampled": 3,
-              "medAll": 177.5,
+              "months": 1,
+              "n": 7,
+              "avg": 76.81,
+              "min": 57.7,
+              "max": 149.97,
+              "nEbay": 7,
+              "sampled": 7,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 67,
               "auction": {
-                "n": 3,
-                "med": 177.5
+                "n": 6,
+                "med": 64.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 149.97
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 107.5,
-              "hi": 204.49,
-              "newest": "2026-09-05"
+              "lo": 57.7,
+              "hi": 149.97,
+              "newest": "2026-12-16"
             },
             {
-              "months": 1,
-              "n": 2,
-              "nEbay": 2,
-              "sampled": 2,
-              "medAll": 142.5,
+              "months": 3,
+              "n": 18,
+              "avg": 89.01,
+              "min": 57.7,
+              "max": 149.97,
+              "nEbay": 18,
+              "sampled": 18,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 93,
               "auction": {
-                "n": 2,
-                "med": 142.5
+                "n": 16,
+                "med": 91
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 124.99
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 107.5,
-              "hi": 177.5,
-              "newest": "2026-09-05"
+              "lo": 57.7,
+              "hi": 149.97,
+              "newest": "2026-12-16"
             },
             {
               "months": 6,
-              "n": 3,
-              "nEbay": 3,
-              "sampled": 3,
-              "medAll": 177.5,
+              "n": 25,
+              "avg": 103.23,
+              "min": 57.7,
+              "max": 204.49,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 96.5,
               "auction": {
-                "n": 3,
-                "med": 177.5
+                "n": 18,
+                "med": 93
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 124.99
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 107.5,
-              "hi": 204.49,
-              "newest": "2026-09-05"
+              "lo": 57.7,
+              "hi": 149.97,
+              "newest": "2026-12-16"
             },
             {
               "months": 12,
-              "n": 3,
-              "nEbay": 3,
-              "sampled": 3,
-              "medAll": 177.5,
+              "n": 25,
+              "avg": 103.23,
+              "min": 57.7,
+              "max": 204.49,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 96.5,
               "auction": {
-                "n": 3,
-                "med": 177.5
+                "n": 18,
+                "med": 93
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 124.99
               },
               "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 107.5,
-              "hi": 204.49,
-              "newest": "2026-09-05"
+              "lo": 57.7,
+              "hi": 149.97,
+              "newest": "2026-12-16"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec16308700) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec16308700) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -23242,135 +23986,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 43,
-          "soldMedianUSD": 110,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 26,
+          "soldMedianUSD": 70.68,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月26件中)",
+          "avgUSD3M": 103.48,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 90,
+              "n": 10,
+              "avg": 76.38,
+              "med": 62.55,
+              "sampled": 10,
               "truncated": false
             },
             "m3": {
-              "n": 20,
-              "med": 110,
-              "truncated": false
+              "n": 26,
+              "avg": 103.48,
+              "med": 70.68,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 90,
-              "truncated": false
+              "n": 65,
+              "avg": 125.07,
+              "med": 70.68,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 90,
-              "truncated": false
+              "n": 132,
+              "avg": 137.4,
+              "med": 70.68,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.56,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 90,
-              "lo": 68,
-              "hi": 107.6,
+              "n": 10,
+              "med": 62.55,
+              "avg": 76.38,
+              "lo": 52,
+              "hi": 134.99,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 43,
-              "nEbay": 20,
-              "sampled": 20,
-              "medAll": 110,
+              "months": 1,
+              "n": 10,
+              "avg": 76.38,
+              "min": 52,
+              "max": 134.99,
+              "nEbay": 10,
+              "sampled": 10,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 62.55,
               "auction": {
-                "n": 20,
-                "med": 110
+                "n": 6,
+                "med": 56.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 126
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 82.84
               },
-              "lo": 68,
-              "hi": 194.43,
-              "newest": "2026-09-07"
+              "lo": 52,
+              "hi": 134.99,
+              "newest": "2026-12-16"
             },
             {
-              "months": 1,
-              "n": 14,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 90,
+              "months": 3,
+              "n": 26,
+              "avg": 103.48,
+              "min": 52,
+              "max": 418.74,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 70.68,
               "auction": {
-                "n": 5,
-                "med": 90
+                "n": 14,
+                "med": 64.76
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 126
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 95
               },
-              "lo": 68,
-              "hi": 107.6,
-              "newest": "2026-09-07"
+              "lo": 52,
+              "hi": 134.99,
+              "newest": "2026-12-16"
             },
             {
               "months": 6,
-              "n": 89,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 90,
+              "n": 65,
+              "avg": 125.07,
+              "min": 52,
+              "max": 418.74,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 70.68,
               "auction": {
-                "n": 5,
-                "med": 90
+                "n": 14,
+                "med": 64.76
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 126
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 95
               },
-              "lo": 68,
-              "hi": 107.6,
-              "newest": "2026-09-07"
+              "lo": 52,
+              "hi": 134.99,
+              "newest": "2026-12-16"
             },
             {
               "months": 12,
-              "n": 120,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 90,
+              "n": 132,
+              "avg": 137.4,
+              "min": 52,
+              "max": 579.13,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 70.68,
               "auction": {
-                "n": 5,
-                "med": 90
+                "n": 14,
+                "med": 64.76
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 2,
+                "med": 126
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 95
               },
-              "lo": 68,
-              "hi": 107.6,
-              "newest": "2026-09-07"
+              "lo": 52,
+              "hi": 134.99,
+              "newest": "2026-12-16"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9454301) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9454301) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -25066,135 +25841,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 13,
-          "soldMedianUSD": 202.5,
-          "medianBasis": "eBay全込み(n13)",
+          "n": 19,
+          "soldMedianUSD": 81.12,
+          "medianBasis": "eBay全込み・3ヶ月の全19件の中央値",
+          "avgUSD3M": 86.21,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 154.5,
+              "n": 11,
+              "avg": 88.22,
+              "med": 76,
+              "sampled": 11,
               "truncated": false
             },
             "m3": {
-              "n": 13,
-              "med": 202.5,
+              "n": 19,
+              "avg": 86.21,
+              "med": 81.12,
+              "sampled": 19,
               "truncated": false
             },
             "m6": {
-              "n": 5,
-              "med": 154.5,
-              "truncated": false
+              "n": 50,
+              "avg": 101.98,
+              "med": 82.56,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 154.5,
-              "truncated": false
+              "n": 78,
+              "avg": 140.88,
+              "med": 82.56,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.63,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 5,
-              "med": 154.5,
-              "lo": 150,
-              "hi": 202.5,
+              "n": 11,
+              "med": 76,
+              "avg": 88.22,
+              "lo": 53,
+              "hi": 125,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 13,
-              "nEbay": 13,
-              "sampled": 13,
-              "medAll": 202.5,
+              "months": 1,
+              "n": 11,
+              "avg": 88.22,
+              "min": 53,
+              "max": 125,
+              "nEbay": 11,
+              "sampled": 11,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 76,
               "auction": {
-                "n": 8,
-                "med": 176.75
+                "n": 6,
+                "med": 69.08
               },
               "fixed": {
                 "n": 1,
-                "med": 58
+                "med": 109.22
               },
               "bestOffer": {
                 "n": 4,
-                "med": 399.5
+                "med": 120
               },
-              "lo": 58,
-              "hi": 999.99,
-              "newest": "2026-09-03"
+              "lo": 53,
+              "hi": 125,
+              "newest": "2026-12-15"
             },
             {
-              "months": 1,
-              "n": 7,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 154.5,
+              "months": 3,
+              "n": 19,
+              "avg": 86.21,
+              "min": 47.08,
+              "max": 133.5,
+              "nEbay": 19,
+              "sampled": 19,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 81.12,
               "auction": {
-                "n": 5,
-                "med": 154.5
+                "n": 14,
+                "med": 75.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 109.22
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 120
               },
-              "lo": 150,
-              "hi": 202.5,
-              "newest": "2026-09-03"
+              "lo": 47.08,
+              "hi": 133.5,
+              "newest": "2026-12-15"
             },
             {
               "months": 6,
-              "n": 30,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 154.5,
+              "n": 50,
+              "avg": 101.98,
+              "min": 47.08,
+              "max": 299,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 82.56,
               "auction": {
-                "n": 5,
-                "med": 154.5
+                "n": 15,
+                "med": 76
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 109.22
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 120
               },
-              "lo": 150,
-              "hi": 202.5,
-              "newest": "2026-09-03"
+              "lo": 47.08,
+              "hi": 133.5,
+              "newest": "2026-12-15"
             },
             {
               "months": 12,
-              "n": 46,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 154.5,
+              "n": 78,
+              "avg": 140.88,
+              "min": 39.99,
+              "max": 999.99,
+              "nEbay": 20,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 82.56,
               "auction": {
-                "n": 5,
-                "med": 154.5
+                "n": 15,
+                "med": 76
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 109.22
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 120
               },
-              "lo": 150,
-              "hi": 202.5,
-              "newest": "2026-09-03"
+              "lo": 47.08,
+              "hi": 133.5,
+              "newest": "2026-12-15"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec10006976) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec10006976) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -26041,135 +26847,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 639,
-          "soldMedianUSD": 2815,
-          "medianBasis": "eBay全込み(n16)",
+          "n": 660,
+          "soldMedianUSD": 2075,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月660件中)",
+          "avgUSD3M": 2294.13,
           "trend": {
             "m1": {
-              "n": 3,
-              "med": 2850,
-              "truncated": false
+              "n": 124,
+              "avg": 2029.23,
+              "med": 2075,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 16,
-              "med": 2815,
-              "truncated": false
+              "n": 660,
+              "avg": 2294.13,
+              "med": 2075,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 3,
-              "med": 2850,
-              "truncated": false
+              "n": 1304,
+              "avg": 2493.11,
+              "med": 2075,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 3,
-              "med": 2850,
-              "truncated": false
+              "n": 3341,
+              "avg": 2443.22,
+              "med": 2075,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.83,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 3,
-              "med": 2850,
-              "lo": 2750,
-              "hi": 3051,
+              "n": 124,
+              "med": 2075,
+              "avg": 2029.23,
+              "lo": 16.16,
+              "hi": 2700,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 639,
-              "nEbay": 16,
+              "months": 1,
+              "n": 124,
+              "avg": 2029.23,
+              "min": 16.16,
+              "max": 2700,
+              "nEbay": 18,
               "sampled": 20,
-              "medAll": 2815,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 2075,
               "auction": {
-                "n": 6,
-                "med": 2850
+                "n": 11,
+                "med": 2050
               },
               "fixed": {
-                "n": 3,
-                "med": 2850
+                "n": 1,
+                "med": 2179.99
               },
               "bestOffer": {
-                "n": 7,
-                "med": 2087.99
+                "n": 6,
+                "med": 2031.61
               },
-              "lo": 50,
-              "hi": 3051,
-              "newest": "2026-09-07"
+              "lo": 700,
+              "hi": 2179.99,
+              "newest": "2026-12-17"
             },
             {
-              "months": 1,
-              "n": 207,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 2850,
+              "months": 3,
+              "n": 660,
+              "avg": 2294.13,
+              "min": 16.16,
+              "max": 3997.05,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 2075,
               "auction": {
-                "n": 3,
-                "med": 2850
+                "n": 11,
+                "med": 2050
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 2179.99
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 6,
+                "med": 2031.61
               },
-              "lo": 2750,
-              "hi": 3051,
-              "newest": "2026-09-07"
+              "lo": 700,
+              "hi": 2179.99,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 1644,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 2850,
+              "n": 1304,
+              "avg": 2493.11,
+              "min": 1.32,
+              "max": 9200,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 2075,
               "auction": {
-                "n": 3,
-                "med": 2850
+                "n": 11,
+                "med": 2050
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 2179.99
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 6,
+                "med": 2031.61
               },
-              "lo": 2750,
-              "hi": 3051,
-              "newest": "2026-09-07"
+              "lo": 700,
+              "hi": 2179.99,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 3902,
-              "nEbay": 3,
-              "sampled": 5,
-              "medAll": 2850,
+              "n": 3341,
+              "avg": 2443.22,
+              "min": 1.32,
+              "max": 19999,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 2075,
               "auction": {
-                "n": 3,
-                "med": 2850
+                "n": 11,
+                "med": 2050
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 2179.99
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 6,
+                "med": 2031.61
               },
-              "lo": 2750,
-              "hi": 3051,
-              "newest": "2026-09-07"
+              "lo": 700,
+              "hi": 2179.99,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec9656727) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec9656727) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -27031,135 +27868,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 26,
-          "soldMedianUSD": 686.01,
-          "medianBasis": "eBay全込み(n17)",
+          "n": 36,
+          "soldMedianUSD": 609.48,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月36件中)",
+          "avgUSD3M": 594.6,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 697.51,
+              "n": 16,
+              "avg": 691.68,
+              "med": 648,
+              "sampled": 16,
               "truncated": false
             },
             "m3": {
-              "n": 17,
-              "med": 686.01,
-              "truncated": false
+              "n": 36,
+              "avg": 594.6,
+              "med": 609.48,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 697.51,
-              "truncated": false
+              "n": 62,
+              "avg": 624.71,
+              "med": 609.48,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 697.51,
-              "truncated": false
+              "n": 151,
+              "avg": 660.91,
+              "med": 609.48,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
+            "stat": "avg",
+            "ratio": 1.05,
+            "basis": "1M/12M・PSA全件平均",
             "verdict": "横ばい",
             "spot1M": {
-              "n": 4,
-              "med": 697.51,
-              "lo": 670,
-              "hi": 750,
+              "n": 16,
+              "med": 648,
+              "avg": 691.68,
+              "lo": 490,
+              "hi": 1359.14,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 26,
-              "nEbay": 17,
-              "sampled": 20,
-              "medAll": 686.01,
+              "months": 1,
+              "n": 16,
+              "avg": 691.68,
+              "min": 490,
+              "max": 1359.14,
+              "nEbay": 14,
+              "sampled": 16,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 648,
               "auction": {
-                "n": 11,
-                "med": 685
+                "n": 4,
+                "med": 499.16
               },
               "fixed": {
-                "n": 1,
-                "med": 695
+                "n": 3,
+                "med": 690.2
               },
               "bestOffer": {
-                "n": 5,
-                "med": 690
+                "n": 7,
+                "med": 696.99
               },
-              "lo": 440.36,
-              "hi": 750,
-              "newest": "2026-09-07"
+              "lo": 490,
+              "hi": 1359.14,
+              "newest": "2026-12-14"
             },
             {
-              "months": 1,
-              "n": 13,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 697.51,
+              "months": 3,
+              "n": 36,
+              "avg": 594.6,
+              "min": 168.99,
+              "max": 1359.14,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 609.48,
               "auction": {
-                "n": 2,
-                "med": 697.51
+                "n": 6,
+                "med": 504.93
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 639.58
               },
               "bestOffer": {
-                "n": 2,
-                "med": 710
+                "n": 8,
+                "med": 673.5
               },
-              "lo": 670,
-              "hi": 750,
-              "newest": "2026-09-07"
+              "lo": 490,
+              "hi": 1359.14,
+              "newest": "2026-12-14"
             },
             {
               "months": 6,
-              "n": 74,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 697.51,
+              "n": 62,
+              "avg": 624.71,
+              "min": 168.99,
+              "max": 1359.14,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 609.48,
               "auction": {
-                "n": 2,
-                "med": 697.51
+                "n": 6,
+                "med": 504.93
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 639.58
               },
               "bestOffer": {
-                "n": 2,
-                "med": 710
+                "n": 8,
+                "med": 673.5
               },
-              "lo": 670,
-              "hi": 750,
-              "newest": "2026-09-07"
+              "lo": 490,
+              "hi": 1359.14,
+              "newest": "2026-12-14"
             },
             {
               "months": 12,
-              "n": 179,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 697.51,
+              "n": 151,
+              "avg": 660.91,
+              "min": 168.99,
+              "max": 1359.14,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 609.48,
               "auction": {
-                "n": 2,
-                "med": 697.51
+                "n": 6,
+                "med": 504.93
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 639.58
               },
               "bestOffer": {
-                "n": 2,
-                "med": 710
+                "n": 8,
+                "med": 673.5
               },
-              "lo": 670,
-              "hi": 750,
-              "newest": "2026-09-07"
+              "lo": 490,
+              "hi": 1359.14,
+              "newest": "2026-12-14"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14158347) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14158347) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -28004,135 +28872,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 87,
-          "soldMedianUSD": 958,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 104,
+          "soldMedianUSD": 800.55,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月104件中)",
+          "avgUSD3M": 833.01,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 902.5,
+              "n": 14,
+              "avg": 760.63,
+              "med": 752.46,
+              "sampled": 14,
               "truncated": false
             },
             "m3": {
-              "n": 18,
-              "med": 958,
-              "truncated": false
+              "n": 104,
+              "avg": 833.01,
+              "med": 800.55,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 902.5,
-              "truncated": false
+              "n": 180,
+              "avg": 885.24,
+              "med": 800.55,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 902.5,
-              "truncated": false
+              "n": 344,
+              "avg": 915.53,
+              "med": 800.55,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.83,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 4,
-              "med": 902.5,
-              "lo": 800,
-              "hi": 1051.02,
+              "n": 14,
+              "med": 752.46,
+              "avg": 760.63,
+              "lo": 656.46,
+              "hi": 950.26,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 87,
-              "nEbay": 18,
-              "sampled": 20,
-              "medAll": 958,
+              "months": 1,
+              "n": 14,
+              "avg": 760.63,
+              "min": 656.46,
+              "max": 950.26,
+              "nEbay": 13,
+              "sampled": 14,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 752.46,
               "auction": {
-                "n": 10,
-                "med": 930.5
+                "n": 8,
+                "med": 745
               },
               "fixed": {
-                "n": 6,
-                "med": 999.5
+                "n": 3,
+                "med": 752.46
               },
               "bestOffer": {
                 "n": 2,
-                "med": 875
+                "med": 740.73
               },
-              "lo": 800,
-              "hi": 1165.31,
-              "newest": "2026-09-07"
+              "lo": 656.46,
+              "hi": 950.26,
+              "newest": "2026-12-15"
             },
             {
-              "months": 1,
-              "n": 23,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 902.5,
+              "months": 3,
+              "n": 104,
+              "avg": 833.01,
+              "min": 630,
+              "max": 1100,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 800.55,
               "auction": {
-                "n": 3,
-                "med": 910
+                "n": 11,
+                "med": 801.1
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 793
               },
               "bestOffer": {
-                "n": 1,
+                "n": 3,
                 "med": 800
               },
-              "lo": 800,
-              "hi": 1051.02,
-              "newest": "2026-09-07"
+              "lo": 656.46,
+              "hi": 1000,
+              "newest": "2026-12-15"
             },
             {
               "months": 6,
-              "n": 170,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 902.5,
+              "n": 180,
+              "avg": 885.24,
+              "min": 18,
+              "max": 1310.07,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 800.55,
               "auction": {
-                "n": 3,
-                "med": 910
+                "n": 11,
+                "med": 801.1
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 793
               },
               "bestOffer": {
-                "n": 1,
+                "n": 3,
                 "med": 800
               },
-              "lo": 800,
-              "hi": 1051.02,
-              "newest": "2026-09-07"
+              "lo": 656.46,
+              "hi": 1000,
+              "newest": "2026-12-15"
             },
             {
               "months": 12,
-              "n": 366,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 902.5,
+              "n": 344,
+              "avg": 915.53,
+              "min": 18,
+              "max": 1750,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 800.55,
               "auction": {
-                "n": 3,
-                "med": 910
+                "n": 11,
+                "med": 801.1
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 4,
+                "med": 793
               },
               "bestOffer": {
-                "n": 1,
+                "n": 3,
                 "med": 800
               },
-              "lo": 800,
-              "hi": 1051.02,
-              "newest": "2026-09-07"
+              "lo": 656.46,
+              "hi": 1000,
+              "newest": "2026-12-15"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec2854344) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec2854344) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -28977,135 +29876,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 12,
-          "soldMedianUSD": 630,
-          "medianBasis": "eBay全込み(n11)",
+          "n": 21,
+          "soldMedianUSD": 650,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月21件中)",
+          "avgUSD3M": 652.2,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 763,
+              "n": 3,
+              "avg": 709,
+              "med": 600,
+              "sampled": 3,
               "truncated": false
             },
             "m3": {
-              "n": 11,
-              "med": 630,
-              "truncated": false
+              "n": 21,
+              "avg": 652.2,
+              "med": 650,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 763,
-              "truncated": false
+              "n": 32,
+              "avg": 658.77,
+              "med": 650,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 763,
-              "truncated": false
+              "n": 86,
+              "avg": 651.69,
+              "med": 650,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
+            "stat": "avg",
+            "ratio": 1.09,
+            "basis": "1M/12M・PSA全件平均",
             "verdict": "横ばい",
             "spot1M": {
-              "n": 5,
-              "med": 763,
-              "lo": 600,
-              "hi": 840.01,
+              "n": 3,
+              "med": 600,
+              "avg": 709,
+              "lo": 528,
+              "hi": 999,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 12,
-              "nEbay": 11,
-              "sampled": 12,
-              "medAll": 630,
-              "auction": {
-                "n": 7,
-                "med": 630
-              },
-              "fixed": {
-                "n": 0,
-                "med": null
-              },
-              "bestOffer": {
-                "n": 4,
-                "med": 682.5
-              },
-              "lo": 511,
-              "hi": 840.01,
-              "newest": "2026-09-06"
-            },
-            {
               "months": 1,
-              "n": 6,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 763,
+              "n": 3,
+              "avg": 709,
+              "min": 528,
+              "max": 999,
+              "nEbay": 1,
+              "sampled": 3,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 600,
               "auction": {
-                "n": 2,
-                "med": 801.51
+                "n": 1,
+                "med": 600
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 3,
-                "med": 750
+                "n": 0,
+                "med": null
               },
               "lo": 600,
-              "hi": 840.01,
-              "newest": "2026-09-06"
+              "hi": 600,
+              "newest": "2026-12-14"
+            },
+            {
+              "months": 3,
+              "n": 21,
+              "avg": 652.2,
+              "min": 510,
+              "max": 999,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 650,
+              "auction": {
+                "n": 9,
+                "med": 660
+              },
+              "fixed": {
+                "n": 3,
+                "med": 650
+              },
+              "bestOffer": {
+                "n": 6,
+                "med": 625
+              },
+              "lo": 510,
+              "hi": 750,
+              "newest": "2026-12-14"
             },
             {
               "months": 6,
-              "n": 43,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 763,
+              "n": 32,
+              "avg": 658.77,
+              "min": 510,
+              "max": 999,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 650,
               "auction": {
-                "n": 2,
-                "med": 801.51
+                "n": 9,
+                "med": 660
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 650
               },
               "bestOffer": {
-                "n": 3,
-                "med": 750
+                "n": 6,
+                "med": 625
               },
-              "lo": 600,
-              "hi": 840.01,
-              "newest": "2026-09-06"
+              "lo": 510,
+              "hi": 750,
+              "newest": "2026-12-14"
             },
             {
               "months": 12,
-              "n": 93,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 763,
+              "n": 86,
+              "avg": 651.69,
+              "min": 372.77,
+              "max": 999.99,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 650,
               "auction": {
-                "n": 2,
-                "med": 801.51
+                "n": 9,
+                "med": 660
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 650
               },
               "bestOffer": {
-                "n": 3,
-                "med": 750
+                "n": 6,
+                "med": 625
               },
-              "lo": 600,
-              "hi": 840.01,
-              "newest": "2026-09-06"
+              "lo": 510,
+              "hi": 750,
+              "newest": "2026-12-14"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec14158477) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec14158477) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -29950,135 +30880,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 60,
-          "soldMedianUSD": 1027.5,
-          "medianBasis": "eBay全込み(n18)",
+          "n": 59,
+          "soldMedianUSD": 723.57,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月59件中)",
+          "avgUSD3M": 917.55,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 1052.5,
+              "n": 16,
+              "avg": 704.14,
+              "med": 688,
+              "sampled": 16,
               "truncated": false
             },
             "m3": {
-              "n": 18,
-              "med": 1027.5,
-              "truncated": false
+              "n": 59,
+              "avg": 917.55,
+              "med": 723.57,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 1052.5,
-              "truncated": false
+              "n": 117,
+              "avg": 1057.23,
+              "med": 723.57,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 1052.5,
-              "truncated": false
+              "n": 196,
+              "avg": 1090.45,
+              "med": 723.57,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.65,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "急落",
             "spot1M": {
-              "n": 4,
-              "med": 1052.5,
-              "lo": 1025,
-              "hi": 1195,
+              "n": 16,
+              "med": 688,
+              "avg": 704.14,
+              "lo": 605,
+              "hi": 796,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 60,
-              "nEbay": 18,
-              "sampled": 20,
-              "medAll": 1027.5,
-              "auction": {
-                "n": 16,
-                "med": 1025
-              },
-              "fixed": {
-                "n": 1,
-                "med": 1440
-              },
-              "bestOffer": {
-                "n": 1,
-                "med": 1195
-              },
-              "lo": 800,
-              "hi": 1440,
-              "newest": "2026-09-07"
-            },
-            {
               "months": 1,
-              "n": 23,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 1052.5,
+              "n": 16,
+              "avg": 704.14,
+              "min": 605,
+              "max": 796,
+              "nEbay": 15,
+              "sampled": 16,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 688,
               "auction": {
-                "n": 3,
-                "med": 1030
+                "n": 13,
+                "med": 679.01
               },
               "fixed": {
                 "n": 0,
                 "med": null
               },
               "bestOffer": {
-                "n": 1,
-                "med": 1195
+                "n": 2,
+                "med": 777.82
               },
-              "lo": 1025,
-              "hi": 1195,
-              "newest": "2026-09-07"
+              "lo": 605,
+              "hi": 796,
+              "newest": "2026-12-17"
+            },
+            {
+              "months": 3,
+              "n": 59,
+              "avg": 917.55,
+              "min": 605,
+              "max": 1283,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 723.57,
+              "auction": {
+                "n": 16,
+                "med": 694
+              },
+              "fixed": {
+                "n": 1,
+                "med": 1252.65
+              },
+              "bestOffer": {
+                "n": 2,
+                "med": 777.82
+              },
+              "lo": 605,
+              "hi": 1252.65,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 100,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 1052.5,
+              "n": 117,
+              "avg": 1057.23,
+              "min": 605,
+              "max": 2080,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 723.57,
               "auction": {
-                "n": 3,
-                "med": 1030
+                "n": 16,
+                "med": 694
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 1252.65
               },
               "bestOffer": {
-                "n": 1,
-                "med": 1195
+                "n": 2,
+                "med": 777.82
               },
-              "lo": 1025,
-              "hi": 1195,
-              "newest": "2026-09-07"
+              "lo": 605,
+              "hi": 1252.65,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 169,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 1052.5,
+              "n": 196,
+              "avg": 1090.45,
+              "min": 144.99,
+              "max": 2125,
+              "nEbay": 19,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 723.57,
               "auction": {
-                "n": 3,
-                "med": 1030
+                "n": 16,
+                "med": 694
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 1,
+                "med": 1252.65
               },
               "bestOffer": {
-                "n": 1,
-                "med": 1195
+                "n": 2,
+                "med": 777.82
               },
-              "lo": 1025,
-              "hi": 1195,
-              "newest": "2026-09-07"
+              "lo": 605,
+              "hi": 1252.65,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec2056132) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec2056132) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -30923,135 +31884,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 94,
-          "soldMedianUSD": 615,
-          "medianBasis": "eBay全込み(n17)",
+          "n": 85,
+          "soldMedianUSD": 498,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月85件中)",
+          "avgUSD3M": 533.01,
           "trend": {
             "m1": {
-              "n": 4,
-              "med": 602.5,
+              "n": 17,
+              "avg": 503.65,
+              "med": 494.36,
+              "sampled": 17,
               "truncated": false
             },
             "m3": {
-              "n": 17,
-              "med": 615,
-              "truncated": false
+              "n": 85,
+              "avg": 533.01,
+              "med": 498,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 4,
-              "med": 602.5,
-              "truncated": false
+              "n": 187,
+              "avg": 587.82,
+              "med": 498,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 4,
-              "med": 602.5,
-              "truncated": false
+              "n": 424,
+              "avg": 584.96,
+              "med": 498,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.86,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 4,
-              "med": 602.5,
-              "lo": 499.9,
-              "hi": 615,
+              "n": 17,
+              "med": 494.36,
+              "avg": 503.65,
+              "lo": 430,
+              "hi": 600.41,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 94,
-              "nEbay": 17,
-              "sampled": 20,
-              "medAll": 615,
-              "auction": {
-                "n": 10,
-                "med": 610
-              },
-              "fixed": {
-                "n": 4,
-                "med": 654.5
-              },
-              "bestOffer": {
-                "n": 3,
-                "med": 615
-              },
-              "lo": 295,
-              "hi": 810,
-              "newest": "2026-09-05"
-            },
-            {
               "months": 1,
-              "n": 29,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 602.5,
+              "n": 17,
+              "avg": 503.65,
+              "min": 430,
+              "max": 600.41,
+              "nEbay": 15,
+              "sampled": 17,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 494.36,
               "auction": {
-                "n": 2,
-                "med": 610
+                "n": 6,
+                "med": 508.5
               },
               "fixed": {
-                "n": 2,
-                "med": 549.95
-              },
-              "bestOffer": {
                 "n": 0,
                 "med": null
               },
-              "lo": 499.9,
-              "hi": 615,
-              "newest": "2026-09-05"
+              "bestOffer": {
+                "n": 9,
+                "med": 490
+              },
+              "lo": 430,
+              "hi": 600.41,
+              "newest": "2026-12-16"
+            },
+            {
+              "months": 3,
+              "n": 85,
+              "avg": 533.01,
+              "min": 416,
+              "max": 890,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 498,
+              "auction": {
+                "n": 8,
+                "med": 516
+              },
+              "fixed": {
+                "n": 1,
+                "med": 655.43
+              },
+              "bestOffer": {
+                "n": 9,
+                "med": 490
+              },
+              "lo": 430,
+              "hi": 655.43,
+              "newest": "2026-12-16"
             },
             {
               "months": 6,
-              "n": 205,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 602.5,
+              "n": 187,
+              "avg": 587.82,
+              "min": 52.99,
+              "max": 1329.71,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 498,
               "auction": {
-                "n": 2,
-                "med": 610
+                "n": 8,
+                "med": 516
               },
               "fixed": {
-                "n": 2,
-                "med": 549.95
+                "n": 1,
+                "med": 655.43
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 9,
+                "med": 490
               },
-              "lo": 499.9,
-              "hi": 615,
-              "newest": "2026-09-05"
+              "lo": 430,
+              "hi": 655.43,
+              "newest": "2026-12-16"
             },
             {
               "months": 12,
-              "n": 475,
-              "nEbay": 4,
-              "sampled": 5,
-              "medAll": 602.5,
+              "n": 424,
+              "avg": 584.96,
+              "min": 52.99,
+              "max": 1329.71,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 498,
               "auction": {
-                "n": 2,
-                "med": 610
+                "n": 8,
+                "med": 516
               },
               "fixed": {
-                "n": 2,
-                "med": 549.95
+                "n": 1,
+                "med": 655.43
               },
               "bestOffer": {
-                "n": 0,
-                "med": null
+                "n": 9,
+                "med": 490
               },
-              "lo": 499.9,
-              "hi": 615,
-              "newest": "2026-09-05"
+              "lo": 430,
+              "hi": 655.43,
+              "newest": "2026-12-16"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec13676714) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec13676714) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -31896,135 +32888,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-09-09",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": 104,
-          "soldMedianUSD": 597.5,
-          "medianBasis": "eBay全込み(n20)",
+          "n": 86,
+          "soldMedianUSD": 500,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月86件中)",
+          "avgUSD3M": 561.91,
           "trend": {
             "m1": {
-              "n": 5,
-              "med": 594,
-              "truncated": false
+              "n": 23,
+              "avg": 531.8,
+              "med": 500,
+              "sampled": 20,
+              "truncated": true
             },
             "m3": {
-              "n": 20,
-              "med": 597.5,
-              "truncated": false
+              "n": 86,
+              "avg": 561.91,
+              "med": 500,
+              "sampled": 20,
+              "truncated": true
             },
             "m6": {
-              "n": 5,
-              "med": 594,
-              "truncated": false
+              "n": 189,
+              "avg": 589.03,
+              "med": 500,
+              "sampled": 20,
+              "truncated": true
             },
             "m12": {
-              "n": 5,
-              "med": 594,
-              "truncated": false
+              "n": 417,
+              "avg": 621.7,
+              "med": 500,
+              "sampled": 20,
+              "truncated": true
             },
-            "ratio": 1,
-            "basis": "1M/12M",
-            "verdict": "横ばい",
+            "stat": "avg",
+            "ratio": 0.86,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
             "spot1M": {
-              "n": 5,
-              "med": 594,
-              "lo": 580,
-              "hi": 755.32,
+              "n": 23,
+              "med": 500,
+              "avg": 531.8,
+              "lo": 435,
+              "hi": 860,
               "reliable": true
             }
           },
           "points": [
             {
-              "months": 3,
-              "n": 104,
-              "nEbay": 20,
-              "sampled": 20,
-              "medAll": 597.5,
-              "auction": {
-                "n": 13,
-                "med": 597
-              },
-              "fixed": {
-                "n": 2,
-                "med": 600
-              },
-              "bestOffer": {
-                "n": 5,
-                "med": 644.99
-              },
-              "lo": 350,
-              "hi": 764.81,
-              "newest": "2026-09-07"
-            },
-            {
               "months": 1,
-              "n": 36,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 594,
+              "n": 23,
+              "avg": 531.8,
+              "min": 435,
+              "max": 860,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 500,
               "auction": {
                 "n": 4,
-                "med": 587
+                "med": 506.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 499.99
               },
               "bestOffer": {
-                "n": 1,
-                "med": 755.32
+                "n": 11,
+                "med": 500
               },
-              "lo": 580,
-              "hi": 755.32,
-              "newest": "2026-09-07"
+              "lo": 435,
+              "hi": 860,
+              "newest": "2026-12-17"
+            },
+            {
+              "months": 3,
+              "n": 86,
+              "avg": 561.91,
+              "min": 220,
+              "max": 860,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 500,
+              "auction": {
+                "n": 4,
+                "med": 506.5
+              },
+              "fixed": {
+                "n": 3,
+                "med": 499.99
+              },
+              "bestOffer": {
+                "n": 11,
+                "med": 500
+              },
+              "lo": 435,
+              "hi": 860,
+              "newest": "2026-12-17"
             },
             {
               "months": 6,
-              "n": 217,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 594,
+              "n": 189,
+              "avg": 589.03,
+              "min": 220,
+              "max": 860,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 500,
               "auction": {
                 "n": 4,
-                "med": 587
+                "med": 506.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 499.99
               },
               "bestOffer": {
-                "n": 1,
-                "med": 755.32
+                "n": 11,
+                "med": 500
               },
-              "lo": 580,
-              "hi": 755.32,
-              "newest": "2026-09-07"
+              "lo": 435,
+              "hi": 860,
+              "newest": "2026-12-17"
             },
             {
               "months": 12,
-              "n": 452,
-              "nEbay": 5,
-              "sampled": 5,
-              "medAll": 594,
+              "n": 417,
+              "avg": 621.7,
+              "min": 220,
+              "max": 9999,
+              "nEbay": 18,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 500,
               "auction": {
                 "n": 4,
-                "med": 587
+                "med": 506.5
               },
               "fixed": {
-                "n": 0,
-                "med": null
+                "n": 3,
+                "med": 499.99
               },
               "bestOffer": {
-                "n": 1,
-                "med": 755.32
+                "n": 11,
+                "med": 500
               },
-              "lo": 580,
-              "hi": 755.32,
-              "newest": "2026-09-07"
+              "lo": 435,
+              "hi": 860,
+              "newest": "2026-12-17"
             }
           ],
-          "src": "PSA getSalesBySpecId(spec13676896) grade10・timeRange 1/3/6/12ヶ月・n=PSA totalCount・主値=eBay全saleType込み中央値(3ヶ月)・saleType別に割るとnが痩せAuctionは高値/Fixedは安値に偏るため内訳は保存のみ・trendはn≥3の期間だけで判定・USD保存(円換算は表示時)"
+          "src": "PSA getPriceSummary(spec13676896) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         },
         "buyback": {
           "shop": "トレカバンク",
@@ -36487,14 +37510,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-10-25",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": null,
-          "soldMedianUSD": 472,
-          "medianBasis": "eBay全込み(n4・先頭5件)",
-          "newest": "2026-10-23",
-          "src": "PSA getSalesBySpecId(spec2690582) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
+          "n": 39,
+          "soldMedianUSD": 491.48,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月39件中)",
+          "avgUSD3M": 478.48,
+          "trend": {
+            "m1": {
+              "n": 7,
+              "avg": 436.07,
+              "med": 427.76,
+              "sampled": 7,
+              "truncated": false
+            },
+            "m3": {
+              "n": 39,
+              "avg": 478.48,
+              "med": 491.48,
+              "sampled": 20,
+              "truncated": true
+            },
+            "m6": {
+              "n": 74,
+              "avg": 519.28,
+              "med": 491.48,
+              "sampled": 20,
+              "truncated": true
+            },
+            "m12": {
+              "n": 151,
+              "avg": 484.07,
+              "med": 491.48,
+              "sampled": 20,
+              "truncated": true
+            },
+            "stat": "avg",
+            "ratio": 0.9,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "下落",
+            "spot1M": {
+              "n": 7,
+              "med": 427.76,
+              "avg": 436.07,
+              "lo": 399,
+              "hi": 482.96,
+              "reliable": true
+            }
+          },
+          "points": [
+            {
+              "months": 1,
+              "n": 7,
+              "avg": 436.07,
+              "min": 399,
+              "max": 482.96,
+              "nEbay": 6,
+              "sampled": 7,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 427.76,
+              "auction": {
+                "n": 2,
+                "med": 451.98
+              },
+              "fixed": {
+                "n": 0,
+                "med": null
+              },
+              "bestOffer": {
+                "n": 4,
+                "med": 424.76
+              },
+              "lo": 399,
+              "hi": 482.96,
+              "newest": "2026-12-14"
+            },
+            {
+              "months": 3,
+              "n": 39,
+              "avg": 478.48,
+              "min": 384.09,
+              "max": 659.25,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 491.48,
+              "auction": {
+                "n": 7,
+                "med": 482.96
+              },
+              "fixed": {
+                "n": 3,
+                "med": 600
+              },
+              "bestOffer": {
+                "n": 6,
+                "med": 457.25
+              },
+              "lo": 384.09,
+              "hi": 659.25,
+              "newest": "2026-12-14"
+            },
+            {
+              "months": 6,
+              "n": 74,
+              "avg": 519.28,
+              "min": 297.59,
+              "max": 1050,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 491.48,
+              "auction": {
+                "n": 7,
+                "med": 482.96
+              },
+              "fixed": {
+                "n": 3,
+                "med": 600
+              },
+              "bestOffer": {
+                "n": 6,
+                "med": 457.25
+              },
+              "lo": 384.09,
+              "hi": 659.25,
+              "newest": "2026-12-14"
+            },
+            {
+              "months": 12,
+              "n": 151,
+              "avg": 484.07,
+              "min": 255,
+              "max": 1050,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 491.48,
+              "auction": {
+                "n": 7,
+                "med": 482.96
+              },
+              "fixed": {
+                "n": 3,
+                "med": 600
+              },
+              "bestOffer": {
+                "n": 6,
+                "med": 457.25
+              },
+              "lo": 384.09,
+              "hi": 659.25,
+              "newest": "2026-12-14"
+            }
+          ],
+          "src": "PSA getPriceSummary(spec2690582) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     },
@@ -36714,14 +37889,166 @@ const TRECA_DATA = {
       ],
       "signals": {
         "ebay": {
-          "asOf": "2026-10-25",
+          "asOf": "2026-12-25",
           "grade": 10,
           "currency": "USD",
-          "n": null,
-          "soldMedianUSD": 768.59,
-          "medianBasis": "eBay全込み(n4・先頭5件)",
-          "newest": "2026-10-19",
-          "src": "PSA getSalesBySpecId(spec2027880) grade10・3ヶ月・先頭1ページ(5件)。応答にtotalCountが無く期間内の総件数は未取得（n=null）・USD保存・2026-10-25取得"
+          "n": 22,
+          "soldMedianUSD": 758.77,
+          "medianBasis": "eBay全込み・直近20件の中央値(3ヶ月22件中)",
+          "avgUSD3M": 758.71,
+          "trend": {
+            "m1": {
+              "n": 4,
+              "avg": 691.5,
+              "med": 750,
+              "sampled": 4,
+              "truncated": false
+            },
+            "m3": {
+              "n": 22,
+              "avg": 758.71,
+              "med": 758.77,
+              "sampled": 20,
+              "truncated": true
+            },
+            "m6": {
+              "n": 54,
+              "avg": 870.56,
+              "med": 758.77,
+              "sampled": 20,
+              "truncated": true
+            },
+            "m12": {
+              "n": 112,
+              "avg": 745.65,
+              "med": 758.77,
+              "sampled": 20,
+              "truncated": true
+            },
+            "stat": "avg",
+            "ratio": 0.93,
+            "basis": "1M/12M・PSA全件平均",
+            "verdict": "横ばい",
+            "spot1M": {
+              "n": 4,
+              "med": 750,
+              "avg": 691.5,
+              "lo": 550,
+              "hi": 950,
+              "reliable": true
+            }
+          },
+          "points": [
+            {
+              "months": 1,
+              "n": 4,
+              "avg": 691.5,
+              "min": 550,
+              "max": 950,
+              "nEbay": 2,
+              "sampled": 4,
+              "complete": true,
+              "sampleErr": null,
+              "medAll": 750,
+              "auction": {
+                "n": 1,
+                "med": 550
+              },
+              "fixed": {
+                "n": 0,
+                "med": null
+              },
+              "bestOffer": {
+                "n": 1,
+                "med": 950
+              },
+              "lo": 550,
+              "hi": 950,
+              "newest": "2026-12-11"
+            },
+            {
+              "months": 3,
+              "n": 22,
+              "avg": 758.71,
+              "min": 528,
+              "max": 1000,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 758.77,
+              "auction": {
+                "n": 8,
+                "med": 699
+              },
+              "fixed": {
+                "n": 1,
+                "med": 837.17
+              },
+              "bestOffer": {
+                "n": 7,
+                "med": 899
+              },
+              "lo": 550,
+              "hi": 1000,
+              "newest": "2026-12-11"
+            },
+            {
+              "months": 6,
+              "n": 54,
+              "avg": 870.56,
+              "min": 528,
+              "max": 1299.95,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 758.77,
+              "auction": {
+                "n": 8,
+                "med": 699
+              },
+              "fixed": {
+                "n": 1,
+                "med": 837.17
+              },
+              "bestOffer": {
+                "n": 7,
+                "med": 899
+              },
+              "lo": 550,
+              "hi": 1000,
+              "newest": "2026-12-11"
+            },
+            {
+              "months": 12,
+              "n": 112,
+              "avg": 745.65,
+              "min": 219.5,
+              "max": 1299.95,
+              "nEbay": 16,
+              "sampled": 20,
+              "complete": false,
+              "sampleErr": null,
+              "medAll": 758.77,
+              "auction": {
+                "n": 8,
+                "med": 699
+              },
+              "fixed": {
+                "n": 1,
+                "med": 837.17
+              },
+              "bestOffer": {
+                "n": 7,
+                "med": 899
+              },
+              "lo": 550,
+              "hi": 1000,
+              "newest": "2026-12-11"
+            }
+          ],
+          "src": "PSA getPriceSummary(spec2027880) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
       }
     }

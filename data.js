@@ -4,8 +4,8 @@
 // signals: 出口需要シグナル（buyback=ショップ買取床{店舗名・買取価格}/ebay=海外sold/oripa=オリパ採用）。価格の正本はsnapshots(スニダン約定)で不変。
 const TRECA_DATA = {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-31T16:57:40.641+09:00",
-  "updatedBy": "psa_refresh 2026-12-31: rate10 0枚更新・eBay実売 2枚(USD/期間別件数と平均/中央値).",
+  "updatedAt": "2026-12-31T17:17:44.796+09:00",
+  "updatedBy": "選定基準v2 2026-12-31: 86枚追加・46→132枚・鑑定で伸ばす28枚",
   "games": [
     {
       "id": "onepiece",
@@ -10197,6 +10197,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥6,641。素体が下がるかPSA10が上がれば基準に届く"
       }
     },
     {
@@ -10982,6 +10987,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥69,000で買って鑑定 → 見込み+¥13,487（売値が15%下がっても+¥424・PSA10率が10pt低くても+¥8,089）。PSA10は30日で127件"
       }
     },
     {
@@ -22554,6 +22564,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥34,000で買って鑑定 → 見込み+¥16,318（売値が15%下がっても+¥8,714・PSA10率が10pt低くても+¥8,572）。PSA10は30日で84件"
       }
     },
     {
@@ -23324,6 +23339,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥7,614。素体が下がるかPSA10が上がれば基準に届く"
       }
     },
     {
@@ -24094,6 +24114,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥29,999で買って鑑定 → 見込み+¥20,888（売値が15%下がっても+¥13,345・PSA10率が10pt低くても+¥12,019）。PSA10は30日で55件"
       }
     },
     {
@@ -24110,7 +24135,7 @@ const TRECA_DATA = {
         "psaPop": "https://www.psacard.com/spec/psa/2056132"
       },
       "watch": true,
-      "invest": true,
+      "invest": false,
       "gradingCostDefault": 12770,
       "snapshots": [
         {
@@ -25634,6 +25659,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥9,680。素体が下がるかPSA10が上がれば基準に届く"
       }
     },
     {
@@ -25650,7 +25680,7 @@ const TRECA_DATA = {
         "psaPop": "https://www.psacard.com/spec/psa/13676896"
       },
       "watch": true,
-      "invest": true,
+      "invest": false,
       "gradingCostDefault": 12770,
       "snapshots": [
         {
@@ -26404,6 +26434,11 @@ const TRECA_DATA = {
           "verify": false,
           "src": "トレカバンク買取シート(Sheets:ポケカ買取価格表一覧)・マッピング正本torekabank_mapping.json／2026-12-31取得"
         }
+      },
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥12,185。素体が下がるかPSA10が上がれば基準に届く"
       }
     },
     {
@@ -28896,7 +28931,12 @@ const TRECA_DATA = {
           "askA": 14441,
           "askAn": 36
         }
-      ]
+      ],
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      }
     },
     {
       "id": "pk-m6a-127-pikachu-ex-sar-night",
@@ -31368,7 +31408,7 @@ const TRECA_DATA = {
         "psaPop": "https://www.psacard.com/spec/psa/2690582"
       },
       "watch": true,
-      "invest": false,
+      "invest": true,
       "gradingCostDefault": 12770,
       "snapshots": [
         {
@@ -31821,6 +31861,11 @@ const TRECA_DATA = {
           ],
           "src": "PSA getPriceSummary(spec2690582) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
+      },
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥42,000で買って鑑定 → 見込み+¥8,661（売値が15%下がっても+¥506・PSA10率が10pt低くても+¥2,849）。PSA10は30日で33件"
       }
     },
     {
@@ -32306,7 +32351,7 @@ const TRECA_DATA = {
         "psaPop": "https://www.psacard.com/spec/psa/5257669"
       },
       "watch": true,
-      "invest": false,
+      "invest": true,
       "gradingCostDefault": 12770,
       "snapshots": [
         {
@@ -32491,6 +32536,11 @@ const TRECA_DATA = {
           ],
           "src": "PSA getPriceSummary(spec5257669) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
+      },
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥34,000で買って鑑定 → 見込み+¥11,742（売値が15%下がっても+¥3,464・PSA10率が10pt低くても+¥8,399）。PSA10は30日で97件"
       }
     },
     {
@@ -32692,7 +32742,3624 @@ const TRECA_DATA = {
           ],
           "src": "PSA getPriceSummary(spec2683012) grade10・timeRange 1/3/6/12ヶ月の件数と全件平均 ＋ getSalesBySpecId 新しい順最大20件の中央値(期間ごとに日付で切り分け)・主値=eBay全saleType込み中央値(3ヶ月)・trendは期間ごとの全件平均をn≥3の期間だけで比較・USD保存(円換算は表示時)"
         }
+      },
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "基準は通過（見込み+¥14,012）。同じキャラの枚数上限で次点"
       }
+    },
+    {
+      "id": "pk-sm10b-062-104603",
+      "game": "pokemon",
+      "name": "ムサシとコジロウ SR [SM10b 062/054]",
+      "number": "SM10b 062/054",
+      "variant": "強化拡張パック「スカイレジェンド」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/f5a19673-a8aa-4504-aa99-d3ca223e3dc7.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/104603",
+        "psaPop": "https://www.psacard.com/spec/psa/2768272"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥24,800で買って鑑定 → 見込み+¥27,731（売値が15%下がっても+¥19,209・PSA10率が10pt低くても+¥20,942）。PSA10は30日で46件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 100000,
+          "p9": 27000,
+          "rawA": 21800,
+          "rawB": 16900,
+          "pop10": 3674,
+          "popTotal": 5852,
+          "rate10": 62.78,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/104603)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2768272)",
+          "stale": false,
+          "alert": null,
+          "p10n": 229,
+          "rawAn": 9,
+          "askA": 24800,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-sm12a-186-93092",
+      "game": "pokemon",
+      "name": "トゲピー&ピィ&ププリンGX SR: SA [SM12a 186/173]",
+      "number": "SM12a 186/173",
+      "variant": "ハイクラスパック「TAG TEAM GX タッグオールスターズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/0cf790c0-7ae9-4699-bc6b-12c581595fd5.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93092",
+        "psaPop": "https://www.psacard.com/spec/psa/2855683"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥57,000で買って鑑定 → 見込み+¥26,361（売値が15%下がっても+¥13,514・PSA10率が10pt低くても+¥19,076）。PSA10は30日で26件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 140000,
+          "p9": 55000,
+          "rawA": 70000,
+          "rawB": 52500,
+          "pop10": 3624,
+          "popTotal": 4844,
+          "rate10": 74.81,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93092)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2855683)",
+          "stale": false,
+          "alert": null,
+          "p10n": 258,
+          "rawAn": 4,
+          "askA": 57000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-s8a-p-007-93015",
+      "game": "pokemon",
+      "name": "_のピカチュウ: プロモ (お誕生日ピカチュウ) [S8a-P 007/025]",
+      "number": "S8a-P 007/025",
+      "variant": "プロモカードパック 25th ANNIVERSARY edition",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/5b72a6ca-4192-48ad-a015-0effa4a570bb.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93015",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥35,000で買って鑑定 → 見込み+¥17,649（売値が15%下がっても+¥8,422・PSA10率が10pt低くても+¥13,040）。PSA10は30日で194件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 84999,
+          "p9": 30999,
+          "rawA": 34000,
+          "rawB": 25389,
+          "pop10": null,
+          "popTotal": 31748,
+          "rate10": 84.96,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93015)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 216,
+          "rawAn": 7,
+          "askA": 35000,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-sm9b-061-91288",
+      "game": "pokemon",
+      "name": "ブルーの探索 SR [SM9b 061/054]",
+      "number": "SM9b 061/054",
+      "variant": "強化拡張パック「フルメタルウォール」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/439e901c-07db-4cbd-b820-899b8b817c14.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91288",
+        "psaPop": "https://www.psacard.com/spec/psa/2718634"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥19,000で買って鑑定 → 見込み+¥11,599（売値が15%下がっても+¥6,052・PSA10率が10pt低くても+¥6,636）。PSA10は30日で30件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 75000,
+          "p9": 17000,
+          "rawA": 16999,
+          "rawB": 15000,
+          "pop10": 3396,
+          "popTotal": 5938,
+          "rate10": 57.19,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91288)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2718634)",
+          "stale": false,
+          "alert": null,
+          "p10n": 255,
+          "rawAn": 6,
+          "askA": 19000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-s5i-077-91189",
+      "game": "pokemon",
+      "name": "バンギラスV SR: SA [S5I 077/070]",
+      "number": "S5I 077/070",
+      "variant": "拡張パック「一撃マスター」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/201192bf-fc3b-4e28-900a-5b69920f1e1a.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91189",
+        "psaPop": "https://www.psacard.com/spec/psa/4325522"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥49,980で買って鑑定 → 見込み+¥23,436（売値が15%下がっても+¥11,226・PSA10率が10pt低くても+¥16,106）。PSA10は30日で17件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 125000,
+          "p9": 37000,
+          "rawA": 43980,
+          "rawB": 28500,
+          "pop10": 2606,
+          "popTotal": 3187,
+          "rate10": 81.77,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91189)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec4325522)",
+          "stale": false,
+          "alert": null,
+          "p10n": 256,
+          "rawAn": 7,
+          "askA": 49980,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-sm12a-175-396155",
+      "game": "pokemon",
+      "name": "デデンネGX SR [SM12a 175/173]",
+      "number": "SM12a 175/173",
+      "variant": "ハイクラスパック「TAG TEAM GX タッグオールスターズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/7a2cc73f-2b01-4c70-9031-56f7539982b8.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/396155",
+        "psaPop": "https://www.psacard.com/spec/psa/2855765"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥20,000で買って鑑定 → 見込み+¥10,739（売値が15%下がっても+¥4,874・PSA10率が10pt低くても+¥6,897）。PSA10は30日で28件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 64800,
+          "p9": 18000,
+          "rawA": 24999,
+          "rawB": 13000,
+          "pop10": 4044,
+          "popTotal": 5607,
+          "rate10": 72.12,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/396155)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2855765)",
+          "stale": false,
+          "alert": null,
+          "p10n": 211,
+          "rawAn": 20,
+          "askA": 20000,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "pk-s-p-140-91114",
+      "game": "pokemon",
+      "name": "マリィ(マリィの練習): プロモ [S-P 140]",
+      "number": "S-P 140",
+      "variant": "プロモーションカード「S-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/83b10052-523a-4afa-a34d-259ca2486fc9.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91114",
+        "psaPop": "https://www.psacard.com/spec/psa/4188257"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥13,000で買って鑑定 → 見込み+¥8,132（売値が15%下がっても+¥3,390・PSA10率が10pt低くても+¥3,663）。PSA10は30日で40件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 80000,
+          "p9": 9500,
+          "rawA": 15500,
+          "rawB": 6500,
+          "pop10": 3019,
+          "popTotal": 4847,
+          "rate10": 62.29,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91114)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec4188257)",
+          "stale": false,
+          "alert": null,
+          "p10n": 204,
+          "rawAn": 26,
+          "askA": 13000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sm12a-190-93089",
+      "game": "pokemon",
+      "name": "エリカのおもてなし SR [SM12a 190/173]",
+      "number": "SM12a 190/173",
+      "variant": "ハイクラスパック「TAG TEAM GX タッグオールスターズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/842cadaf-e56a-4c53-b053-2cef917f7a8f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93089",
+        "psaPop": "https://www.psacard.com/spec/psa/2855595"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥70,000で買って鑑定 → 見込み+¥25,026（売値が15%下がっても+¥13,057・PSA10率が10pt低くても+¥13,170）。PSA10は30日で37件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 189500,
+          "p9": 65000,
+          "rawA": 80000,
+          "rawB": 58888,
+          "pop10": 4343,
+          "popTotal": 9310,
+          "rate10": 46.65,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93089)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2855595)",
+          "stale": false,
+          "alert": null,
+          "p10n": 233,
+          "rawAn": 10,
+          "askA": 70000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-svg-051-151714",
+      "game": "pokemon",
+      "name": "ヒトカゲ :フルイラスト [SVG 051/049]",
+      "number": "SVG 051/049",
+      "variant": "スペシャルデッキセットex「フシギバナ・リザードン・カメックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/bfb2399a-cd69-4acf-abe6-e0375502d654.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/151714",
+        "psaPop": "https://www.psacard.com/spec/psa/9958871"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥10,000で買って鑑定 → 見込み+¥6,796（売値が15%下がっても+¥2,628・PSA10率が10pt低くても+¥4,633）。PSA10は30日で37件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 37700,
+          "p9": 11750,
+          "rawA": 13000,
+          "rawB": 10000,
+          "pop10": 12596,
+          "popTotal": 14924,
+          "rate10": 84.4,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/151714)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec9958871)",
+          "stale": false,
+          "alert": null,
+          "p10n": 216,
+          "rawAn": 20,
+          "askA": 10000,
+          "askAn": 9
+        }
+      ]
+    },
+    {
+      "id": "pk-323-s-p-104514",
+      "game": "pokemon",
+      "name": "ピカチュウ: プロモ [323 S-P]",
+      "number": "323 S-P",
+      "variant": "プロモーションカード「プレシャス コレクターボックス ソード&シールド」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/e317769d-2fb9-4adb-813b-ddfbcaaa2e0f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/104514",
+        "psaPop": "https://www.psacard.com/spec/psa/7855462"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥51,000で買って鑑定 → 見込み+¥18,653（売値が15%下がっても+¥6,834・PSA10率が10pt低くても+¥13,089）。PSA10は30日で142件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 111000,
+          "p9": 38500,
+          "rawA": 45000,
+          "rawB": null,
+          "pop10": 16433,
+          "popTotal": 18497,
+          "rate10": 88.84,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/104514)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec7855462)",
+          "stale": false,
+          "alert": null,
+          "p10n": 230,
+          "rawAn": 16,
+          "askA": 51000,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "pk-sv2a-094-128212",
+      "game": "pokemon",
+      "name": "ゲンガー R: マスターボールミラー [SV2a 094/165]",
+      "number": "SV2a 094/165",
+      "variant": "強化拡張パック「ポケモンカード151」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/6acd1029-7b00-4d92-aad1-f823c7982cd5.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/128212",
+        "psaPop": "https://www.psacard.com/spec/psa/8972196"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥87,000で買って鑑定 → 見込み+¥29,009（売値が15%下がっても+¥11,699・PSA10率が10pt低くても+¥23,063）。PSA10は30日で18件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 168000,
+          "p9": 91000,
+          "rawA": 112000,
+          "rawB": 75000,
+          "pop10": 6774,
+          "popTotal": 8155,
+          "rate10": 83.07,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/128212)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec8972196)",
+          "stale": false,
+          "alert": null,
+          "p10n": 225,
+          "rawAn": 15,
+          "askA": 87000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-s8a-030-91161",
+      "game": "pokemon",
+      "name": "ミュウ ふしぎなしっぽ UR [S8a 030/028]",
+      "number": "S8a 030/028",
+      "variant": "拡張パック「25th ANNIVERSARY COLLECTION」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/59ab8332-57f2-42cc-92dc-bfc09ca223b0.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91161",
+        "psaPop": "https://www.psacard.com/spec/psa/5995382"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥21,000で買って鑑定 → 見込み+¥9,555（売値が15%下がっても+¥3,603・PSA10率が10pt低くても+¥5,849）。PSA10は30日で108件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 67500,
+          "p9": 16800,
+          "rawA": 27500,
+          "rawB": 13000,
+          "pop10": 10048,
+          "popTotal": 13279,
+          "rate10": 75.66,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91161)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5995382)",
+          "stale": false,
+          "alert": null,
+          "p10n": 209,
+          "rawAn": 7,
+          "askA": 21000,
+          "askAn": 15
+        }
+      ]
+    },
+    {
+      "id": "pk-s8b-232-96726",
+      "game": "pokemon",
+      "name": "ニンフィアVMAX CSR [S8b 232/184]",
+      "number": "S8b 232/184",
+      "variant": "ハイクラスパック「VMAXクライマックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/7bf5877b-a5ea-4bda-baa3-976b28e30bd4.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/96726",
+        "psaPop": "https://www.psacard.com/spec/psa/6192203"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥8,999で買って鑑定 → 見込み+¥6,011（売値が15%下がっても+¥1,967・PSA10率が10pt低くても+¥3,698）。PSA10は30日で80件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 40500,
+          "p9": 8500,
+          "rawA": 9200,
+          "rawB": 5500,
+          "pop10": 7125,
+          "popTotal": 8036,
+          "rate10": 88.66,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/96726)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6192203)",
+          "stale": false,
+          "alert": null,
+          "p10n": 258,
+          "rawAn": 3,
+          "askA": 8999,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-mc-764-737036",
+      "game": "pokemon",
+      "name": "ピカチュウex SAR仕様 [MC 764/742]",
+      "number": "MC 764/742",
+      "variant": "スタートデッキ100「バトルコレクション」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/34801fd9-41b6-4487-b456-792b1e0da6f8.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/737036",
+        "psaPop": "https://www.psacard.com/spec/psa/15051743"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥92,000で買って鑑定 → 見込み+¥27,275（売値が15%下がっても+¥9,163・PSA10率が10pt低くても+¥18,914）。PSA10は30日で130件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 178000,
+          "p9": 69999,
+          "rawA": 93800,
+          "rawB": 75000,
+          "pop10": 12096,
+          "popTotal": 14723,
+          "rate10": 82.16,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/737036)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec15051743)",
+          "stale": false,
+          "alert": null,
+          "p10n": 130,
+          "rawAn": 70,
+          "askA": 92000,
+          "askAn": 9
+        }
+      ]
+    },
+    {
+      "id": "pk-sv4a-349-162095",
+      "game": "pokemon",
+      "name": "リザードンex SAR [SV4a 349/190]",
+      "number": "SV4a 349/190",
+      "variant": "ハイクラスパック「シャイニートレジャーex」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/04d68075-dbab-4aec-a2ee-481cfe85d342.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/162095",
+        "psaPop": "https://www.psacard.com/spec/psa/10041066"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥31,000で買って鑑定 → 見込み+¥11,481（売値が15%下がっても+¥3,605・PSA10率が10pt低くても+¥7,979）。PSA10は30日で150件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 69975,
+          "p9": 25800,
+          "rawA": 31000,
+          "rawB": 26000,
+          "pop10": 26417,
+          "popTotal": 29823,
+          "rate10": 88.58,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/162095)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec10041066)",
+          "stale": false,
+          "alert": null,
+          "p10n": 227,
+          "rawAn": 18,
+          "askA": 31000,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-sv2a-201-128117",
+      "game": "pokemon",
+      "name": "リザードンex SAR [SV2a 201/165]",
+      "number": "SV2a 201/165",
+      "variant": "強化拡張パック「ポケモンカード151」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/81148632-366d-4d97-9f65-cdc7f856bce5.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/128117",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥50,000で買って鑑定 → 見込み+¥16,152（売値が15%下がっても+¥5,261・PSA10率が10pt低くても+¥11,645）。PSA10は30日で142件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 109000,
+          "p9": 42000,
+          "rawA": 63000,
+          "rawB": 43000,
+          "pop10": null,
+          "popTotal": 43848,
+          "rate10": 84.45,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/128117)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 197,
+          "rawAn": 23,
+          "askA": 50000,
+          "askAn": 9
+        }
+      ]
+    },
+    {
+      "id": "pk-sm9-102-149334",
+      "game": "pokemon",
+      "name": "ゲンガー＆ミミッキュGX SR [SM9 102/095]",
+      "number": "SM9 102/095",
+      "variant": "拡張パック「タッグボルト」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/77273fa9-7ad8-4928-ba23-987e72a2d426.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/149334",
+        "psaPop": "https://www.psacard.com/spec/psa/2691586"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥35,500で買って鑑定 → 見込み+¥12,745（売値が15%下がっても+¥5,373・PSA10率が10pt低くても+¥6,439）。PSA10は30日で24件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 99000,
+          "p9": 29999,
+          "rawA": 43333,
+          "rawB": 25000,
+          "pop10": 1842,
+          "popTotal": 3348,
+          "rate10": 55.02,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/149334)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2691586)",
+          "stale": false,
+          "alert": null,
+          "p10n": 206,
+          "rawAn": 17,
+          "askA": 35500,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-s4a-307-91192",
+      "game": "pokemon",
+      "name": "リザードンV SSR [S4a 307/190]",
+      "number": "S4a 307/190",
+      "variant": "ハイクラスパック「シャイニースターV」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/fe96c35a-c60a-4a34-b0c5-437f9a377f97.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91192",
+        "psaPop": "https://www.psacard.com/spec/psa/4039722"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥12,480で買って鑑定 → 見込み+¥5,817（売値が15%下がっても+¥1,392・PSA10率が10pt低くても+¥3,449）。PSA10は30日で122件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 47000,
+          "p9": 12500,
+          "rawA": 12500,
+          "rawB": null,
+          "pop10": 19957,
+          "popTotal": 23299,
+          "rate10": 85.66,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91192)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec4039722)",
+          "stale": false,
+          "alert": null,
+          "p10n": 249,
+          "rawAn": 6,
+          "askA": 12480,
+          "askAn": 9
+        }
+      ]
+    },
+    {
+      "id": "pk-sm8b-219-91294",
+      "game": "pokemon",
+      "name": "ミュウツーGX SSR [SM8b 219/150]",
+      "number": "SM8b 219/150",
+      "variant": "ハイクラスパック「GXウルトラシャイニー」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/80b6fc51-254b-430c-871a-eba2a4bae079.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91294",
+        "psaPop": "https://www.psacard.com/spec/psa/2684575"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥30,000で買って鑑定 → 見込み+¥10,040（売値が15%下がっても+¥3,110・PSA10率が10pt低くても+¥4,248）。PSA10は30日で75件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 80000,
+          "p9": 20000,
+          "rawA": 30000,
+          "rawB": 15000,
+          "pop10": 2305,
+          "popTotal": 3747,
+          "rate10": 61.5,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91294)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2684575)",
+          "stale": false,
+          "alert": null,
+          "p10n": 216,
+          "rawAn": 12,
+          "askA": 30000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sm4a-055-91330",
+      "game": "pokemon",
+      "name": "ルザミーネ SR [SM4A 055/050]",
+      "number": "SM4A 055/050",
+      "variant": "拡張パック「超次元の暴獣」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/72d88b0c-daca-4d7d-90a2-b01287065796.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91330",
+        "psaPop": "https://www.psacard.com/spec/psa/2484128"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "数字の上では見込み+¥30,223（出品¥100,000）だが、素体の売買が9月の1件（¥175,000）しかなく、仕入れ値を確かめられない"
+      },
+      "gradingCostDefault": 30770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 252000,
+          "p9": 89000,
+          "rawA": 175000,
+          "rawB": null,
+          "pop10": 1666,
+          "popTotal": 2942,
+          "rate10": 56.63,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91330)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2484128)",
+          "stale": false,
+          "alert": null,
+          "p10n": 254,
+          "rawAn": 1,
+          "askA": 100000,
+          "askAn": 4
+        }
+      ]
+    },
+    {
+      "id": "pk-s8a-p-001-91156",
+      "game": "pokemon",
+      "name": "リザードン: プロモ [S8a-P 001/025]",
+      "number": "S8a-P 001/025",
+      "variant": "プロモカードパック 25th ANNIVERSARY edition",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/dc842252-1bf9-4aa5-8835-93c8dd88ee9f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91156",
+        "psaPop": "https://www.psacard.com/spec/psa/5955504"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "基準は通過（見込み+¥13,540）。同じキャラの枚数上限で次点"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 100000,
+          "p9": 39800,
+          "rawA": 49999,
+          "rawB": 42000,
+          "pop10": 35636,
+          "popTotal": 39371,
+          "rate10": 90.51,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91156)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5955504)",
+          "stale": false,
+          "alert": null,
+          "p10n": 226,
+          "rawAn": 6,
+          "askA": 49800,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "pk-s12-110-100567",
+      "game": "pokemon",
+      "name": "ルギアV SR:SA [s12 110/098]",
+      "number": "s12 110/098",
+      "variant": "拡張パック「パラダイムトリガー」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/257e29df-4ce8-471a-98ff-4b5440f25a3b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/100567",
+        "psaPop": "https://www.psacard.com/spec/psa/7635753"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥104,400で買って鑑定 → 見込み+¥22,854（売値が15%下がっても+¥3,951・PSA10率が10pt低くても+¥15,288）。PSA10は30日で92件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 174999,
+          "p9": 80000,
+          "rawA": 118000,
+          "rawB": 75000,
+          "pop10": 14735,
+          "popTotal": 17990,
+          "rate10": 81.91,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/100567)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec7635753)",
+          "stale": false,
+          "alert": null,
+          "p10n": 217,
+          "rawAn": 4,
+          "askA": 104400,
+          "askAn": 4
+        }
+      ]
+    },
+    {
+      "id": "pk-s4-104-101654",
+      "game": "pokemon",
+      "name": "ピカチュウV SR [S4 104/100]",
+      "number": "S4 104/100",
+      "variant": "拡張パック「仰天のボルテッカー」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/7f1bc487-5f58-4bb2-a98b-2dff7b8d4691.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/101654",
+        "psaPop": "https://www.psacard.com/spec/psa/3827809"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "基準は通過（見込み+¥7,332）。同じキャラの枚数上限で次点"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 60000,
+          "p9": 12990,
+          "rawA": 28000,
+          "rawB": 12000,
+          "pop10": 4683,
+          "popTotal": 5550,
+          "rate10": 84.36,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/101654)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec3827809)",
+          "stale": false,
+          "alert": null,
+          "p10n": 252,
+          "rawAn": 13,
+          "askA": 24000,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "pk-s-p-069-91128",
+      "game": "pokemon",
+      "name": "ポケモンセンターのお姉さん: プロモ [S-P 069]",
+      "number": "S-P 069",
+      "variant": "プロモーションカード「S-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/ae4cf98f-b4d1-4c75-bef8-0ed7ec712a16.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91128",
+        "psaPop": "https://www.psacard.com/spec/psa/3487750"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥24,000で買って鑑定 → 見込み+¥7,526（売値が15%下がっても+¥1,352・PSA10率が10pt低くても+¥4,004）。PSA10は30日で47件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 65000,
+          "p9": 18900,
+          "rawA": 20000,
+          "rawB": 13000,
+          "pop10": 3856,
+          "popTotal": 4816,
+          "rate10": 80.07,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91128)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec3487750)",
+          "stale": false,
+          "alert": null,
+          "p10n": 262,
+          "rawAn": 1,
+          "askA": 24000,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "pk-sv3-134-132279",
+      "game": "pokemon",
+      "name": "リザードンex SAR [SV3 134/108]",
+      "number": "SV3 134/108",
+      "variant": "拡張パック「黒炎の支配者」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/977e1929-8ed0-4ddb-8f7d-5c2b5d1ceb4e.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/132279",
+        "psaPop": "https://www.psacard.com/spec/psa/9209729"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "基準は通過（見込み+¥9,395）。同じキャラの枚数上限で次点"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 74000,
+          "p9": 27000,
+          "rawA": 39800,
+          "rawB": 27000,
+          "pop10": 21528,
+          "popTotal": 24585,
+          "rate10": 87.57,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/132279)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec9209729)",
+          "stale": false,
+          "alert": null,
+          "p10n": 207,
+          "rawAn": 20,
+          "askA": 35555,
+          "askAn": 10
+        }
+      ]
+    },
+    {
+      "id": "pk-m2-110-704401",
+      "game": "pokemon",
+      "name": "メガリザードンXex SAR [M2 110/080]",
+      "number": "M2 110/080",
+      "variant": "拡張パック「インフェルノX」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/13eca26e-6c94-43d7-be39-b9e2e083192e.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/704401",
+        "psaPop": "https://www.psacard.com/spec/psa/14582796"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "基準は通過（見込み+¥14,590）。同じキャラの枚数上限で次点"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 115900,
+          "p9": 62000,
+          "rawA": 75000,
+          "rawB": 62999,
+          "pop10": 61726,
+          "popTotal": 71244,
+          "rate10": 86.64,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/704401)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec14582796)",
+          "stale": false,
+          "alert": null,
+          "p10n": 171,
+          "rawAn": 26,
+          "askA": 69999,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-089-93023",
+      "game": "pokemon",
+      "name": "リーフィアVMAX HR: SA [S6a 089/069]",
+      "number": "S6a 089/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/4dd147bd-9425-4662-b2f6-eff9f6804614.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93023",
+        "psaPop": "https://www.psacard.com/spec/psa/5192213"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥68,000で買って鑑定 → 見込み+¥13,767（売値が15%下がっても+¥208・PSA10率が10pt低くても+¥8,319）。PSA10は30日で53件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 118000,
+          "p9": 49800,
+          "rawA": 75000,
+          "rawB": 50000,
+          "pop10": 6345,
+          "popTotal": 6988,
+          "rate10": 90.8,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93023)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192213)",
+          "stale": false,
+          "alert": null,
+          "p10n": 267,
+          "rawAn": 3,
+          "askA": 68000,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-sv10-125-568902",
+      "game": "pokemon",
+      "name": "ロケット団のミュウツーex SAR [SV10 125/098]",
+      "number": "SV10 125/098",
+      "variant": "拡張パック「ロケット団の栄光」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/998109b2-08f2-44ec-bb59-417af89a11c0.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/568902",
+        "psaPop": "https://www.psacard.com/spec/psa/13312947"
+      },
+      "watch": true,
+      "invest": true,
+      "pick": {
+        "style": "grade",
+        "at": "2026-12-31",
+        "why": "いまの最安出品¥51,000で買って鑑定 → 見込み+¥10,150（売値が15%下がっても+¥84・PSA10率が10pt低くても+¥5,874）。PSA10は30日で85件"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 97980,
+          "p9": 44000,
+          "rawA": 54000,
+          "rawB": 45000,
+          "pop10": 13490,
+          "popTotal": 16372,
+          "rate10": 82.39,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/568902)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec13312947)",
+          "stale": false,
+          "alert": null,
+          "p10n": 234,
+          "rawAn": 18,
+          "askA": 51000,
+          "askAn": 7
+        }
+      ]
+    },
+    {
+      "id": "pk-sm11a-068-91281",
+      "game": "pokemon",
+      "name": "リザードン&テールナーGX SR: SA [SM11a 068/064]",
+      "number": "SM11a 068/064",
+      "variant": "強化拡張パック「リミックスバウト」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/ccd1b97c-898d-4b7f-88ae-f5c446e74e86.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91281",
+        "psaPop": "https://www.psacard.com/spec/psa/2795909"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "基準は通過（見込み+¥12,738）。同じキャラの枚数上限で次点"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 165000,
+          "p9": 43000,
+          "rawA": 68000,
+          "rawB": 44800,
+          "pop10": 2670,
+          "popTotal": 4400,
+          "rate10": 60.68,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91281)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2795909)",
+          "stale": false,
+          "alert": null,
+          "p10n": 207,
+          "rawAn": 8,
+          "askA": 69800,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sv-p-062-122054",
+      "game": "pokemon",
+      "name": "イーブイ: プロモ [SV-P 062]",
+      "number": "SV-P 062",
+      "variant": "「YU NAGABA×ポケモンカードゲーム」プロモーションカード「SV-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/47761798-2197-43e5-beca-00ca465aa46d.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/122054",
+        "psaPop": "https://www.psacard.com/spec/psa/8880214"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で131件・出品は約0.03ヶ月分）。値段は前の2か月から+17%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 47000,
+          "p9": 11800,
+          "rawA": 14500,
+          "rawB": 7800,
+          "pop10": 23327,
+          "popTotal": 27592,
+          "rate10": 84.54,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/122054)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec8880214)",
+          "stale": false,
+          "alert": null,
+          "p10n": 248,
+          "rawAn": 27,
+          "askA": 25000,
+          "askAn": 1
+        }
+      ]
+    },
+    {
+      "id": "pk-s8b-244-96673",
+      "game": "pokemon",
+      "name": "ブラッキーV CSR [S8b 244/184]",
+      "number": "S8b 244/184",
+      "variant": "ハイクラスパック「VMAXクライマックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/cd5ddf6f-b3c1-4ac2-92cd-b48c3d68da83.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/96673",
+        "psaPop": "https://www.psacard.com/spec/psa/6258625"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で123件・出品は約0.09ヶ月分）。値段は前の2か月から+26%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 39000,
+          "p9": 7900,
+          "rawA": 10500,
+          "rawB": 7000,
+          "pop10": 7411,
+          "popTotal": 8730,
+          "rate10": 84.89,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/96673)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6258625)",
+          "stale": false,
+          "alert": null,
+          "p10n": 258,
+          "rawAn": 6,
+          "askA": 8000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-073-91171",
+      "game": "pokemon",
+      "name": "ブースターV SR: SA [S6a 073/069]",
+      "number": "S6a 073/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/c399c8e3-e310-47b0-a01a-301cb16049c9.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91171",
+        "psaPop": "https://www.psacard.com/spec/psa/5192182"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で74件・出品は約0.09ヶ月分）。値段は前の2か月から+17%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 53000,
+          "p9": 15500,
+          "rawA": 15000,
+          "rawB": 12500,
+          "pop10": 9807,
+          "popTotal": 12148,
+          "rate10": 80.73,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91171)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192182)",
+          "stale": false,
+          "alert": null,
+          "p10n": 263,
+          "rawAn": 6,
+          "askA": 21000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-071-91170",
+      "game": "pokemon",
+      "name": "リーフィアV SR: SA [S6a 071/069]",
+      "number": "S6a 071/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/417c1259-0016-41d1-b0cf-d024507cdd29.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91170",
+        "psaPop": "https://www.psacard.com/spec/psa/5192178"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で94件・出品は約0.1ヶ月分）。値段は前の2か月から+33%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 46000,
+          "p9": 16000,
+          "rawA": 16900,
+          "rawB": 11980,
+          "pop10": 9749,
+          "popTotal": 11659,
+          "rate10": 83.62,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91170)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192178)",
+          "stale": false,
+          "alert": null,
+          "p10n": 269,
+          "rawAn": 7,
+          "askA": null,
+          "askAn": 0
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-079-91174",
+      "game": "pokemon",
+      "name": "サンダースV SR: SA [S6a 079/069]",
+      "number": "S6a 079/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/8c1e48b0-a4cf-43ff-895c-9042c21c3405.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91174",
+        "psaPop": "https://www.psacard.com/spec/psa/5192194"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で95件・出品は約0.15ヶ月分）。値段は前の2か月から+20%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 45000,
+          "p9": 12000,
+          "rawA": 19890,
+          "rawB": 13800,
+          "pop10": 10716,
+          "popTotal": 12360,
+          "rate10": 86.69,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91174)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192194)",
+          "stale": false,
+          "alert": null,
+          "p10n": 257,
+          "rawAn": 6,
+          "askA": 53000,
+          "askAn": 1
+        }
+      ]
+    },
+    {
+      "id": "pk-sv2a-025-128147",
+      "game": "pokemon",
+      "name": "ピカチュウ C: マスターボールミラー (マスボピカチュウ) [SV2a 025/165]",
+      "number": "SV2a 025/165",
+      "variant": "強化拡張パック「ポケモンカード151」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/14b48ff1-9200-4087-83a4-2e17bfa2f67d.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/128147",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で112件・出品は約0.17ヶ月分）。値段は前の2か月から+5%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 110000,
+          "p9": 43020,
+          "rawA": 63800,
+          "rawB": 39000,
+          "pop10": null,
+          "popTotal": 15302,
+          "rate10": 82.86,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/128147)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 249,
+          "rawAn": 7,
+          "askA": 64300,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-m5-118-826556",
+      "game": "pokemon",
+      "name": "メガダークライex MUR [M5 118/081]",
+      "number": "M5 118/081",
+      "variant": "拡張パック「アビスアイ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/af31749e-ca7d-477e-9dfc-f16510e3933b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/826556",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で85件・出品は約0.18ヶ月分）。値段は前の2か月から+5%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 84000,
+          "p9": 23000,
+          "rawA": 30000,
+          "rawB": 19999,
+          "pop10": null,
+          "popTotal": 1410,
+          "rate10": 70.14,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/826556)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 176,
+          "rawAn": 34,
+          "askA": 28500,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-s8-106-91163",
+      "game": "pokemon",
+      "name": "ミュウV SR: SA [S8 106/100]",
+      "number": "S8 106/100",
+      "variant": "拡張パック「フュージョンアーツ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/2241320b-6494-4e12-94df-ff87537c1f6f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91163",
+        "psaPop": "https://www.psacard.com/spec/psa/5849042"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で103件・出品は約0.19ヶ月分）。値段は前の2か月から+7%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 51999,
+          "p9": 16000,
+          "rawA": 26750,
+          "rawB": 16600,
+          "pop10": 8950,
+          "popTotal": 10130,
+          "rate10": 88.35,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91163)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5849042)",
+          "stale": false,
+          "alert": null,
+          "p10n": 258,
+          "rawAn": 2,
+          "askA": 22222,
+          "askAn": 4
+        }
+      ]
+    },
+    {
+      "id": "pk-s8b-223-138599",
+      "game": "pokemon",
+      "name": "ピカチュウVMAX CSR [s8b 223/184]",
+      "number": "s8b 223/184",
+      "variant": "ハイクラスパック「VMAXクライマックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/20375609-0455-493e-9f6c-bc617e2e94c9.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/138599",
+        "psaPop": "https://www.psacard.com/spec/psa/6192204"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で90件・出品は約0.2ヶ月分）。値段は前の2か月から+10%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 48000,
+          "p9": 14980,
+          "rawA": 21500,
+          "rawB": 11000,
+          "pop10": 11803,
+          "popTotal": 13480,
+          "rate10": 87.56,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/138599)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6192204)",
+          "stale": false,
+          "alert": null,
+          "p10n": 244,
+          "rawAn": 13,
+          "askA": 18999,
+          "askAn": 4
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-075-91172",
+      "game": "pokemon",
+      "name": "シャワーズV SR: SA [S6a 075/069]",
+      "number": "S6a 075/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/cd08b8ec-4a9c-456a-978b-b54d18e65081.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91172",
+        "psaPop": "https://www.psacard.com/spec/psa/5192186"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で79件・出品は約0.2ヶ月分）。値段は前の2か月から+15%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 53500,
+          "p9": 17800,
+          "rawA": 16999,
+          "rawB": null,
+          "pop10": 10423,
+          "popTotal": 12080,
+          "rate10": 86.28,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91172)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192186)",
+          "stale": false,
+          "alert": null,
+          "p10n": 261,
+          "rawAn": 10,
+          "askA": 22222,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-s8b-234-96731",
+      "game": "pokemon",
+      "name": "ミミッキュVMAX (アセロラ) CSR [S8b 234/184]",
+      "number": "S8b 234/184",
+      "variant": "ハイクラスパック「VMAXクライマックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/66856a85-6e23-4d28-ac07-8564388cfe35.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/96731",
+        "psaPop": "https://www.psacard.com/spec/psa/6228883"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で107件・出品は約0.21ヶ月分）。値段は前の2か月から+29%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 35000,
+          "p9": 8400,
+          "rawA": 10000,
+          "rawB": 6000,
+          "pop10": 11577,
+          "popTotal": 13347,
+          "rate10": 86.74,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/96731)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6228883)",
+          "stale": false,
+          "alert": null,
+          "p10n": 243,
+          "rawAn": 12,
+          "askA": 8800,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-si-419-91150",
+      "game": "pokemon",
+      "name": "マリィのプライド [SI 419/414]",
+      "number": "SI 419/414",
+      "variant": "スタートデッキ100",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/b4d11c9c-53f7-457c-b085-4423b62247a4.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91150",
+        "psaPop": "https://www.psacard.com/spec/psa/6267821"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で94件・出品は約0.21ヶ月分）。値段は前の2か月から+8%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 36000,
+          "p9": 8779,
+          "rawA": 15000,
+          "rawB": 10150,
+          "pop10": 12402,
+          "popTotal": 17169,
+          "rate10": 72.23,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91150)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6267821)",
+          "stale": false,
+          "alert": null,
+          "p10n": 245,
+          "rawAn": 5,
+          "askA": 14999,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-085-91176",
+      "game": "pokemon",
+      "name": "ブラッキーV SR: SA [S6a 085/069]",
+      "number": "S6a 085/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/44b4958e-199b-402b-bdc4-4cadceda1dae.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91176",
+        "psaPop": "https://www.psacard.com/spec/psa/5192206"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で107件・出品は約0.21ヶ月分）。値段は前の2か月から+8%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 107900,
+          "p9": 45300,
+          "rawA": 55000,
+          "rawB": 39999,
+          "pop10": 12986,
+          "popTotal": 15642,
+          "rate10": 83.02,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91176)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192206)",
+          "stale": false,
+          "alert": null,
+          "p10n": 244,
+          "rawAn": 7,
+          "askA": 60000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-m3-115-753274",
+      "game": "pokemon",
+      "name": "メイのはげまし SAR [M3 115/080]",
+      "number": "M3 115/080",
+      "variant": "拡張パック「ムニキスゼロ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/9ba07a9a-ca76-4252-9df5-3a8e85ff5b4e.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/753274",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で81件・出品は約0.3ヶ月分）。値段は前の2か月から+5%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 32999,
+          "p9": 6590,
+          "rawA": 9000,
+          "rawB": 6500,
+          "pop10": null,
+          "popTotal": 7809,
+          "rate10": 51.4,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/753274)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 127,
+          "rawAn": 30,
+          "askA": 9000,
+          "askAn": 22
+        }
+      ]
+    },
+    {
+      "id": "pk-s6a-081-91175",
+      "game": "pokemon",
+      "name": "エーフィV SR: SA [S6a 081/069]",
+      "number": "S6a 081/069",
+      "variant": "強化拡張パック「イーブイヒーローズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/d60afc90-49aa-4cde-9b8b-104a49f2458b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91175",
+        "psaPop": "https://www.psacard.com/spec/psa/5192198"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で77件・出品は約0.3ヶ月分）。値段は前の2か月から+34%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 66990,
+          "p9": 19000,
+          "rawA": 24000,
+          "rawB": 18000,
+          "pop10": 10329,
+          "popTotal": 12147,
+          "rate10": 85.03,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91175)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5192198)",
+          "stale": false,
+          "alert": null,
+          "p10n": 246,
+          "rawAn": 12,
+          "askA": 28888,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sm8b-153-91296",
+      "game": "pokemon",
+      "name": "シロナ SR [SM8b 153/150]",
+      "number": "SM8b 153/150",
+      "variant": "ハイクラスパック「GXウルトラシャイニー」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/96ec1754-9aa6-487d-94ee-f3c4c6037a6f.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91296",
+        "psaPop": "https://www.psacard.com/spec/psa/2674515"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で36件・出品は約0.31ヶ月分）。値段は前の2か月から+30%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 72000,
+          "p9": 22999,
+          "rawA": 34999,
+          "rawB": 25000,
+          "pop10": 4405,
+          "popTotal": 5700,
+          "rate10": 77.28,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91296)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2674515)",
+          "stale": false,
+          "alert": null,
+          "p10n": 271,
+          "rawAn": 3,
+          "askA": 34000,
+          "askAn": 1
+        }
+      ]
+    },
+    {
+      "id": "pk-s8b-231-96676",
+      "game": "pokemon",
+      "name": "ニンフィアV CSR [S8b 231/184]",
+      "number": "S8b 231/184",
+      "variant": "ハイクラスパック「VMAXクライマックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/ce224952-f352-43b6-8094-7c614f9e008d.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/96676",
+        "psaPop": "https://www.psacard.com/spec/psa/6270402"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "hold",
+        "at": "2026-12-31",
+        "why": "PSA10が売れ続けて在庫が薄い（30日で63件・出品は約0.37ヶ月分）。値段は前の2か月から+33%"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 22000,
+          "p9": 7700,
+          "rawA": 6000,
+          "rawB": 4444,
+          "pop10": 4834,
+          "popTotal": 5745,
+          "rate10": 84.14,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/96676)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6270402)",
+          "stale": false,
+          "alert": null,
+          "p10n": 244,
+          "rawAn": 11,
+          "askA": 7300,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-m4-120-776371",
+      "game": "pokemon",
+      "name": "メガゲッコウガex MUR [M4 120/083]",
+      "number": "M4 120/083",
+      "variant": "拡張パック「ニンジャスピナー」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/bff42e3e-c0fd-439f-94c5-79bf2370441a.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/776371",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-12%下がったあと、直近2週間は持ち直し（¥95,000→¥98,000）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 109500,
+          "p9": 27400,
+          "rawA": 45000,
+          "rawB": 24000,
+          "pop10": null,
+          "popTotal": 4526,
+          "rate10": 47.37,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/776371)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 131,
+          "rawAn": 41,
+          "askA": 34950,
+          "askAn": 11
+        }
+      ]
+    },
+    {
+      "id": "pk-s-p-144-120250",
+      "game": "pokemon",
+      "name": "カナザワのピカチュウ: プロモ (マークあり) [S-P 144]",
+      "number": "S-P 144",
+      "variant": "プロモーションカード「S-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/7d6975a7-ca03-4a13-a4a6-a90b8e8c109d.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/120250",
+        "psaPop": "https://www.psacard.com/spec/psa/4189521"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-13%下がったあと、直近2週間は持ち直し（¥56,700→¥59,000）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 65000,
+          "p9": 18000,
+          "rawA": 31800,
+          "rawB": 14500,
+          "pop10": 22733,
+          "popTotal": 30701,
+          "rate10": 74.05,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/120250)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec4189521)",
+          "stale": false,
+          "alert": null,
+          "p10n": 191,
+          "rawAn": 13,
+          "askA": 28000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sv1a-080-116069",
+      "game": "pokemon",
+      "name": "コイキング AR [SV1a 080/073]",
+      "number": "SV1a 080/073",
+      "variant": "スカーレット＆バイオレット 拡張パック「トリプレットビート」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/da5411ff-8b1e-4a25-b83d-f85a9817f38c.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/116069",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-10%下がったあと、直近2週間は持ち直し（¥28,000→¥29,790）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 30000,
+          "p9": 13800,
+          "rawA": 15800,
+          "rawB": 11000,
+          "pop10": null,
+          "popTotal": 63964,
+          "rate10": 90.96,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/116069)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 214,
+          "rawAn": 18,
+          "askA": 15800,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-sm-p-270-107447",
+      "game": "pokemon",
+      "name": "レッドのピカチュウ: プロモ [SM-P 270]",
+      "number": "SM-P 270",
+      "variant": "プロモーションカード「SM-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/b59a0785-08f4-4e1b-8876-0444b2db8bc0.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/107447",
+        "psaPop": "https://www.psacard.com/spec/psa/2637208"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-19%下がったあと、直近2週間は持ち直し（¥145,000→¥155,000）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 160000,
+          "p9": 59000,
+          "rawA": 78500,
+          "rawB": 62999,
+          "pop10": 19764,
+          "popTotal": 25227,
+          "rate10": 78.34,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/107447)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2637208)",
+          "stale": false,
+          "alert": null,
+          "p10n": 211,
+          "rawAn": 2,
+          "askA": 100000,
+          "askAn": 1
+        }
+      ]
+    },
+    {
+      "id": "pk-sm11b-064-91280",
+      "game": "pokemon",
+      "name": "レシラム&ゼクロムGX (N) SR :SA [SM11b 064/049]",
+      "number": "SM11b 064/049",
+      "variant": "強化拡張パック「ドリームリーグ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/047c7d40-a580-4ae8-9921-1e4c34bb6139.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91280",
+        "psaPop": "https://www.psacard.com/spec/psa/2823030"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-16%下がったあと、直近2週間は持ち直し（¥61,999→¥65,000）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 70000,
+          "p9": 25800,
+          "rawA": 38000,
+          "rawB": 23250,
+          "pop10": 7906,
+          "popTotal": 9891,
+          "rate10": 79.93,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91280)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2823030)",
+          "stale": false,
+          "alert": null,
+          "p10n": 244,
+          "rawAn": 11,
+          "askA": 44980,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "op-st10-006-315324",
+      "game": "onepiece",
+      "name": "モンキー・D・ルフィ SR [ST10-006]",
+      "number": "ST10-006",
+      "variant": "プロモーションカード「ONE PIECE DAY'24 来場者特典」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/414857dd-be78-45a4-b1a5-6fe216745b05.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/315324",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-14%下がったあと、直近2週間は持ち直し（¥48,000→¥49,000）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 50000,
+          "p9": 18000,
+          "rawA": 20980,
+          "rawB": 18999,
+          "pop10": null,
+          "popTotal": 6391,
+          "rate10": 69.11,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/315324)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 151,
+          "rawAn": 41,
+          "askA": 20980,
+          "askAn": 13
+        }
+      ]
+    },
+    {
+      "id": "op-st21-015-635880",
+      "game": "onepiece",
+      "name": "ロロノア・ゾロ SR [ST21-015]",
+      "number": "ST21-015",
+      "variant": "プロモーションカード「フラッグシップバトル ベスト8記念品」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/2da2861e-4c86-4f90-bd8d-b448ecb88711.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/635880",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "dip",
+        "at": "2026-12-31",
+        "why": "PSA10が-17%下がったあと、直近2週間は持ち直し（¥33,333→¥34,100）。戻りを確かめる段階"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 33000,
+          "p9": 15500,
+          "rawA": 22000,
+          "rawB": 18500,
+          "pop10": null,
+          "popTotal": 4841,
+          "rate10": 90.62,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/635880)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 244,
+          "rawAn": 9,
+          "askA": 21999,
+          "askAn": 4
+        }
+      ]
+    },
+    {
+      "id": "pk-sm9-038-387059",
+      "game": "pokemon",
+      "name": "ゲンガー&ミミッキュGX RR [SM9 038/095]",
+      "number": "SM9 038/095",
+      "variant": "拡張パック「タッグボルト」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/85cc3d97-a5a1-4b35-a65c-6e6a4b59e8de.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/387059",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥2,289。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 47900,
+          "p9": 17500,
+          "rawA": 24000,
+          "rawB": 10000,
+          "pop10": null,
+          "popTotal": 17457,
+          "rate10": 71.95,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/387059)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 142,
+          "rawAn": 32,
+          "askA": 19000,
+          "askAn": 16
+        }
+      ]
+    },
+    {
+      "id": "pk-s-p-208-106796",
+      "game": "pokemon",
+      "name": "ピカチュウ:プロモ [S-P 208]",
+      "number": "S-P 208",
+      "variant": "「YU NAGABA×ポケモンカードゲーム」プロモーションカード「S-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/293c7ab8-4f77-4d42-9785-d052fcfc1bd4.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/106796",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥3,732。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 45800,
+          "p9": 15480,
+          "rawA": 17000,
+          "rawB": 12000,
+          "pop10": null,
+          "popTotal": 14019,
+          "rate10": 75.43,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/106796)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 188,
+          "rawAn": 37,
+          "askA": 16000,
+          "askAn": 15
+        }
+      ]
+    },
+    {
+      "id": "pk-s-p-001-93381",
+      "game": "pokemon",
+      "name": "ピカチュウ セブンイレブン: プロモ [S-P 001]",
+      "number": "S-P 001",
+      "variant": "プロモーションカード「S-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/214653f1-54fb-486a-bbd3-62b0279a0430.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93381",
+        "psaPop": "https://www.psacard.com/spec/psa/2884120"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥7,370。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 189000,
+          "p9": 53000,
+          "rawA": 77500,
+          "rawB": 65000,
+          "pop10": 4974,
+          "popTotal": 7609,
+          "rate10": 65.37,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93381)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2884120)",
+          "stale": false,
+          "alert": null,
+          "p10n": 204,
+          "rawAn": 6,
+          "askA": 100000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-s8b-222-96712",
+      "game": "pokemon",
+      "name": "ピカチュウV CSR [S8b 222/184]",
+      "number": "S8b 222/184",
+      "variant": "ハイクラスパック「VMAXクライマックス」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/4b947d82-02ca-4a8e-9aec-7eea59159954.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/96712",
+        "psaPop": "https://www.psacard.com/spec/psa/6270267"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥4,116。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 50000,
+          "p9": 13600,
+          "rawA": 17000,
+          "rawB": 12500,
+          "pop10": 9210,
+          "popTotal": 11603,
+          "rate10": 79.38,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/96712)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6270267)",
+          "stale": false,
+          "alert": null,
+          "p10n": 216,
+          "rawAn": 19,
+          "askA": 16000,
+          "askAn": 7
+        }
+      ]
+    },
+    {
+      "id": "pk-sm11-011-321522",
+      "game": "pokemon",
+      "name": "ヤドン&コダックGX RR [SM11 011/094]",
+      "number": "SM11 011/094",
+      "variant": "拡張パック「ミラクルツイン」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/f8a5335e-e7d3-4b44-912e-31eaae60f97e.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/321522",
+        "psaPop": "https://www.psacard.com/spec/psa/2784813"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥2,728。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 39999,
+          "p9": 8500,
+          "rawA": 9800,
+          "rawB": 6800,
+          "pop10": 4518,
+          "popTotal": 7012,
+          "rate10": 64.43,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/321522)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2784813)",
+          "stale": false,
+          "alert": null,
+          "p10n": 172,
+          "rawAn": 38,
+          "askA": 10000,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-s8a-g-001-91155",
+      "game": "pokemon",
+      "name": "ピカチュウV ビニールなし [S8a-G 001/015]",
+      "number": "S8a-G 001/015",
+      "variant": "25th アニバーサリー ゴールデンボックス",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/737543c9-7aa9-49a4-aea1-699044d64b0a.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91155",
+        "psaPop": "https://www.psacard.com/spec/psa/6256793"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥13,576。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 186000,
+          "p9": 64000,
+          "rawA": 88000,
+          "rawB": 52000,
+          "pop10": 15428,
+          "popTotal": 23902,
+          "rate10": 64.54,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91155)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec6256793)",
+          "stale": false,
+          "alert": null,
+          "p10n": 206,
+          "rawAn": 5,
+          "askA": 85000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-cll-003-115267",
+      "game": "pokemon",
+      "name": "リザードン [CLL 003/032]",
+      "number": "CLL 003/032",
+      "variant": "ポケモンカードゲーム Classic",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/ebc77a68-1e3f-4940-943b-41091eb4a60b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/115267",
+        "psaPop": "https://www.psacard.com/spec/psa/9849879"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥3,242。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 53400,
+          "p9": 19980,
+          "rawA": 24000,
+          "rawB": 21000,
+          "pop10": 13765,
+          "popTotal": 17581,
+          "rate10": 78.29,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/115267)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec9849879)",
+          "stale": false,
+          "alert": null,
+          "p10n": 213,
+          "rawAn": 8,
+          "askA": 26000,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "pk-sm11b-068-91277",
+      "game": "pokemon",
+      "name": "リーリエの全力 SR [SM11b 068/049]",
+      "number": "SM11b 068/049",
+      "variant": "強化拡張パック「ドリームリーグ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/810607bb-77d9-4cf8-a625-b7ca54ef8980.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91277",
+        "psaPop": "https://www.psacard.com/spec/psa/2813194"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥4,482。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 85000,
+          "p9": 27000,
+          "rawA": 30000,
+          "rawB": 23000,
+          "pop10": 9497,
+          "popTotal": 16915,
+          "rate10": 56.15,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91277)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2813194)",
+          "stale": false,
+          "alert": null,
+          "p10n": 210,
+          "rawAn": 16,
+          "askA": 33500,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-sv2a-205-128121",
+      "game": "pokemon",
+      "name": "ミュウex SAR [SV2a 205/165]",
+      "number": "SV2a 205/165",
+      "variant": "強化拡張パック「ポケモンカード151」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/b7728885-3535-4f6d-9626-c27e41a79e75.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/128121",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥2,660。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 66600,
+          "p9": 22000,
+          "rawA": 34000,
+          "rawB": 23000,
+          "pop10": null,
+          "popTotal": 27484,
+          "rate10": 81.52,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/128121)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 204,
+          "rawAn": 12,
+          "askA": 33000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-sm5m-070-91317",
+      "game": "pokemon",
+      "name": "シロナ SR [SM5M 070/066]",
+      "number": "SM5M 070/066",
+      "variant": "拡張パック「ウルトラムーン」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/578037e6-7191-4798-96e9-27e34d278333.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91317",
+        "psaPop": "https://www.psacard.com/spec/psa/2527264"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥13,550。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 189000,
+          "p9": 42500,
+          "rawA": 66666,
+          "rawB": 60000,
+          "pop10": 2732,
+          "popTotal": 4089,
+          "rate10": 66.81,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91317)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2527264)",
+          "stale": false,
+          "alert": null,
+          "p10n": 250,
+          "rawAn": 4,
+          "askA": 85000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-sm12a-188-93085",
+      "game": "pokemon",
+      "name": "イーブイGX SR: SA [SM12a 188/173]",
+      "number": "SM12a 188/173",
+      "variant": "ハイクラスパック「TAG TEAM GX タッグオールスターズ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/6f2df9cd-38a5-404c-bb6a-0b122b6d1ad4.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93085",
+        "psaPop": "https://www.psacard.com/spec/psa/2855658"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥10,965。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 150000,
+          "p9": 44000,
+          "rawA": 65000,
+          "rawB": 45000,
+          "pop10": 2639,
+          "popTotal": 4256,
+          "rate10": 61.99,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93085)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2855658)",
+          "stale": false,
+          "alert": null,
+          "p10n": 197,
+          "rawAn": 15,
+          "askA": 70000,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-s8a-p-012-91160",
+      "game": "pokemon",
+      "name": "ブラッキー☆: プロモ [S8a-P 012/025]",
+      "number": "S8a-P 012/025",
+      "variant": "プロモカードパック 25th ANNIVERSARY edition",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/9c4460c1-0106-44c6-862f-508d2df695cf.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91160",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥2,508。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 51000,
+          "p9": 19000,
+          "rawA": 22480,
+          "rawB": 14000,
+          "pop10": null,
+          "popTotal": 31870,
+          "rate10": 89.12,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91160)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(却下台帳の過去実測)",
+          "stale": false,
+          "alert": null,
+          "p10n": 243,
+          "rawAn": 6,
+          "askA": 21999,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "pk-wcs23-001-131236",
+      "game": "pokemon",
+      "name": "ピカチュウex [WCS23 001/030]",
+      "number": "WCS23 001/030",
+      "variant": "ポケモンワールドチャンピオンシップス2023横浜 記念デッキ「ピカチュウ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/011ac92f-12f7-4dbf-9d8d-526715724c27.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/131236",
+        "psaPop": "https://www.psacard.com/spec/psa/9256674"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥5,440。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 93800,
+          "p9": 35000,
+          "rawA": 44000,
+          "rawB": 34999,
+          "pop10": 30924,
+          "popTotal": 37534,
+          "rate10": 82.39,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/131236)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec9256674)",
+          "stale": false,
+          "alert": null,
+          "p10n": 221,
+          "rawAn": 3,
+          "askA": 41000,
+          "askAn": 12
+        }
+      ]
+    },
+    {
+      "id": "pk-s-p-226-91119",
+      "game": "pokemon",
+      "name": "ウッウ: プロモ [S-P 226]",
+      "number": "S-P 226",
+      "variant": "ポケモン切手BOXプロモーションカード 見返り美人・月に雁「S-P」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/c585e862-1044-4727-848b-8c14512d0aef.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91119",
+        "psaPop": "https://www.psacard.com/spec/psa/5823149"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥8,932。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 88800,
+          "p9": 41500,
+          "rawA": 40980,
+          "rawB": 43000,
+          "pop10": 17870,
+          "popTotal": 23368,
+          "rate10": 76.47,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91119)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec5823149)",
+          "stale": false,
+          "alert": null,
+          "p10n": 188,
+          "rawAn": 14,
+          "askA": 49980,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sm11a-070-104571",
+      "game": "pokemon",
+      "name": "カメックス&ポッチャマGX SR: SA [SM11a 070/064]",
+      "number": "SM11a 070/064",
+      "variant": "強化拡張パック「リミックスバウト」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/4e4e3527-5979-483e-9a24-9fabf2d13359.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/104571",
+        "psaPop": "https://www.psacard.com/spec/psa/2800319"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥8,837。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 140000,
+          "p9": 42000,
+          "rawA": 55000,
+          "rawB": 31000,
+          "pop10": 2102,
+          "popTotal": 3256,
+          "rate10": 64.56,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/104571)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2800319)",
+          "stale": false,
+          "alert": null,
+          "p10n": 220,
+          "rawAn": 24,
+          "askA": 65000,
+          "askAn": 2
+        }
+      ]
+    },
+    {
+      "id": "pk-sm-p-2019-93076",
+      "game": "pokemon",
+      "name": "古代ミュウ P [SM-P 2019]",
+      "number": "SM-P 2019",
+      "variant": "プロモーションカード「映画 ミュウツーの逆襲 EVOLUTION パンフレット」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/5f13d02d-433e-4483-8d84-173190d94278.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/93076",
+        "psaPop": "https://www.psacard.com/spec/psa/2800367"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥8,281。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 156999,
+          "p9": 44000,
+          "rawA": 60000,
+          "rawB": 50000,
+          "pop10": 2465,
+          "popTotal": 4308,
+          "rate10": 57.22,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/93076)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2800367)",
+          "stale": false,
+          "alert": null,
+          "p10n": 177,
+          "rawAn": 19,
+          "askA": 80000,
+          "askAn": 3
+        }
+      ]
+    },
+    {
+      "id": "pk-sm4-118-91324",
+      "game": "pokemon",
+      "name": "スイレン SR [SM4+ 118/114]",
+      "number": "SM4+ 118/114",
+      "variant": "ハイクラスパック「GXバトルブースト」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/b57693f8-2dfe-4422-ac25-7ff1f7307adb.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/91324",
+        "psaPop": "https://www.psacard.com/spec/psa/2509773"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥5,236。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 228000,
+          "p9": 44900,
+          "rawA": 73000,
+          "rawB": 59800,
+          "pop10": 656,
+          "popTotal": 2896,
+          "rate10": 22.57,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/91324)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec2509773)",
+          "stale": false,
+          "alert": null,
+          "p10n": 202,
+          "rawAn": 10,
+          "askA": 44000,
+          "askAn": 5
+        }
+      ]
+    },
+    {
+      "id": "op-op01-078-126178",
+      "game": "onepiece",
+      "name": "ボア・ハンコック SR-SPC [OP01-078]",
+      "number": "OP01-078",
+      "variant": "ブースターパック 謀略の王国",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/8b575c4f-2a26-45c3-a734-607bea6a92a9.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/126178",
+        "psaPop": "https://www.psacard.com/spec/psa/8921555"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥5,679。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 100000,
+          "p9": 63399,
+          "rawA": 69000,
+          "rawB": 55000,
+          "pop10": 5426,
+          "popTotal": 6071,
+          "rate10": 89.38,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/126178)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec8921555)",
+          "stale": false,
+          "alert": null,
+          "p10n": 200,
+          "rawAn": 27,
+          "askA": 70000,
+          "askAn": 4
+        }
+      ]
+    },
+    {
+      "id": "op-op01-016-310224",
+      "game": "onepiece",
+      "name": "ナミ R-SP (コミパラ) [OP01-016]",
+      "number": "OP01-016",
+      "variant": "プレミアムブースター「ONE PIECE CARD THE BEST」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/704e7599-2989-40ee-88df-08211b120d4a.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/310224",
+        "psaPop": "https://www.psacard.com/spec/psa/11501204"
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "next",
+        "at": "2026-12-31",
+        "why": "見込み+¥7,284。素体が下がるかPSA10が上がれば基準に届く"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 120000,
+          "p9": 75000,
+          "rawA": 80000,
+          "rawB": 66600,
+          "pop10": 9930,
+          "popTotal": 11893,
+          "rate10": 83.49,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/310224)の約定日順直近3件中央値・ask不使用 / rate10=PSA公式gemRate実測(spec11501204)",
+          "stale": false,
+          "alert": null,
+          "p10n": 201,
+          "rawAn": 15,
+          "askA": 85499,
+          "askAn": 7
+        }
+      ]
+    },
+    {
+      "id": "pk-mc-765-742429",
+      "game": "pokemon",
+      "name": "リーリエのピッピex SAR仕様 [MC 765/742]",
+      "number": "MC 765/742",
+      "variant": "スタートデッキ100「バトルコレクション」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/f4c1ea6e-5eb3-4595-928e-dc2547a9432b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/742429",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 69999,
+          "p9": 19700,
+          "rawA": 27800,
+          "rawB": 19999,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/742429)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 168,
+          "rawAn": 50,
+          "askA": 25000,
+          "askAn": 8
+        }
+      ]
+    },
+    {
+      "id": "pk-131-897035",
+      "game": "pokemon",
+      "name": "ピカチュウex プロモ :開封済 [131/M-P]",
+      "number": "131/M-P",
+      "variant": "特別セット「30th CELEBRATION FUTURISTIC BOX」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/d116ec24-fdd9-4270-9ac9-0ee693673ea4.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/897035",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "発売後の値下がり中（PSA10が-37%）。落ち着くのを待つ。PSA10率は未実測"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 56000,
+          "p9": 21000,
+          "rawA": 28000,
+          "rawB": 22000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/897035)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 134,
+          "rawAn": 62,
+          "askA": 22500,
+          "askAn": 31
+        }
+      ]
+    },
+    {
+      "id": "pk-mf-043-881430",
+      "game": "pokemon",
+      "name": "エーフィex SAR仕様 [MF 043/040]",
+      "number": "MF 043/040",
+      "variant": "構築デッキ「30th CELEBRATION プレミアムデッキセット エーフィ・ブラッキー」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/73acd0cb-07fc-499e-b2e2-59e10c8e26e2.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/881430",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 22500,
+          "p9": 6250,
+          "rawA": 3700,
+          "rawB": 3000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/881430)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 123,
+          "rawAn": 83,
+          "askA": 3000,
+          "askAn": 30
+        }
+      ]
+    },
+    {
+      "id": "pk-m6-110-868612",
+      "game": "pokemon",
+      "name": "メガレックウザex SAR [M6 110/076]",
+      "number": "M6 110/076",
+      "variant": "拡張パック「ストームエメラルダ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/7b749d39-ca9a-4b1c-87cf-a1b0f2f8fa40.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/868612",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 48800,
+          "p9": 22800,
+          "rawA": 24000,
+          "rawB": 19800,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/868612)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 117,
+          "rawAn": 78,
+          "askA": 21500,
+          "askAn": 35
+        }
+      ]
+    },
+    {
+      "id": "pk-132-897036",
+      "game": "pokemon",
+      "name": "ピカチュウex プロモ :開封済 [132/M-P]",
+      "number": "132/M-P",
+      "variant": "特別セット「30th CELEBRATION FUTURISTIC BOX」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/84962b15-7ce2-4e64-80f3-c258707bd6fc.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/897036",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "発売後の値下がり中（PSA10が-42%）。落ち着くのを待つ。PSA10率は未実測"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 50800,
+          "p9": 22000,
+          "rawA": 24000,
+          "rawB": 16999,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/897036)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 105,
+          "rawAn": 82,
+          "askA": 19000,
+          "askAn": 35
+        }
+      ]
+    },
+    {
+      "id": "pk-m6-113-868770",
+      "game": "pokemon",
+      "name": "メガレックウザex MUR [M6 113/076]",
+      "number": "M6 113/076",
+      "variant": "拡張パック「ストームエメラルダ」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/d892b4da-0800-4bc7-b3d7-1418b45d9b72.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/868770",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 204000,
+          "p9": 50000,
+          "rawA": 78000,
+          "rawB": 44000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/868770)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 76,
+          "rawAn": 102,
+          "askA": 59000,
+          "askAn": 25
+        }
+      ]
+    },
+    {
+      "id": "op-st31-004-871069",
+      "game": "onepiece",
+      "name": "モンキー・Ｄ・ルフィ SR-SPC :新四皇スペシャルカード [ST31-004]",
+      "number": "ST31-004",
+      "variant": "ブースターパック「世界最強の戦士」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/48a16da8-381c-4fe3-ba7a-d269c66a6d5e.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/871069",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "発売後の値下がり中（PSA10が-37%）。落ち着くのを待つ。PSA10率は未実測"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 133333,
+          "p9": 39000,
+          "rawA": 49500,
+          "rawB": 34000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/871069)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 93,
+          "rawAn": 125,
+          "askA": 50000,
+          "askAn": 6
+        }
+      ]
+    },
+    {
+      "id": "op-op17-079-871055",
+      "game": "onepiece",
+      "name": "モンキー・Ｄ・ルフィ L-SP (コミパラ) [OP17-079]",
+      "number": "OP17-079",
+      "variant": "ブースターパック「世界最強の戦士」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/315e8b35-50c7-4254-b4f5-f662a710365d.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/871055",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "発売後の値下がり中（PSA10が-34%）。落ち着くのを待つ。PSA10率は未実測"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 156000,
+          "p9": 65000,
+          "rawA": 79000,
+          "rawB": 60000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/871055)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 88,
+          "rawAn": 82,
+          "askA": 77800,
+          "askAn": 47
+        }
+      ]
+    },
+    {
+      "id": "op-op18-031-937302",
+      "game": "onepiece",
+      "name": "ニコ・ロビン SR-SP (コミパラ) [OP18-031]",
+      "number": "OP18-031",
+      "variant": "ブースターパック「神の支配」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/f935dee4-55e9-469c-8d51-096abb2cb678.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/937302",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 135000,
+          "p9": null,
+          "rawA": 70000,
+          "rawB": 56000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/937302)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 65,
+          "rawAn": 128,
+          "askA": 70000,
+          "askAn": 20
+        }
+      ]
+    },
+    {
+      "id": "op-st17-004-911931",
+      "game": "onepiece",
+      "name": "ボア・ハンコック SR-SPC [ST17-004]",
+      "number": "ST17-004",
+      "variant": "エクストラブースター「ヒロインズエディション Vol.2」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/1da9d156-dada-4acb-a440-ed6fda87456b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/911931",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 90000,
+          "p9": 45000,
+          "rawA": 56000,
+          "rawB": 42000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/911931)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 61,
+          "rawAn": 130,
+          "askA": 56999,
+          "askAn": 17
+        }
+      ]
+    },
+    {
+      "id": "op-eb05-014-911904",
+      "game": "onepiece",
+      "name": "しらほし SR-SP (コミパラ) [EB05-014]",
+      "number": "EB05-014",
+      "variant": "エクストラブースター「ヒロインズエディション Vol.2」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/85824669-aced-450d-9300-ec2be8a6903b.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/911904",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 87000,
+          "p9": 46000,
+          "rawA": 50000,
+          "rawB": 39999,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/911904)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 57,
+          "rawAn": 88,
+          "askA": 52000,
+          "askAn": 14
+        }
+      ]
+    },
+    {
+      "id": "pk-sv-p-288-585230",
+      "game": "pokemon",
+      "name": "ビクティニ P [SV-P 288]",
+      "number": "SV-P 288",
+      "variant": "プロモーションカード「ビクティニBWR争奪戦 上位賞 / おうちでブラックボルト・ホワイトフレア デッキ構築戦キャンペーン",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/22810623-61ea-4d1f-a510-9fb3672adb45.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/585230",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 30770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 287500,
+          "p9": 96000,
+          "rawA": 115000,
+          "rawB": 92000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/585230)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 184,
+          "rawAn": 53,
+          "askA": 110000,
+          "askAn": 15
+        }
+      ]
+    },
+    {
+      "id": "op-eb05-010-911903",
+      "game": "onepiece",
+      "name": "ニコ・ロビン L-SP (コミパラ) [EB05-010]",
+      "number": "EB05-010",
+      "variant": "エクストラブースター「ヒロインズエディション Vol.2」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/52d6ea48-9b7b-4554-8e60-e0b0598f96ac.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/911903",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 112000,
+          "p9": 75000,
+          "rawA": 70000,
+          "rawB": 88000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/911903)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 42,
+          "rawAn": 128,
+          "askA": 75000,
+          "askAn": 19
+        }
+      ]
+    },
+    {
+      "id": "op-op13-119-676004",
+      "game": "onepiece",
+      "name": "ポートガス・Ｄ・エース SEC-SP (コミパラ) [OP13-119]",
+      "number": "OP13-119",
+      "variant": "ブースターパック「受け継がれる意志」",
+      "lang": "ja",
+      "image": "https://cdn.snkrdunk.com/upload_bg_removed/9f702fbc-987f-4aa0-89f2-eae526731694.webp",
+      "imageNote": "",
+      "links": {
+        "snkrdunk": "https://snkrdunk.com/apparels/676004",
+        "psaPop": null
+      },
+      "watch": true,
+      "invest": false,
+      "pick": {
+        "style": "wait",
+        "at": "2026-12-31",
+        "why": "PSA10率が未実測。数字の上では妙味あり"
+      },
+      "gradingCostDefault": 12770,
+      "snapshots": [
+        {
+          "at": "2026-12-31T17:15:39.288+09:00",
+          "p10": 151000,
+          "p9": 85000,
+          "rawA": 105000,
+          "rawB": 92000,
+          "pop10": null,
+          "popTotal": null,
+          "rate10": null,
+          "currency": "JPY",
+          "src": "選定基準v2(2026-12-31・Shin指示「選定基準をリセット」)で登録・p10/p9/rawA=スニダン約定(apparels/676004)の約定日順直近3件中央値・ask不使用 / rate10=未実測",
+          "stale": false,
+          "alert": null,
+          "p10n": 203,
+          "rawAn": 23,
+          "askA": 100000,
+          "askAn": 3
+        }
+      ]
     }
   ],
   "boxes": [

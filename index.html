@@ -276,6 +276,8 @@
     <span class="val" id="decayVal">0%</span>
   </div>
   <div class="chips" id="gameChips"></div>
+  <div class="chips" id="pickChips"></div>
+  <div class="sub" id="pickNote" style="margin:-4px 0 10px"></div>
   <div id="watchList"></div>
 </section>
 
@@ -350,6 +352,7 @@
       <button onclick="scoutClear()">クリア</button>
     </div>
   </div>
+  <div class="chips" id="scoutChips"></div>
   <div id="scoutList"></div>
 </section>
 
@@ -788,7 +791,39 @@ function renderGameChips(){
     return `<span class="chip ${on?"on":""}" style="${style}" onclick="setGameFilter('${g.id}')">${escHtml(g.name)}</span>`;
   }).join("");
 }
-function setGameFilter(id){ gameFilter=id; renderGameChips(); renderWatch(); }
+function setGameFilter(id){ gameFilter=id; renderGameChips(); renderPickChips(); renderWatch(); }
+// 狙い（選定基準v2・2026-12-31）。data.js の cards[].pick = {style, at, why}
+const PICKS = {
+  grade:{name:"鑑定で伸ばす", color:"#39d98a", note:"素体を買って鑑定に出す候補。いま買える値段で計算して、値下がりにも耐える札"},
+  next: {name:"あと少し",     color:"#4aa8ff", note:"基準にわずかに届かない札と、同じキャラの枚数上限で次点にした札"},
+  hold: {name:"PSA10を持つ",  color:"#b478ff", note:"PSA10がよく売れて在庫が薄い札。鑑定ではなく値動きを見る"},
+  dip:  {name:"下げ止まり",   color:"#ffb454", note:"大きく下がったあと、直近2週間で持ち直した札"},
+  wait: {name:"様子見",       color:"#9aa3ab", note:"発売して間もない、またはPSA10率が未実測の札"},
+};
+const pickOf = c => (c.pick && PICKS[c.pick.style]) || null;
+let pickFilter = "all";
+function renderPickChips(){
+  const base = CARDS.filter(c=>c.watch!==false && (gameFilter==="all" || c.game===gameFilter));
+  const n = k => base.filter(c=> k==="all" ? true : k==="none" ? !pickOf(c) : (c.pick && c.pick.style===k)).length;
+  const list = [{id:"all", name:"狙い 全部", color:"#4aa8ff"}].concat(Object.keys(PICKS).map(k=>({id:k, name:PICKS[k].name, color:PICKS[k].color})), [{id:"none", name:"以前から", color:"#9aa3ab"}]);
+  $("pickChips").innerHTML = list.map(p=>{
+    const on = p.id===pickFilter;
+    return `<span class="chip ${on?"on":""}" style="${on?`border-color:${p.color};background:${hexA(p.color,0.16)};color:var(--txt)`:""}" onclick="setPickFilter('${p.id}')">${escHtml(p.name)} ${n(p.id)}</span>`;
+  }).join("");
+  $("pickNote").textContent = PICKS[pickFilter] ? PICKS[pickFilter].note : "";
+}
+function setPickFilter(id){ pickFilter=id; renderPickChips(); renderWatch(); }
+function pickBadge(c, cls){
+  const p = pickOf(c); if(!p) return "";
+  return `<span class="${cls}" style="background:${hexA(p.color,.16)};color:${p.color}" title="${escAttr(c.pick.why||"")}">${escHtml(p.name)}</span>`;
+}
+let scoutAll = false;
+function renderScoutChips(){
+  const has = CARDS.some(c=>c.pick && c.pick.style==="grade");
+  $("scoutChips").innerHTML = !has ? "" : [["picks","選んだ札だけ",!scoutAll],["all","全部",scoutAll]].map(([k,l,on])=>
+    `<span class="chip ${on?"on":""}" style="${on?"border-color:#39d98a;background:rgba(57,217,138,.16);color:var(--txt)":""}" onclick="setScoutAll(${k==="all"})">${l}</span>`).join("");
+}
+function setScoutAll(v){ scoutAll=v; renderScout(); }
 // hex(#rrggbb) → rgba 文字列（CSS変数はそのまま返す）
 function hexA(hex, a){
   if(typeof hex!=="string" || hex[0]!=="#" || hex.length<7) return hex;
@@ -802,13 +837,15 @@ function renderWatch(){
   const list = $("watchList");
   let cards = CARDS.filter(c => c.watch !== false);
   if(gameFilter !== "all") cards = cards.filter(c => c.game === gameFilter);
+  if(pickFilter === "none") cards = cards.filter(c => !pickOf(c));
+  else if(pickFilter !== "all") cards = cards.filter(c => c.pick && c.pick.style === pickFilter);
 
   if(!HAS_DATA){
     list.innerHTML = `<div class="empty">相場データ（data.js）がありません。<br>「在庫」タブからポジションを追加して台帳・含み益だけ使えます。</div>`;
     return;
   }
   if(cards.length===0){
-    list.innerHTML = `<div class="empty">このゲームのウォッチ対象カードがありません。</div>`;
+    list.innerHTML = `<div class="empty">この条件に合うカードがありません。</div>`;
     return;
   }
   // 期待値の高い順
@@ -876,6 +913,7 @@ function renderWatch(){
             <div class="cvar">${escHtml(c.variant||c.number||"")}</div>
             <div class="cmeta">${metaBits.join("")}</div>
             <div class="badges">
+              ${pickBadge(c,"bdg")}
               ${scoutBadge}
               ${routeBadge}
               <span class="bdg ${fr.cls}">${escHtml(fr.label)}</span>
@@ -937,7 +975,8 @@ function scoutEval(c, d, full){
 function scoutRows(){
   const d = decay();
   const rows = [];
-  CARDS.filter(c=>c.watch!==false).forEach(c=>{ const s=scoutEval(c,d,true); if(s) rows.push(s); });
+  const picksOnly = !scoutAll && CARDS.some(c=>c.pick && c.pick.style==="grade");
+  CARDS.filter(c=>c.watch!==false && (!picksOnly || (c.pick && c.pick.style==="grade"))).forEach(c=>{ const s=scoutEval(c,d,true); if(s) rows.push(s); });
   rows.sort((a,b)=> b.buyEV - a.buyEV);
   return rows;
 }
@@ -945,6 +984,7 @@ function relColor(rel){ return rel>=70 ? "var(--accent)" : rel>=50 ? "var(--warn
 
 function renderScout(){
   if(!HAS_DATA){ $("scoutList").innerHTML = `<div class="empty">相場データ（data.js）がありません。</div>`; drawScoutScatter([]); updateScoutBasket([]); return; }
+  renderScoutChips();
   const rows = scoutRows();
   const ids = new Set(rows.map(r=>r.c.id));
   [...scoutBasket.keys()].forEach(id=>{ if(!ids.has(id)) scoutBasket.delete(id); });
@@ -1267,6 +1307,7 @@ function renderDetail(){
         <div class="dlinks">${linkBits.length?linkBits.join(""):'<span class="sub">出典リンクなし</span>'}</div>
       </div>
     </div>
+    ${pickOf(c) ? `<div class="card panel"><h3>選んだ理由 ${pickBadge(c,"bdg")}</h3><div style="font-size:.86rem;line-height:1.6">${escHtml(c.pick.why||"")}</div><div class="sub" style="margin-top:4px">${escHtml(c.pick.at||"")} 時点。目安であり結果を保証するものではありません</div></div>` : ""}
 
     <div class="card panel">
       <h3>価格履歴</h3>
@@ -2157,6 +2198,7 @@ if(settings().decayDefault){ $("decay").value = settings().decayDefault; }
 
 /* 初回描画 */
 renderGameChips();
+renderPickChips();
 renderWatch();
 window.addEventListener("resize", ()=>{
   if($("view-detail").classList.contains("on")) drawSparkline(CARD_BY_ID[detailCardId], decay());
